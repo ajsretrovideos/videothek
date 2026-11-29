@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T06:02:20.613Z",
+  "generatedAt": "2026-11-29T20:01:30.793Z",
   "shelves": [
     {
       "genre": "Alex' Tips",
@@ -293,7 +293,7 @@
       "rating": "7.5",
       "overview": "Jahrelang hat Matt gespart, um seiner Verlobten eine Traumhochzeit in Italien und unvergessliche Flitterwochen zu ermöglichen. Doch dann lässt seine Zukünftige ihn plötzlich allein vor dem Altar zurück. Mit gebrochenem Herzen bleibt Matt nichts anderes übrig, als die teuer gebuchte Reise allein anzutreten.",
       "poster": "https://image.tmdb.org/t/p/w500/97pvFpZCwJ9IMGifRqbBMvW1abE.jpg",
-      "director": "Charles Kinnane",
+      "director": "Daniel Kinnane",
       "cast": [
         "Kevin James",
         "Nicole Grimaudo",
@@ -477,7 +477,7 @@
         "Komödie"
       ],
       "runtime": "110",
-      "rating": "7.1",
+      "rating": "7.0",
       "overview": "Der über beide Ohren verliebte Musiker Owen erhält aus Versehen die falsche Telefonnummer seiner Traumfrau, die er letzte Nacht kennengelernt hat. Die letzte Ziffer fehlt, er kennt nur ihren Vornamen und weiß, an welcher Uni sie studiert. Doch dort gibt es leider 318 Emilys, eine davon ist eine ehrgeizige Psychologiestudentin, die Owen ihre Hilfe bei der Suche nach der Nadel im Heuhaufen anbietet. Doch das macht sie nicht aus reiner Nächstenliebe, denn hier hat sie hat sie auch gleich das perfekte Fallbeispiel für ihre Hausarbeit gefunden, in der sie untersucht, ob Liebe wahnsinnig macht.",
       "poster": "https://image.tmdb.org/t/p/w500/asBcMDJUwzVNSchwJgDOnEBHQbH.jpg",
       "director": "Alicia MacDonald",
@@ -2939,8 +2939,7 @@
       "genres": [
         "Science Fiction",
         "Mystery",
-        "Thriller",
-        "Horror"
+        "Thriller"
       ],
       "runtime": "123",
       "rating": "6.8",
@@ -5240,7 +5239,7 @@
         "Science Fiction"
       ],
       "runtime": "84",
-      "rating": "5.1",
+      "rating": "5.2",
       "overview": "In diesem Teil wird Juni Cortez erneut von der Spionageorganisation OSS um Hilfe gebeten, denn seine Schwester Carmen ist einem gefährlichen Videospiel gefangen und Juni hat nur wenig Zeit, sie zu befreien.",
       "poster": "https://image.tmdb.org/t/p/w500/buA8dN4zLNr0dYBeKfHfMnEfdLE.jpg",
       "director": "Robert Rodriguez",
