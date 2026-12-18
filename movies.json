@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:44:47.110Z",
+  "generatedAt": "2026-12-18T04:19:49.381Z",
   "shelves": [
     {
       "genre": "Alex' Tips",
@@ -2872,7 +2872,7 @@
         "Thriller"
       ],
       "runtime": "89",
-      "rating": "5.3",
+      "rating": "5.4",
       "overview": "Mitten in einem einsamen Wald an einen Baum gefesselt - so wacht Nolan auf. Ohne Wasser und Nahrung und vor allem ohne sich daran zu erinnern, wie er dorthin gelangt ist. Die Zeit läuft ihm gnadenlos davon, bis ein mysteriöser Fremder auftaucht - der ihn aber nicht retten wird. Nolan muss sich seiner Vergangenheit stellen, um zu Überleben und einen Ausweg aus diesem Albtraum zu finden.",
       "poster": "https://image.tmdb.org/t/p/w500/2B36jmKUsHBlACttZb8HQD9ct70.jpg",
       "director": "Marc Schölermann",
@@ -3504,7 +3504,7 @@
         "Thriller"
       ],
       "runtime": "115",
-      "rating": "6.2",
+      "rating": "6.3",
       "overview": "Eine unscheinbare Sammlung alter Videokassetten mit Halloween-Motiven entpuppt sich als Auslöser verstörender Ereignisse. Auf den Bändern entfalten sich blutige Episoden, in denen „Süßes oder Saures“ seine Unschuld verliert und zum Schauplatz von Gewalt, Schrecken und einem gnadenlosen Überlebenskampf wird. Jede Aufnahme öffnet ein neues Kapitel des Grauens, in dem sich das Fest der Masken in einen Albtraum verwandelt.",
       "poster": "https://image.tmdb.org/t/p/w500/vxDErNAqCUBZXlDPvvdXCFNUhc.jpg",
       "director": "Bryan M. Ferguson",
@@ -5726,7 +5726,7 @@
       "rating": "6.8",
       "overview": "Nach einer Katastrophe, die fast alles Leben auf Erden ausgelöscht hat, bahnt sich im Jahr 2044 ein einsamer Wanderer seinen Weg auf zerstörten Freeways und durch kalte Ruinen. Die Umgebung ist feindselig, überall könnten marodierende Banden zuschlagen und ein Schluck Wasser oder ein paar Schuhe entscheiden, wer unter Jägern und Gejagten den nächsten Tag erlebt. Der Name des Wanderers ist Eli. Obwohl er nicht weiß, ob es tatsächlich irgendwo noch Hoffnung für die Zivilisation gibt, ist er unterwegs nach Westen. Im Gepäck ein mysteriöses Buch, das auch von anderen manisch begehrt und von Eli mit seinem Leben geschützt wird. In einer zerfallenen Stadt, in der das Gesetz des Stärkeren herrscht, trifft Eli auf den despotischen Carnegie, der seinem Geheimnis bald auf die Schliche kommt. Zwar kann sich Eli zunächst der Waffengewalt von Carnegies Schergen erwehren und mit Hilfe der jungen Solara flüchten.",
       "poster": "https://image.tmdb.org/t/p/w500/3FS8kFTkXOiDc60FAf0NzHuJFPj.jpg",
-      "director": "Allen Hughes",
+      "director": "Albert Hughes",
       "cast": [
         "Denzel Washington",
         "Gary Oldman",
@@ -6740,7 +6740,7 @@
       "rating": "7.6",
       "overview": "Ein Blick auf das Leben und Werk von Charlie Chaplin in seinen eigenen Worten mit einem ausführlichen Interview, das er 1966 dem Magazin Life gab.",
       "poster": "https://image.tmdb.org/t/p/w500/zajwv6MwIweYlyhu1ibMojr65wB.jpg",
-      "director": "James Spinney",
+      "director": "Pete Middleton",
       "cast": [
         "Pearl Mackie",
         "Charlie Chaplin",
@@ -7218,7 +7218,7 @@
       "rating": "4.8",
       "overview": "Bei einem Massaker an weißen Siedlern wird jeder getötet, nur eine hochschwangere Frau wird von den friedlichen Apachen gerettet. Zwar stirbt sie, doch ihr Kind kann überleben und wächst unter den Namen \"Leuchtender Stern\" als Sohn des Häuptlings auf. Als er im Streit um eine Frau seinen Bruder \"Schwarzer Wolf\" unbeabsichtigt tötet, wird er in die Welt der Weißen entsendet, um dort seine Wurzeln zu ergründen.",
       "poster": "https://image.tmdb.org/t/p/w500/rXqsKyipvdtFHBEZGi2bWhqb8E2.jpg",
-      "director": "Bruno Mattei",
+      "director": "Claudio Fragasso",
       "cast": [
         "Sebastian Harrison",
         "Lola Forner",
@@ -7344,9 +7344,9 @@
       "originalTitle": "A European Christmas",
       "year": "2024",
       "genres": [
-        "Drama",
         "Komödie",
-        "Liebesfilm"
+        "Liebesfilm",
+        "Drama"
       ],
       "runtime": "91",
       "rating": "6.0",
