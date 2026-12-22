@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:50:19.226Z",
+  "generatedAt": "2026-12-22T11:00:47.629Z",
   "shelves": [
     {
       "genre": "Alex' Tips",
@@ -123,6 +123,31 @@
     }
   ],
   "movies": [
+    {
+      "title": "Hoppers",
+      "originalTitle": "Hoppers",
+      "year": "2026",
+      "genres": [
+        "Animation",
+        "Abenteuer",
+        "Komödie",
+        "Familie",
+        "Science Fiction"
+      ],
+      "runtime": "105",
+      "rating": "8.1",
+      "overview": "Die Tierliebhaberin Mabel nutzt eine neuartige Technologie, um ihr Bewusstsein in einen täuschend echt aussehenden Biberroboter zu übertragen und so direkt mit der Tierwelt zu kommunizieren. Dabei entdeckt sie ungeahnte Geheimnisse und schließt Freundschaft mit dem charismatischen König George. Als der schleimige Bürgermeister Jerry Generazzo jedoch zur Bedrohung für den Lebensraum wird, muss Mabel das gesamte Tierreich vereinen, um sich der menschlichen Gefahr entgegenzustellen.",
+      "poster": "https://image.tmdb.org/t/p/w500/nyTJIwOVWok3fuJypPMziHcFCA2.jpg",
+      "director": "Daniel Chong",
+      "cast": [
+        "Piper Curda",
+        "Bobby Moynihan",
+        "Jon Hamm"
+      ],
+      "tmdbId": 1327819,
+      "genre": "Neuheiten",
+      "url": "https://www.amazon.de/gp/video/detail/B0GVV8NZHF?&linkCode=ll2&tag=ajsretro-21&linkId=06cf36381db5f9f2c6a4eabaf2c5c1ff&ref_=as_li_ss_tl"
+    },
     {
       "title": "Scary Movie 6",
       "originalTitle": "Scary Movie",
@@ -424,6 +449,30 @@
       "url": "https://www.amazon.de/gp/video/detail/B0HG3RRG61?&linkCode=ll2&tag=ajsretro-21&linkId=ebca7c74d29d5b0ab1dc2ecd7e69f3e0&ref_=as_li_ss_tl"
     },
     {
+      "title": "Coyote vs. ACME",
+      "originalTitle": "Coyote vs. Acme",
+      "year": "2026",
+      "genres": [
+        "Komödie",
+        "Abenteuer",
+        "Familie",
+        "Animation"
+      ],
+      "runtime": "101",
+      "rating": "8.1",
+      "overview": "Nach all den Jahren vergeblicher Liebesmüh hat Willi Kojote es satt, dass bisher jedes einzelne Produkt der ACME Corporation eine erfolgreiche Jagd auf den Road Runner vereitelt hat. Kojote beschließt deshalb, das Unternehmen für seine mangelhafte Ware in die Verantwortung zu nehmen, und engagiert den ebenso glück- wie mittellosen Anwalt Kevin Avery, um gegen ACME vor Gericht zu ziehen. Als der herausfindet, dass die Rechtsabteilung des Konzerns von Buddy Crane geleitet wird, dem selbstgefälligen Chef seiner ehemaligen Kanzlei, gibt er alles, um den Prozess zu gewinnen.",
+      "poster": "https://image.tmdb.org/t/p/w500/a9ZtPlWzJEMAW3A5TSSMKyCQaSg.jpg",
+      "director": "Dave Green",
+      "cast": [
+        "Will Forte",
+        "Lana Condor",
+        "John Cena"
+      ],
+      "tmdbId": 1204680,
+      "genre": "Neuheiten",
+      "url": "https://www.amazon.de/gp/video/detail/B0HG6GWWYQ?&linkCode=ll2&tag=ajsretro-21&linkId=defd5f4aa289a72364e6084e25b64c53&ref_=as_li_ss_tl"
+    },
+    {
       "title": "Mavka - Die wahre Legende",
       "originalTitle": "Мавка. Справжній міф",
       "year": "2026",
@@ -557,50 +606,6 @@
       "url": "https://www.amazon.de/gp/video/detail/B0GPLDG2GX?&linkCode=ll2&tag=ajsretro-21&linkId=f3622ddb3d9a1ba76b53e5249f876e19&ref_=as_li_ss_tl"
     },
     {
-      "title": "Tides Of Fear",
-      "originalTitle": "Above & Below",
-      "year": "2026",
-      "genres": [
-        "Thriller",
-        "Krimi"
-      ],
-      "runtime": "95",
-      "rating": "5.9",
-      "overview": "Für ein paar Freunde wird der Urlaub auf dem Meer samt Hai-Sichtung plötzlich zum Albtraum. Denn gerade als Tatiana (Laura Marano) mit ihrer Freundin im Käfig unter Wasser ist, entdeckt einer ihrer Freunde, dass dass Boot von einem Kartellboss (Antonio Banderas) auch zum Drogenschmuggel genutzt wird. Natürlich können die Gangster es nicht zulassen, dass jemand davon erfährt. So geraten die jungen Frauen schnell zwischen zwei tödliche Fronten. Über ihnen wartet eine bewaffnete Crew und rund um sie kreisen die vom ersten Blut angelockten Haie...",
-      "poster": "https://image.tmdb.org/t/p/w500/iF9zxk21zj7I1m1mS0k3lTUaUKX.jpg",
-      "director": "Jesse V. Johnson",
-      "cast": [
-        "Laura Marano",
-        "Christina Ochoa",
-        "Mario Tardón"
-      ],
-      "tmdbId": 1514682,
-      "genre": "Neuheiten",
-      "url": "https://www.amazon.de/gp/video/detail/B0HL4FDN4J?&linkCode=ll2&tag=ajsretro-21&linkId=8eb737b34d068757adfaf22b01b89e55&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Forbidden Fruits",
-      "originalTitle": "Forbidden Fruits",
-      "year": "2026",
-      "genres": [
-        "Horror",
-        "Komödie"
-      ],
-      "runtime": "103",
-      "rating": "5.8",
-      "overview": "In einem Einkaufszentrum führt Apple zusammen mit den Kolleginnen Cherry und Fig einen geheimen Hexenkult. Die neue Mitarbeiterin Pumpkin hinterfragt ihre Schwesternschaft, wodurch sie sich ihrer inneren Dunkelheit stellen müssen.",
-      "poster": "https://image.tmdb.org/t/p/w500/u1iNn4AHQ5qFEVWzU6wRVvte6ST.jpg",
-      "director": "Meredith Alloway",
-      "cast": [
-        "Lili Reinhart",
-        "Alexandra Shipp",
-        "Victoria Pedretti"
-      ],
-      "tmdbId": 1450527,
-      "genre": "Neuheiten",
-      "url": "https://www.amazon.de/gp/video/detail/B0GXQ8X5VP?&linkCode=ll2&tag=ajsretro-21&linkId=6d5b60540122a04d677cf2fcc7695005&ref_=as_li_ss_tl"
-    },
-    {
       "title": "One Night Only",
       "originalTitle": "One Night Only",
       "year": "2026",
@@ -709,6 +714,29 @@
       "tmdbId": 1337562,
       "genre": "RomCom",
       "url": "https://www.amazon.de/gp/video/detail/B0GK8BZ7FM?&linkCode=ll2&tag=ajsretro-21&linkId=aa1dc6ff85bac30ee1976d4df35b5dc6&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "The Best You Can",
+      "originalTitle": "The Best You Can",
+      "year": "2025",
+      "genres": [
+        "Komödie",
+        "Liebesfilm",
+        "Drama"
+      ],
+      "runtime": "103",
+      "rating": "7.0",
+      "overview": "Cynthia Rand ist eine eher steife New Yorkerin, verheiratet mit einem brillanten Professor, der 25 Jahre älter ist als sie. Sie spürt die Auswirkungen des fortschreitenden Alters ihres Mannes auf ihre Beziehung, als ihre Welt durch die Ankunft des cleveren, aber chronisch erfolglosen Wachmanns Stan Olszewski völlig auf den Kopf gestellt wird. Diese geistreiche Romantikkomödie bringt Bacon und Sedgwick nach 20 Jahren erstmals wieder gemeinsam auf die Leinwand.",
+      "poster": "https://image.tmdb.org/t/p/w500/3CDpR3iYODxVAiscUgYkqct0zRu.jpg",
+      "director": "Michael J. Weithorn",
+      "cast": [
+        "Kyra Sedgwick",
+        "Kevin Bacon",
+        "Judd Hirsch"
+      ],
+      "tmdbId": 1238379,
+      "genre": "RomCom",
+      "url": "https://www.amazon.de/gp/video/detail/B0FVSM855Z?&linkCode=ll2&tag=ajsretro-21&linkId=d15fdb6ec40bd8d745682ba7206384bb&ref_=as_li_ss_tl"
     },
     {
       "title": "Magic Mike: The Last Dance",
@@ -1154,28 +1182,6 @@
       "tmdbId": 6022,
       "genre": "RomCom",
       "url": "https://www.amazon.de/gp/video/detail/B0GXKKMFX9?&linkCode=ll2&tag=ajsretro-21&linkId=9533aa1db541eccdba4f3dcbb348cc44&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Little Children",
-      "originalTitle": "Little Children",
-      "year": "2006",
-      "genres": [
-        "Drama",
-        "Liebesfilm"
-      ],
-      "runtime": "137",
-      "rating": "7.1",
-      "overview": "Sarah ist verheiratet und lebt mit ihrem Mann und ihrer Tochter in einer kleinen Vorstadt. Sie ist den ganzen Tag zu Hause und kümmert sich um die Tochter und den Haushalt. Sarah langweilt sich furchtbar und erinnert sich an all die Träume, die sie einst hatte. Auf dem Spielplatz lernt sie Brad kennen. Brad ist der Mann einer erfolgreichen Geschäftsfrau und kümmert sich um den gemeinsamen Sohn, während seine Frau Karriere macht. Brad und Sarah fangen eine Affäre an. Die beiden wollen zusammen ein neues Leben anfangen, doch als ein Kinderschänder, der soeben seine Strafe abgesessen hat zurück in die Stadt kommt geht es vorerst darum ihre Kinder zu schützen.",
-      "poster": "https://image.tmdb.org/t/p/w500/so9xla7b7WfFiarDwOukhQpRuyd.jpg",
-      "director": "Todd Field",
-      "cast": [
-        "Kate Winslet",
-        "Patrick Wilson",
-        "Jennifer Connelly"
-      ],
-      "tmdbId": 1440,
-      "genre": "RomCom",
-      "url": "https://www.amazon.de/gp/video/detail/B0FX3HPF42?&linkCode=ll2&tag=ajsretro-21&linkId=1481854b09f95a1643b791de161cda88&ref_=as_li_ss_tl"
     },
     {
       "title": "Power Ballad - Der Song meines Lebens",
@@ -1759,6 +1765,29 @@
       "url": "https://www.amazon.de/gp/video/detail/B0FWDSR9YW?&linkCode=ll2&tag=ajsretro-21&linkId=0d3e07483f866a52e02aa73555fdaeb9&ref_=as_li_ss_tl"
     },
     {
+      "title": "The Choral",
+      "originalTitle": "The Choral",
+      "year": "2025",
+      "genres": [
+        "Komödie",
+        "Drama",
+        "Musik"
+      ],
+      "runtime": "113",
+      "rating": "6.4",
+      "overview": "Yorkshire, 1916. Die männlichen Mitglieder eines Chors melden sich freiwillig zum Ersten Weltkrieg, sodass der anspruchsvolle Dr. Guthrie nun Teenager rekrutieren muss. Gemeinsam erleben sie die Freude am Singen, während die jungen Männer mit ihrer bevorstehenden Einberufung ringen.",
+      "poster": "https://image.tmdb.org/t/p/w500/yQtms7CSM0CE0W6dYbLLAATb5rL.jpg",
+      "director": "Nicholas Hytner",
+      "cast": [
+        "Ralph Fiennes",
+        "Roger Allam",
+        "Mark Addy"
+      ],
+      "tmdbId": 1262815,
+      "genre": "Drama",
+      "url": "https://www.amazon.de/gp/video/detail/B0FWF8SVNY?&linkCode=ll2&tag=ajsretro-21&linkId=763b4fe73cda814e469637c4628603bf&ref_=as_li_ss_tl"
+    },
+    {
       "title": "Dreams - Gefährliches Verlangen",
       "originalTitle": "Dreams: Sueños",
       "year": "2025",
@@ -1782,6 +1811,28 @@
       "url": "https://www.amazon.de/gp/video/detail/B0GZ886YY9?&linkCode=ll2&tag=ajsretro-21&linkId=f7fa78e3d7f433ef2731c5b6b9207c64&ref_=as_li_ss_tl"
     },
     {
+      "title": "Blue Moon",
+      "originalTitle": "Blue Moon",
+      "year": "2025",
+      "genres": [
+        "Historie",
+        "Drama"
+      ],
+      "runtime": "100",
+      "rating": "6.7",
+      "overview": "Am Abend des 31. März 1943 erlebt der berühmte US-amerikanische Songtexter Lorenz Hart einen der emotionalen Tiefpunkte seines bisherigen Lebens. Denn während sein ehemaliger Partner, der Komponist Richard Rodgers, in der Bar Sardi’s triumphal den Erfolg seiner neuen Musical-Produktion „Oklahoma!“ feiert, wird Hart mit der schmerzlichen Erkenntnis konfrontiert, dass seine eigene Karriere im Schatten des Erfolges seines Partners langsam aber sicher verblasst ist. Der Abend markiert damit einen Wendepunkt in Harts Leben, der von Zweifeln, Selbstkritik und einer tiefen Lebenskrise geprägt ist.",
+      "poster": "https://image.tmdb.org/t/p/w500/ijn4lOOP84YksaBQUpmAYmtkTW2.jpg",
+      "director": "Richard Linklater",
+      "cast": [
+        "Ethan Hawke",
+        "Bobby Cannavale",
+        "Andrew Scott"
+      ],
+      "tmdbId": 1299655,
+      "genre": "Drama",
+      "url": "https://www.amazon.de/gp/video/detail/B0GXXWMY49?&linkCode=ll2&tag=ajsretro-21&linkId=4ee43eebf67b7d0fe8fc00650a376cd8&ref_=as_li_ss_tl"
+    },
+    {
       "title": "My Dead Friend Zoe",
       "originalTitle": "My Dead Friend Zoe",
       "year": "2024",
@@ -1803,6 +1854,27 @@
       "tmdbId": 1128505,
       "genre": "Drama",
       "url": "https://www.amazon.de/gp/video/detail/B0DY7M7FWM?&linkCode=ll2&tag=ajsretro-21&linkId=0e1bdc9f34c52dbf6aa3c6de7113df71&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Soul on Fire",
+      "originalTitle": "Soul on Fire",
+      "year": "2025",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "111",
+      "rating": "7.4",
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/iUMmG3Q0JyAuSx9QpIiMFhI5zDo.jpg",
+      "director": "Sean McNamara",
+      "cast": [
+        "Joel Courtney",
+        "William H. Macy",
+        "James McCracken"
+      ],
+      "tmdbId": 1196791,
+      "genre": "Drama",
+      "url": "https://www.amazon.de/gp/video/detail/B0FSJ1LNQ3?&linkCode=ll2&tag=ajsretro-21&linkId=8bfdc38843f1055f5d840488a17361d6&ref_=as_li_ss_tl"
     },
     {
       "title": "Der Brutalist",
@@ -2070,6 +2142,28 @@
       "url": "https://www.amazon.de/gp/video/detail/B0FR99338F?&linkCode=ll2&tag=ajsretro-21&linkId=5dd69ec234a270c458b85a7d600f9b3c&ref_=as_li_ss_tl"
     },
     {
+      "title": "Life of Pi - Schiffbruch mit Tiger",
+      "originalTitle": "Life of Pi",
+      "year": "2012",
+      "genres": [
+        "Abenteuer",
+        "Drama"
+      ],
+      "runtime": "127",
+      "rating": "7.4",
+      "overview": "Wie man 227 Tage auf hoher See mit einem Bengalischen Tiger unbeschadet überstehen kann, das zeigt Schiffbruch mit Tiger. Piscine Molitor Patel, kurz Pi, ist ein junger Inder, der mit seiner Familie in Pondicherry lebt, wo sein Vater einen Zoo besitzt. Als sie aus politischen Gründen nach Kanada auswandern müssen, wird der Zoo verkauft und mit ihm ein Großteil der Tiere. Den Rest nimmt die Familie mit an Bord eines Frachters, der sie in die neue Heimat bringen soll. Doch auf der Überfahrt kommt es zu einer Havarie und nur Pi kann sich als einziger Überlebender in ein Beiboot retten. Mit vier nicht-menschlichen Ausnahmen: Weitere „Passagiere“ im Rettungsboot sind eine Hyäne, ein am Bein verletztes Zebra, ein Orang-Utan und ein ausgewachsener Tiger namens Richard Parker. Wie und unter welchen Opfern Pi diese entbehrungsreiche Odyssee überlebt, davon berichtet der mittlerweile erwachsene Pi.",
+      "poster": "https://image.tmdb.org/t/p/w500/eeLve6g5O99vIPXhhAxY6QE2v6r.jpg",
+      "director": "Ang Lee",
+      "cast": [
+        "Suraj Sharma",
+        "Irrfan Khan",
+        "Ayush Tandon"
+      ],
+      "tmdbId": 87827,
+      "genre": "Drama",
+      "url": "https://www.amazon.de/gp/video/detail/B0HQ6J74H2?&linkCode=ll2&tag=ajsretro-21&linkId=bdc67a87490bb49192b40e4bd1d1c827&ref_=as_li_ss_tl"
+    },
+    {
       "title": "Die Jagd",
       "originalTitle": "Jagten",
       "year": "2012",
@@ -2089,49 +2183,6 @@
       "tmdbId": 103663,
       "genre": "Drama",
       "url": "https://www.amazon.de/gp/video/detail/B0GX89MJQ3?&linkCode=ll2&tag=ajsretro-21&linkId=d1966d546cac9c7db2cad96dd7ac2516&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Young Adult",
-      "originalTitle": "Young Adult",
-      "year": "2011",
-      "genres": [
-        "Komödie",
-        "Drama"
-      ],
-      "runtime": "94",
-      "rating": "5.8",
-      "overview": "Einst war Mavis Gary das begehrteste Mädchen der gesamten Highschool. Die attraktivsten Jungs waren verrückt nach ihr, die Welt stand ihr offen. Jetzt ist sie 37 Jahre alt. Und steht vor einem Trümmerhaufen: Sie ist frisch geschieden, die Jugendbuchreihe, die sie als Ghostwriterin verfasst, soll eingestellt werden, sie trinkt eindeutig zu viel, das Leben zieht an ihr vorbei. Bis sie erfährt, dass Buddy Slade, ihre große Jugendliebe von damals, Vater geworden ist. Mavis weiß, was sie zu tun hat: Sie will ihn aus seinem spießigen Familienleben befreien und endlich an seiner Seite das Leben mit ihm leben, das sie sich immer erträumt hat. Doch die Rückkehr in ihre Vergangenheit erweist sich als viel schwieriger als gedacht...",
-      "poster": "https://image.tmdb.org/t/p/w500/dktDlEw0eKMXpUfPjmCxXRbO132.jpg",
-      "director": "Jason Reitman",
-      "cast": [
-        "Charlize Theron",
-        "Patton Oswalt",
-        "Patrick Wilson"
-      ],
-      "tmdbId": 57157,
-      "genre": "Drama",
-      "url": "https://www.amazon.de/gp/video/detail/B0H4WPNM6C?&linkCode=ll2&tag=ajsretro-21&linkId=dabf8c73ea289b263b45f573c9210347&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Cheyenne - This must be the place",
-      "originalTitle": "This Must Be the Place",
-      "year": "2011",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "118",
-      "rating": "7.0",
-      "overview": "Einst war Cheyenne ein gefeierter Rockstar. Jetzt ist er 50 Jahre alt und sieht immer noch so aus wie damals, ein Goth mit schwarzen, toupierten Haaren, weiß geschminktem Gesicht und rotem Lippenstift. Seit Jahren lebt er zurückgezogen mit seiner Frau Jane in einer Villa in Dublin, immer sachte schwankend zwischen gepflegter Langeweile und nagender Depression. Der Tod seines Vaters, mit dem er seit 30 Jahren nicht gesprochen hat, führt ihn zurück nach New York. Dort erfährt er von der Besessenheit seines Vaters: Rache zu nehmen für eine schwerwiegende Demütigung, die er erfahren musste. Cheyenne beschließt, die Suche seines Vaters fortzuführen. Und begibt sich auf eine Reise, die ihn ins Herz der USA und zu sich selbst führt.",
-      "poster": "https://image.tmdb.org/t/p/w500/vxGq0l2kYOAWnAO8V2bLTIDARLa.jpg",
-      "director": "Paolo Sorrentino",
-      "cast": [
-        "Sean Penn",
-        "Olwen Fouéré",
-        "Eve Hewson"
-      ],
-      "tmdbId": 53487,
-      "genre": "Drama",
-      "url": "https://www.amazon.de/gp/video/detail/B0HMBH1C9B?&linkCode=ll2&tag=ajsretro-21&linkId=4f5f49351a712d5ac8be51c4d7c768a0&ref_=as_li_ss_tl"
     },
     {
       "title": "The Social Network",
@@ -2200,49 +2251,27 @@
       "url": "https://www.amazon.de/gp/video/detail/B0HKJQLHFV?&linkCode=ll2&tag=ajsretro-21&linkId=07177ef30fe6fadb14e2558c6d73d434&ref_=as_li_ss_tl"
     },
     {
-      "title": "Die Schachspielerin",
-      "originalTitle": "Joueuse",
-      "year": "2009",
+      "title": "One Battle After Another",
+      "originalTitle": "One Battle After Another",
+      "year": "2025",
       "genres": [
-        "Komödie",
-        "Drama"
+        "Thriller",
+        "Krimi",
+        "Komödie"
       ],
-      "runtime": "100",
-      "rating": "6.6",
-      "overview": "In Elenies Leben ist alles in bester Ordnung. Sie ist glücklich verheiratet, hat zwei bezaubernde Kinder und liebt ihren Hob als Zimmermödchen im Dionysos auf Naxos. Doch eines Tages stößt Eleni beim Aufräumen versehentlich eine Schachfigur einer noch nicht beendeten Partie um. Verlegen stellt sie die Figur des Springers neben das Brett. Doch die Faszination des Spiels lässt sie nicht mehr los, denn für Eleni verbirgt sich dahinter eine neue, ungeheuer aufregende Welt. Heimlich beginnt sie, das vielleicht älteste und komplizierteste Spiel der Welt zu lernen. Und stellt sich dabei immer wieder die Frage, ob ein einfaches Zimmermädchen aus Naxos diesen ungewöhnlichen Traum überhaupt erfüllen darf.",
-      "poster": "https://image.tmdb.org/t/p/w500/gz2FXzpkhG3QV1DMsmuIprbBRrv.jpg",
-      "director": "Caroline Bottaro",
+      "runtime": "162",
+      "rating": "7.3",
+      "overview": "Vor 16 Jahren hat die Widerstandsgruppe namens „French 75“ auf einen Schlag 200 Häftlinge aus den Fängen des skrupellosen United States Immigration and Customs Enforcement – kurz: ICE – befreit. Danach verschwanden die Widerständler, darunter auch der von allen nur Ghetto Pat genannte Bob Ferguson, von der Bildfläche. Heute ist Bob getrieben von Paranoia, denn er fürchtet, dass es der damalige ICE-Colonel Steven J. Lockjaw immer noch auf ihn abgesehen hat.",
+      "poster": "https://image.tmdb.org/t/p/w500/5k2WV1i6jcnbPmRhoXSEQWQGT9u.jpg",
+      "director": "Paul Thomas Anderson",
       "cast": [
-        "Sandrine Bonnaire",
-        "Kevin Kline",
-        "Francis Renaud"
+        "Leonardo DiCaprio",
+        "Sean Penn",
+        "Chase Infiniti"
       ],
-      "tmdbId": 42973,
-      "genre": "Drama",
-      "url": "https://www.amazon.de/gp/video/detail/B00OL2XW94?&linkCode=ll2&tag=ajsretro-21&linkId=18f45168fde23bab3c1f445dee30d987&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Die Bienenhüterin",
-      "originalTitle": "The Secret Life of Bees",
-      "year": "2008",
-      "genres": [
-        "Familie",
-        "Abenteuer",
-        "Drama"
-      ],
-      "runtime": "110",
-      "rating": "7.5",
-      "overview": "Die 14-Jährige Lily sucht gemeinsam mit ihrem farbigen Kindermädchen Rosaleen Unterschlupf bei den Boatwright-Schwestern in South Carolina. Auf der Flucht vor ihrem einsamen Leben und ihrem gewalttätigen Vater, sucht sie nach der Wahrheit um den Tod ihrer Mutter und hofft Antworten in dem kleinen Städtchen zu finden. Doch zunächst findet sie die Wärme und Herzlichkeit der Boatwright-Schwestern, die ihnen das Imkern zeigen, und ihnen einen Ort der Ruhe schenken.",
-      "poster": "https://image.tmdb.org/t/p/w500/y4O1sCvcR4vUKHmzISwBOE57S4g.jpg",
-      "director": "Gina Prince-Bythewood",
-      "cast": [
-        "Dakota Fanning",
-        "Queen Latifah",
-        "Jennifer Hudson"
-      ],
-      "tmdbId": 12837,
-      "genre": "Drama",
-      "url": "https://www.amazon.de/gp/video/detail/B0B8S4VJ95?&linkCode=ll2&tag=ajsretro-21&linkId=b4a922764363751ed2261fc075c85e7b&ref_=as_li_ss_tl"
+      "tmdbId": 1054867,
+      "genre": "Action",
+      "url": "https://www.amazon.de/gp/video/detail/B0FR5X1G6M?&linkCode=ll2&tag=ajsretro-21&linkId=16bd6e21e1696bb3eaa5593cb72ad7f7&ref_=as_li_ss_tl"
     },
     {
       "title": "Hunting Season - Blutige Fährte",
@@ -2357,6 +2386,29 @@
       "tmdbId": 336843,
       "genre": "Action",
       "url": "https://www.amazon.de/gp/video/detail/B0DFJS1HVX?&linkCode=ll2&tag=ajsretro-21&linkId=d3a6d117dc11db0e9d5fd63f6792ccfa&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "First Kill",
+      "originalTitle": "First Kill",
+      "year": "2017",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Krimi"
+      ],
+      "runtime": "97",
+      "rating": "5.7",
+      "overview": "Der junge Vater und erfolgreiche Wall-Street-Broker Will versucht, mehr Zeit mit seinem Sohn Danny zu verbringen und nimmt seine Familie mit auf einen Trip in die Wildnis. Sie verbringen die Zeit in einer abgelegenen Hütte, in der Will aufwuchs. Als Will und Danny zusammen jagen gehen wollen, werden sie plötzlich Zeuge eines schockierenden Schusswechsels; das Opfer der Attacke ist verwundet, scheint aber am Leben zu sein. Die beiden nehmen den Verletzten mit zu ihrer Hütte und leisten erste Hilfe – eine Tat, die sie bald schon bereuen werden: Der Fremde nimmt Danny als Geisel. Will muss sich mit dem lokalen Polizeichef zusammentun, um den Entführer zu stellen.",
+      "poster": "https://image.tmdb.org/t/p/w500/ggTS6od4x2Xjzg94BRKQLrVFQzM.jpg",
+      "director": "Steven C. Miller",
+      "cast": [
+        "Bruce Willis",
+        "Hayden Christensen",
+        "Ty Joseph Shelton"
+      ],
+      "tmdbId": 410554,
+      "genre": "Action",
+      "url": "https://www.amazon.de/gp/video/detail/B07WLL36GR?&linkCode=ll2&tag=ajsretro-21&linkId=22f2dbbd3e605f432e2410f4c06e0607&ref_=as_li_ss_tl"
     },
     {
       "title": "Jack Reacher - Kein Weg zurück",
@@ -2726,52 +2778,6 @@
       "tmdbId": 7459,
       "genre": "Action",
       "url": "https://www.amazon.de/gp/video/detail/B0B6GMW2G8?&linkCode=ll2&tag=ajsretro-21&linkId=829385766e6427340b8f70523e8fe43e&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Scorpion King - Aufstieg eines Kriegers",
-      "originalTitle": "The Scorpion King 2: Rise of a Warrior",
-      "year": "2008",
-      "genres": [
-        "Action",
-        "Abenteuer",
-        "Fantasy"
-      ],
-      "runtime": "109",
-      "rating": "4.7",
-      "overview": "Der 13jährige Mathayus wird Zeuge, wie sein Vater von seinem neidischen Rivalen Sargon entführt und ermordet wird. Sieben Jahre lang lässt sich Mathayus vom Orden des Schwarzen Skorpions zu einer perfekten Kampfmaschine ausbilden, um seinen Vater rächen zu können. Doch um den mächtigen Sargon besiegen zu können, benötigt Mathayus ein verwunschenes Schwert aus der Unterwelt. So macht er sich mit der mutigen Layla, dem griechischen Autoren Ari und dem befreiten Gefangenen Fong auf eine atemberaubende Odyssee auf.",
-      "poster": "https://image.tmdb.org/t/p/w500/q1bY3qFTIeF3tNkME7K7mbcTG4I.jpg",
-      "director": "Russell Mulcahy",
-      "cast": [
-        "Michael Copon",
-        "Randy Couture",
-        "Karen David"
-      ],
-      "tmdbId": 13486,
-      "genre": "Action",
-      "url": "https://www.amazon.de/gp/video/detail/B0DQYSF6P2?&linkCode=ll2&tag=ajsretro-21&linkId=02d73d931f52d20cb8ae9d0d2d0b43de&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Flags of Our Fathers",
-      "originalTitle": "Flags of Our Fathers",
-      "year": "2006",
-      "genres": [
-        "Kriegsfilm",
-        "Drama",
-        "Historie"
-      ],
-      "runtime": "132",
-      "rating": "6.9",
-      "overview": "Fünf US-Marines und ein Navy-Sanitäter hissen im Feburar 1945 während der blutigen Schlacht um die japanische Pazifikinsel Iwo Jima eine amerikanische Flagge auf dem Berg Suribachi. Die Fotografie geht um die Welt und die US-Regierung setzt sie zu Propagandazwecken ein, als Sinnbild für den ungebrochenen amerikanischen Siegeswillen. Drei der abgelichteten Soldaten überleben letzten Endes und werden von der Front abgezogen. John \"Doc\" Bradley, der Indianer Ira Hayes und Rene Gagnon ziehen daraufhin als \"Kriegshelden\" durch die Heimat. Nach außen hin spielen sie ihre Rolle perfekt und sorgen für neue Hoffnung bei den Daheimgebliebenen. Doch die Geschichte, die der Bevölkerung erzählt wird, ist eine andere, wie sie sich im Pazifikkrieg wirklich abgespielt hat und die drei Heimkehrer wählen innerlich ganz unterschiedliche Wege, um mit den Geschehnissen fertig zu werden.",
-      "poster": "https://image.tmdb.org/t/p/w500/4IHVQkn54YEcE7axFziSUHNY2YH.jpg",
-      "director": "Clint Eastwood",
-      "cast": [
-        "Ryan Phillippe",
-        "Jesse Bradford",
-        "Adam Beach"
-      ],
-      "tmdbId": 3683,
-      "genre": "Action",
-      "url": "https://www.amazon.de/gp/video/detail/B0CPBQ183S?&linkCode=ll2&tag=ajsretro-21&linkId=811e10028dfb32a998e0d41e70ca8de9&ref_=as_li_ss_tl"
     },
     {
       "title": "Collateral",
@@ -4015,7 +4021,7 @@
       "rating": "4.7",
       "overview": "Der Episodenfilm Berlin, I Love You führt unterschiedlichste Liebende in der deutschen Hauptstadt in neun verschiedenen Liebesgeschichten zusammen.  Berlin, I Love You - oder Berlin, ick liebe dir wie manch Einheimischer vielleicht sagen würde - führt ganz verschiedene Männer und Frauen in der Stadt an der Spree zusammen und erzählt ihre Liebesgeschichten. Sowohl an bekannten Orten der deutschen Hauptstadt als auch in versteckteren Ecken kommen Gefühle zum Vorschein und neue wie alte Beziehungen erblühen.",
       "poster": "https://image.tmdb.org/t/p/w500/m1DImRNYuNe0nvFuScMhYI200Gg.jpg",
-      "director": "Dani Levy",
+      "director": "Dennis Gansel",
       "cast": [
         "Keira Knightley",
         "Helen Mirren",
@@ -4416,7 +4422,7 @@
       "rating": "7.6",
       "overview": "Bei unterirdischen Reparaturarbeiten werden die Klempner Mario und Luigi durch eine geheimnisvolle Röhre in eine magische neue Welt gesaugt. Als die Brüder dort getrennt werden, begibt Mario sich auf eine gigantische Reise, um Luigi zu finden. Mit der Unterstützung des Pilzkönigreichbewohners Toad und dank eines Trainings von Princess Peach, der willensstarken Herrscherin des Pilzkönigreiches, entdeckt Mario dabei ungeahnte Kräfte in sich.",
       "poster": "https://image.tmdb.org/t/p/w500/iH0DprDjxfLQZdiKeHlll0Drx9X.jpg",
-      "director": "Aaron Horvath",
+      "director": "Michael Jelenic",
       "cast": [
         "Chris Pratt",
         "Anya Taylor-Joy",
@@ -4705,7 +4711,7 @@
       "rating": "6.7",
       "overview": "Nachdem seine neueste Kreation versehentlich das Stadtzentrum zerstört undanschließend Richtung Himmel schießt, fürchtet Flint Lockwood zunächst, dass seine Erfinderkarriere hiermit beendet sei. Doch dann geschieht das Unglaubliche: Es regnet köstliche Cheeseburger - seine Maschine funktioniert! Aber die Menschen können von den Leckereien einfach nicht genug bekommen, bis der Apparat durchdreht und gigantische Spaghetti-Tornados mit riesigen Fleischbällchen auf die Erde loslässt. Mit Hilfe der Wetterreporterin Sam Sparks und seinem Assistenten Steve, einem sprechenden Affen, muss Flint eine Möglichkeit finden, die wildgewordene Maschine abzuschalten, bevor die Welt unter den megagroßen Fleischklößen begraben wird.",
       "poster": "https://image.tmdb.org/t/p/w500/spgRKedpT0vcBtc7kB7ZXA4dDrF.jpg",
-      "director": "Phil Lord",
+      "director": "Christopher Miller",
       "cast": [
         "Bill Hader",
         "Anna Faris",
@@ -7217,7 +7223,7 @@
       "rating": "4.8",
       "overview": "Bei einem Massaker an weißen Siedlern wird jeder getötet, nur eine hochschwangere Frau wird von den friedlichen Apachen gerettet. Zwar stirbt sie, doch ihr Kind kann überleben und wächst unter den Namen \"Leuchtender Stern\" als Sohn des Häuptlings auf. Als er im Streit um eine Frau seinen Bruder \"Schwarzer Wolf\" unbeabsichtigt tötet, wird er in die Welt der Weißen entsendet, um dort seine Wurzeln zu ergründen.",
       "poster": "https://image.tmdb.org/t/p/w500/rXqsKyipvdtFHBEZGi2bWhqb8E2.jpg",
-      "director": "Bruno Mattei",
+      "director": "Claudio Fragasso",
       "cast": [
         "Sebastian Harrison",
         "Lola Forner",
