@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T04:55:00.769Z",
+  "generatedAt": "2026-12-26T11:47:15.421Z",
   "shelves": [
     {
       "genre": "Alex' Tips",
       "room": 1,
       "wall": "back",
-      "count": 0
+      "count": 24
     },
     {
       "genre": "Neuheiten",
@@ -23,13 +23,13 @@
       "genre": "X-Mas",
       "room": 1,
       "wall": "back",
-      "count": 20
+      "count": 23
     },
     {
       "genre": "RomCom",
       "room": 1,
       "wall": "left",
-      "count": 23
+      "count": 24
     },
     {
       "genre": "Leichte Kost",
@@ -47,7 +47,7 @@
       "genre": "Animation",
       "room": 1,
       "wall": "left",
-      "count": 22
+      "count": 24
     },
     {
       "genre": "Drama",
@@ -59,7 +59,7 @@
       "genre": "Dokus",
       "room": 1,
       "wall": "right",
-      "count": 13
+      "count": 20
     },
     {
       "genre": "Sportfilme",
@@ -71,7 +71,7 @@
       "genre": "Deutsches Kino",
       "room": 1,
       "wall": "right",
-      "count": 23
+      "count": 24
     },
     {
       "genre": "Action",
@@ -113,7 +113,7 @@
       "genre": "Western",
       "room": 2,
       "wall": "right",
-      "count": 21
+      "count": 24
     },
     {
       "genre": "Eastern",
@@ -449,6 +449,28 @@
       "url": "https://www.amazon.de/gp/video/detail/B0HG3RRG61?&linkCode=ll2&tag=ajsretro-21&linkId=ebca7c74d29d5b0ab1dc2ecd7e69f3e0&ref_=as_li_ss_tl"
     },
     {
+      "title": "How to Lose a Popularity Contest",
+      "originalTitle": "How to Lose a Popularity Contest",
+      "year": "2026",
+      "genres": [
+        "Liebesfilm",
+        "Komödie"
+      ],
+      "runtime": "103",
+      "rating": "5.5",
+      "overview": "Um ihren Ex-Freund Rowan zurückzugewinnen, will die ehrgeizige Ellie (Sara Waisglass) beweisen, dass die Wahl zum Schülersprecher nichts weiter als ein Beliebtheitswettbewerb ist, bei dem er keine Chance hat. Dafür überredet sie ausgerechnet den Highschool-Schwarm und ihren persönlichen Erzfeind Nate (Chase „Huddy“ Hudson), sich ebenfalls aufstellen zu lassen. Gewinnt er, behält sie recht. Doch ihr sorgfältig ausgearbeiteter Plan läuft zunehmend aus dem Ruder, als sie Nate im Lauf der Kampagne unerwartet von einer ganz neuen Seite kennenlernt ...",
+      "poster": "https://image.tmdb.org/t/p/w500/9lmyPaz7yTabWW2yiAkw952CvRQ.jpg",
+      "director": "Stephen S. Campanelli",
+      "cast": [
+        "Sara Waisglass",
+        "Chase Hudson",
+        "Lillian Doucet-Roche"
+      ],
+      "tmdbId": 1480025,
+      "genre": "Neuheiten",
+      "url": "https://www.amazon.de/gp/video/detail/B0GXXNZRX8?&linkCode=ll2&tag=ajsretro-21&linkId=eaa9ff388fc41c19c6f8ad152d20c62f&ref_=as_li_ss_tl"
+    },
+    {
       "title": "Coyote vs. ACME",
       "originalTitle": "Coyote vs. Acme",
       "year": "2026",
@@ -471,30 +493,6 @@
       "tmdbId": 1204680,
       "genre": "Neuheiten",
       "url": "https://www.amazon.de/gp/video/detail/B0HG6GWWYQ?&linkCode=ll2&tag=ajsretro-21&linkId=defd5f4aa289a72364e6084e25b64c53&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Mavka - Die wahre Legende",
-      "originalTitle": "Мавка. Справжній міф",
-      "year": "2026",
-      "genres": [
-        "Liebesfilm",
-        "Fantasy",
-        "Drama",
-        "Horror"
-      ],
-      "runtime": "90",
-      "rating": "7.2",
-      "overview": "Die geheimnisvolle Waldnymphe Mavka ist ein Wesen mit mystischem und zugleich gefährlichem Charme. Gemeinsam mit anderen Waldnymphen und Meerjungfrauen lebt sie in einem magischen Waldsee, aus dem sie alle vier Jahre auftauchen, um Menschen mit dunkler Vergangenheit zu finden und deren Seelen einzufangen. Als sie eines Tages auf den jungen Biologen Lukian trifft, soll sie ihn eigentlich zum See locken. Doch Mavka verliebt sich in ihn – und auch Lukians Gefühle wachsen schneller, als er erwartet hätte. Als die Waldnymphen davon erfahren, tun sie alles, um Mavka zurückzuholen und die Kontrolle über sie zurückzugewinnen.",
-      "poster": "https://image.tmdb.org/t/p/w500/x6LniNaEALxGlsXdC1vZmBULvjF.jpg",
-      "director": "Katya Tsarik",
-      "cast": [
-        "Arina Bocharova",
-        "Ivan Dovzhenko",
-        "В'ячеслав Довженко"
-      ],
-      "tmdbId": 1459612,
-      "genre": "Neuheiten",
-      "url": "https://www.amazon.de/gp/video/detail/B0H5F7RH1X?&linkCode=ll2&tag=ajsretro-21&linkId=e837da8b8d05127a7f6712dc9d897711&ref_=as_li_ss_tl"
     },
     {
       "title": "Hamlet - All That Live Must Die",
@@ -1026,6 +1024,28 @@
       "tmdbId": 193610,
       "genre": "RomCom",
       "url": "https://www.amazon.de/gp/video/detail/B0DM1R9TQ5?&linkCode=ll2&tag=ajsretro-21&linkId=b153e227bcd45abd3d6e8e527e3c8246&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Das hält kein Jahr ..!",
+      "originalTitle": "I Give It a Year",
+      "year": "2013",
+      "genres": [
+        "Komödie",
+        "Liebesfilm"
+      ],
+      "runtime": "97",
+      "rating": "5.5",
+      "overview": "Ein Blick genügt und es ist klar: Nat und Josh gehören zusammen – Hals über Kopf stürzen sie sich in die Ehe. Doch bei der Trauung bleibt dann nicht nur dem Pfarrer das „Hiermit erkläre ich euch…“ im Halse stecken, auch sonst ist niemand so wirklich von dem jungen Glück überzeugt. Und der Alltag gibt ihnen Recht: Unterschiedlicher kann ein Paar kaum sein. Da hilft dann auch keine Paartherapeutin mehr - vor allem wenn diese noch nicht mal selber an die Ehe glaubt – und Joshs bester Freund Danny, für den Takt- und Schamgefühl zwei Fremdwörter sind, gibt dem Ganzen noch den Rest. Als schließlich der smarte Geschäftsmann Guy in Nats Leben tritt und Chloe, Joshs Ex-Flamme, mit der er eigentlich nie offiziell Schluss gemacht hat, wieder auftaucht, ist das Chaos perfekt…",
+      "poster": "https://image.tmdb.org/t/p/w500/oN7sqFiaS3BWxGWtG2TU8bcMDfa.jpg",
+      "director": "Dan Mazer",
+      "cast": [
+        "Rose Byrne",
+        "Anna Faris",
+        "Rafe Spall"
+      ],
+      "tmdbId": 150117,
+      "genre": "RomCom",
+      "url": "https://www.amazon.de/gp/video/detail/B0HJ2C3WH2?&linkCode=ll2&tag=ajsretro-21&linkId=f5c4ada07faf6ee4041231273172188f&ref_=as_li_ss_tl"
     },
     {
       "title": "Lady Vegas",
@@ -1898,6 +1918,51 @@
       "url": "https://www.amazon.de/gp/video/detail/B0F41WLJF9?&linkCode=ll2&tag=ajsretro-21&linkId=1021468edabc7c06002f62a0f9c0ed96&ref_=as_li_ss_tl"
     },
     {
+      "title": "The Immaculate Room",
+      "originalTitle": "The Immaculate Room",
+      "year": "2022",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Drama",
+        "Science Fiction"
+      ],
+      "runtime": "92",
+      "rating": "5.2",
+      "overview": "Mike und Kate, ein junges Paar, erhalten die einmalige Chance, fünf Millionen Dollar zu gewinnen. Die Herausforderung: 50 Tage lang an einem leeren Ort leben. Halten sie 30 Tage durch, gehören ihnen die fünf Millionen. Wie schwer kann das schon sein?",
+      "poster": "https://image.tmdb.org/t/p/w500/6GaT5mG7ORhYex8ackPIpfudMKT.jpg",
+      "director": "Mukunda Michael Dewil",
+      "cast": [
+        "Kate Bosworth",
+        "Emile Hirsch",
+        "Ashley Greene"
+      ],
+      "tmdbId": 806929,
+      "genre": "Drama",
+      "url": "https://www.amazon.de/gp/video/detail/B0FRMKX8YM?&linkCode=ll2&tag=ajsretro-21&linkId=d5b2403a7cc055ec4b5d1643a437c9a0&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "The Old Oak",
+      "originalTitle": "The Old Oak",
+      "year": "2023",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "113",
+      "rating": "7.2",
+      "overview": "Die glorreichen Zeiten liegen längst hinter dem alten Grubendorf im Nordosten Englands. Im The Old Oak genannten Pub treffen sich nun regelmäßig die Arbeiter, die einst unter Tage ihr Werk verrichteten und schließlich ihrer Meinung nach vom System verraten und ausgespuckt wurden. Doch auch diese Stammgäste reichen Pubinhaber TJ Ballantyne nicht, um den Laden vor dem Ruin zu retten. Unruhe in die vergessene Ortschaft bringt auch der Fremdenhass, der den ankommenden Geflüchteten aus Syrien entgegenschlägt. Die sollen in den zahlreichen leerstehenden Häusern des Ortes einquartiert werden und das stößt bei den Alteingesessenen auf wenig Verständnis. Nur TJ Ballantyne verschränkt nicht sofort die Arme, sondern freundet sich mit der jungen Syrerin Yara an. Gemeinsam feilen sie an einem Plan sowohl die Wogen zwischen beiden Lagern zu glätten als auch den Pub zu retten.",
+      "poster": "https://image.tmdb.org/t/p/w500/oTKO8tllsgS7YZcCxHdE0bPZc75.jpg",
+      "director": "Ken Loach",
+      "cast": [
+        "Dave Turner",
+        "Ebla Mari",
+        "Claire Rodgerson"
+      ],
+      "tmdbId": 970348,
+      "genre": "Drama",
+      "url": "https://www.amazon.de/gp/video/detail/B0G9B1XDM6?&linkCode=ll2&tag=ajsretro-21&linkId=7f920c6d4982df9e540ba170e450ee05&ref_=as_li_ss_tl"
+    },
+    {
       "title": "Infinite Storm",
       "originalTitle": "Infinite Storm",
       "year": "2022",
@@ -2119,29 +2184,6 @@
       "url": "https://www.amazon.de/gp/video/detail/B0D8WM7MFG?&linkCode=ll2&tag=ajsretro-21&linkId=59b3206df1f102c5dfdc20c20992050b&ref_=as_li_ss_tl"
     },
     {
-      "title": "Frank",
-      "originalTitle": "Frank",
-      "year": "2014",
-      "genres": [
-        "Komödie",
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": "95",
-      "rating": "6.8",
-      "overview": "Frank gibt in der Band Soronprfbs den Ton an. Er ist sprichwörtlich der Kopf dieser experimentellen Band. Nicht nur bei den Live-Shows trägt der exzentrische Bandleader einen überdimensionalen Pappmaschee-Kopf und jeder glaubt, er hat immense psychische Probleme. Als der junge, veträumte Jon Franks Band beitritt, muss er erst noch lernen, auf was er sich da genau eingelassen hat. Jon soll für den ausgefallenen Keyboarder einspringen. Der erste gemeinsame Auftritt wird ein Desaster, doch Doug, der Manager, lässt Jon trotzdem in der Band. Als die Band nach Irland reist, um ein neues Album aufzunehmen, geht das absurde Abenteuer erst richtig los.",
-      "poster": "https://image.tmdb.org/t/p/w500/cWvksJnSyhxhfWNz7D4mjdBGwPk.jpg",
-      "director": "Lenny Abrahamson",
-      "cast": [
-        "Michael Fassbender",
-        "Domhnall Gleeson",
-        "Maggie Gyllenhaal"
-      ],
-      "tmdbId": 171372,
-      "genre": "Drama",
-      "url": "https://www.amazon.de/gp/video/detail/B0FR99338F?&linkCode=ll2&tag=ajsretro-21&linkId=5dd69ec234a270c458b85a7d600f9b3c&ref_=as_li_ss_tl"
-    },
-    {
       "title": "Life of Pi - Schiffbruch mit Tiger",
       "originalTitle": "Life of Pi",
       "year": "2012",
@@ -2162,27 +2204,6 @@
       "tmdbId": 87827,
       "genre": "Drama",
       "url": "https://www.amazon.de/gp/video/detail/B0HQ6J74H2?&linkCode=ll2&tag=ajsretro-21&linkId=bdc67a87490bb49192b40e4bd1d1c827&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Die Jagd",
-      "originalTitle": "Jagten",
-      "year": "2012",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "111",
-      "rating": "8.1",
-      "overview": "Lucas musste einige Schicksalsschläge hinnehmen, doch jetzt geht es in seinem Leben langsam wieder bergauf. Er hat eine neue Stelle in einem Kindergarten gefunden und auch die hübsche Aushilfe Nadja fühlt sich zu ihm hingezogen. Auch sein Sohn Marcus möchte lieber bei seinem Vater als bei seiner Mutter leben. In den Kindergarten geht die kleine Klara, die Tochter seines besten Freundes Theo, die ihn besonders gut leiden kann. Einer Kindergartenleiterin erzählt Klara, Lucas habe sie geküsst und ihr sein Geschlechtsteil gezeigt, denn dass würden Liebende tun, so habe es ihr großer Bruder ihr erzählt. Lucas ist entsetzt, als er hört, was ihm vorgeworfen wird. Doch da hat das Gerücht schon in der gesamten Nachbarschaft die Runde gemacht. Der unschuldige Lucas fühlt sich sicher und denkt, dass sich alles schon von alleine beruhigen wird, doch das Gegenteil trifft ein: Die Hexenjagd auf ihn nimmt dramatische Züge an.",
-      "poster": "https://image.tmdb.org/t/p/w500/4JiOQyRXlfDpZ4WDpyDzwvFEDEn.jpg",
-      "director": "Thomas Vinterberg",
-      "cast": [
-        "Mads Mikkelsen",
-        "Thomas Bo Larsen",
-        "Annika"
-      ],
-      "tmdbId": 103663,
-      "genre": "Drama",
-      "url": "https://www.amazon.de/gp/video/detail/B0GX89MJQ3?&linkCode=ll2&tag=ajsretro-21&linkId=d1966d546cac9c7db2cad96dd7ac2516&ref_=as_li_ss_tl"
     },
     {
       "title": "The Social Network",
@@ -2283,7 +2304,7 @@
         "Thriller"
       ],
       "runtime": "100",
-      "rating": "7.3",
+      "rating": "7.2",
       "overview": "Als ein zurückgezogen lebender Überlebenskünstler und seine Tochter eine mysteriöse, verletzte Frau aus einem Fluss retten, werden sie in einem tödlichen Netz aus Gewalt und Rache verstrickt, das sie zwingt, sich einem brutalen Verbrecher zu stellen, um zu überleben.",
       "poster": "https://image.tmdb.org/t/p/w500/AjdYHF9dJGHXI4tXOjabD6tyr7H.jpg",
       "director": "Raja Collins",
@@ -2388,6 +2409,29 @@
       "url": "https://www.amazon.de/gp/video/detail/B0DFJS1HVX?&linkCode=ll2&tag=ajsretro-21&linkId=d3a6d117dc11db0e9d5fd63f6792ccfa&ref_=as_li_ss_tl"
     },
     {
+      "title": "xXx - Die Rückkehr des Xander Cage",
+      "originalTitle": "xXx: Return of Xander Cage",
+      "year": "2017",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Krimi"
+      ],
+      "runtime": "107",
+      "rating": "6.1",
+      "overview": "Der unkonventionelle Agent Xander Cage, genannt Triple X, wird reaktiviert. Eine neuartige Waffe bedroht die Menschheit, die Xander in Sicherheit bringen soll. Doch dazu muss er sich mit dem überragenden Kämpfer Xiang und seiner Mannschaft anlegen. Xander stellt sein eigenes Team zusammen, das ganz und gar nicht den Vorstellungen seiner Vorgesetzten entspricht.",
+      "poster": "https://image.tmdb.org/t/p/w500/aqJjQRTmS7QwrBAjmS25nOf4nNS.jpg",
+      "director": "D.J. Caruso",
+      "cast": [
+        "Vin Diesel",
+        "Donnie Yen",
+        "Ruby Rose"
+      ],
+      "tmdbId": 47971,
+      "genre": "Action",
+      "url": "https://www.amazon.de/gp/video/detail/B0HFHL1BLY?&linkCode=ll2&tag=ajsretro-21&linkId=4aac022ebad996cd014ef925724a1d56&ref_=as_li_ss_tl"
+    },
+    {
       "title": "First Kill",
       "originalTitle": "First Kill",
       "year": "2017",
@@ -2409,6 +2453,29 @@
       "tmdbId": 410554,
       "genre": "Action",
       "url": "https://www.amazon.de/gp/video/detail/B07WLL36GR?&linkCode=ll2&tag=ajsretro-21&linkId=22f2dbbd3e605f432e2410f4c06e0607&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Good Time",
+      "originalTitle": "Good Time",
+      "year": "2017",
+      "genres": [
+        "Krimi",
+        "Thriller",
+        "Drama"
+      ],
+      "runtime": "100",
+      "rating": "7.2",
+      "overview": "Kleinganove Connie Nikas raubt gemeinsam mit seinem jüngeren, geistig behinderten Bruder Nick eine Bank aus, doch der Überfall geht schief und Nick wird von der Polizei verhaftet und in den Knast gesteckt. Connie will Nick unbedingt gegen Kaution aus dem Gefängnis holen und versucht, sich das Geld von seiner Freundin Corey zu leihen. Als das nicht klappt, begibt er sich auf eine abenteuerliche Odyssee durch die Unterwelt von New York, um die Kohle auf unlautere Art zusammenzukratzen. Dabei muss er sich nicht nur mit Gangstern herumschlagen, sondern befindet sich auch in einem ständigen Wettlauf gegen die Zeit, denn Nick hat sich im Gefängnis bereits Feinde gemacht und schwebt in akuter Gefahr...",
+      "poster": "https://image.tmdb.org/t/p/w500/8AKn0uyD3aJFEG1ct9SoNZzlDOF.jpg",
+      "director": "Benny Safdie",
+      "cast": [
+        "Robert Pattinson",
+        "Benny Safdie",
+        "Buddy Duress"
+      ],
+      "tmdbId": 429200,
+      "genre": "Action",
+      "url": "https://www.amazon.de/gp/video/detail/B0B8T3YVW4?&linkCode=ll2&tag=ajsretro-21&linkId=159f660de3cf23227e7d86d4eb987d3b&ref_=as_li_ss_tl"
     },
     {
       "title": "Jack Reacher - Kein Weg zurück",
@@ -2456,6 +2523,29 @@
       "tmdbId": 385736,
       "genre": "Action",
       "url": "https://www.amazon.de/gp/video/detail/B0C7PHWQ5K?&linkCode=ll2&tag=ajsretro-21&linkId=78abe5d4d6c3bae88340922a65ccfc95&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Jarhead 3 - Die Belagerung",
+      "originalTitle": "Jarhead 3: The Siege",
+      "year": "2016",
+      "genres": [
+        "Kriegsfilm",
+        "Action",
+        "Drama"
+      ],
+      "runtime": "88",
+      "rating": "6.1",
+      "overview": "Corporal Evan Albright ist einer elitären Marine-Gruppe beigetreten, um die Welt zu retten und mitten im Geschehen dabei zu sein nicht notwendigerweise in der Reihenfolge. Schon bei seinem ersten Auftrag verweist die Truppe alsbald zu zankenden Gate-Groupies, die ihre Arbeitszeit mit dem Zocken von Videospielen füllen. Dabei sollten sie eigentlich die US-Botschaft in einer scheinbar sicheren Hauptstadt im Nahen Osten sichern. So werden Albright und seine Kollegen unvorbereitet erwischt, als gut ausgebildete und bewaffnete Militante zum Überraschungsangriff blasen, um einen Informanten im Gebäude zu töten. Aus ihrer Routine gerissen muss die stark unterlegene Marine-Elite all ihren Mut und die nötige Feuerkraft aufbringen, um im plötzlich über sie hereinbrechenden Krieg eine Chance zu haben.",
+      "poster": "https://image.tmdb.org/t/p/w500/d21kc77qaIt3Gt9aixdf10yWrlx.jpg",
+      "director": "William Kaufman",
+      "cast": [
+        "Scott Adkins",
+        "Sasha Jackson",
+        "Tom Ainsley"
+      ],
+      "tmdbId": 378385,
+      "genre": "Action",
+      "url": "https://www.amazon.de/gp/video/detail/B0G5PG5QGR?&linkCode=ll2&tag=ajsretro-21&linkId=ca78ee6cca9ca626d075159076b5484d&ref_=as_li_ss_tl"
     },
     {
       "title": "The Gunman",
@@ -2733,76 +2823,6 @@
       "url": "https://www.amazon.de/gp/video/detail/B0H41BRXHB?&linkCode=ll2&tag=ajsretro-21&linkId=7641f671d22ddaab06ee900ef4147007&ref_=as_li_ss_tl"
     },
     {
-      "title": "Zwölf Runden",
-      "originalTitle": "12 Rounds",
-      "year": "2009",
-      "genres": [
-        "Action",
-        "Thriller",
-        "Krimi"
-      ],
-      "runtime": "108",
-      "rating": "5.9",
-      "overview": "Polizist Danny gelingt es, den genialen Verbrecherkönig Miles bei einem spektakulären Millionen-Raub zu verknacken. Dabei kommt die Freundin des Gangsterbosses durch ein Unglück um. Der macht dafür Danny verantwortlich und schwört im Gefängnis Rache. Als Miles aus dem Knast ausbricht und Dannys Verlobte Molly entführt, muss dieser zwölf schier unlösbare Aufgaben bewältigen, sonst wird sie sterben.",
-      "poster": "https://image.tmdb.org/t/p/w500/6pu0sdWzekAfPXn09Ai8v1kVzrM.jpg",
-      "director": "Renny Harlin",
-      "cast": [
-        "John Cena",
-        "Aidan Gillen",
-        "Ashley Scott"
-      ],
-      "tmdbId": 17134,
-      "genre": "Action",
-      "url": "https://www.amazon.de/gp/video/detail/B0DHLC7YPQ?&linkCode=ll2&tag=ajsretro-21&linkId=9a03f07aa4ef2937862076ec7e9394e3&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Speed Racer",
-      "originalTitle": "Speed Racer",
-      "year": "2008",
-      "genres": [
-        "Familie",
-        "Action",
-        "Abenteuer",
-        "Komödie"
-      ],
-      "runtime": "135",
-      "rating": "6.4",
-      "overview": "Das Leben, eine Rallye. Speed Race ist der neue aufsteigende Superstar unter den Rennfahrern. Pops und Mom Racer strahlen vor Stolz, während Speed glücklich und zufrieden mit Freundin Trixie die jüngsten Erfolge feiert. Als eines Tages der cholerische Firmenchef der Royalton Company  vor der Haustür steht und den Rennfahrer mit imposanten Versprechen abwerben möchte, schlägt dieser das Angebot aus – und macht sich somit zum ärgsten Feind von Royalton und dessen skrupellosen Handlangern, die die Rennen für saftige Profite manipulieren. Gemeinsam mit dem undurchsichtigen Ex-Rivalen Racer X versucht die Racer-Familie deshalb, den schmierigen Unternehmern den Garaus zu machen – bei jener Querfeldein-Rallye, die einst Speeds Bruder das Leben kostete.",
-      "poster": "https://image.tmdb.org/t/p/w500/AdHSTkL9fe5J6Exc8RB9vX1YmmH.jpg",
-      "director": "Lana Wachowski",
-      "cast": [
-        "Emile Hirsch",
-        "Christina Ricci",
-        "John Goodman"
-      ],
-      "tmdbId": 7459,
-      "genre": "Action",
-      "url": "https://www.amazon.de/gp/video/detail/B0B6GMW2G8?&linkCode=ll2&tag=ajsretro-21&linkId=829385766e6427340b8f70523e8fe43e&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Collateral",
-      "originalTitle": "Collateral",
-      "year": "2004",
-      "genres": [
-        "Drama",
-        "Krimi",
-        "Thriller"
-      ],
-      "runtime": "120",
-      "rating": "7.3",
-      "overview": "Vincent ist ein cooler, berechnender Auftragskiller und sehr gefragt im Business. Max ist ein Taxifahrer mit großen Träumen und ohne Erfolg. In dieser schicksalhaften Nacht fährt Max Vincent zu seinem nächsten Job – eine Nacht, fünf Stopps, fünf Treffer, eine Flucht. In dieser zufälligen Begegnung prallen zwei Leben aufeinander – und keiner der Männer wird jemals wieder derselbe sein. Heute Nacht wird sich alles ändern.",
-      "poster": "https://image.tmdb.org/t/p/w500/kEHij5T1x6o6FG4zgeLtQ63mUTb.jpg",
-      "director": "Michael Mann",
-      "cast": [
-        "Tom Cruise",
-        "Jamie Foxx",
-        "Jada Pinkett Smith"
-      ],
-      "tmdbId": 1538,
-      "genre": "Action",
-      "url": "https://www.amazon.de/gp/video/detail/B0HN6GVLGM?&linkCode=ll2&tag=ajsretro-21&linkId=e74888a31e75481af4ba9b47f74b347c&ref_=as_li_ss_tl"
-    },
-    {
       "title": "The Housemaid - Wenn sie wüsste",
       "originalTitle": "The Housemaid",
       "year": "2025",
@@ -2983,6 +3003,50 @@
       "url": "https://www.amazon.de/gp/video/detail/B0B8MH2RTV?&linkCode=ll2&tag=ajsretro-21&linkId=72b5c96dff1830de3ab827bef358b1a5&ref_=as_li_ss_tl"
     },
     {
+      "title": "American Murderer",
+      "originalTitle": "American Murderer",
+      "year": "2022",
+      "genres": [
+        "Krimi",
+        "Drama"
+      ],
+      "runtime": "101",
+      "rating": "5.9",
+      "overview": "Jason Derek Brown (Tom Pelphrey) ist ein charismatischer Betrüger, der zum Partykönig wurde und seinen luxuriösen Lebensstil durch eine Reihe von Betrügereien finanzierte. Als seine Geldmittel zur Neige gehen und seine Vergangenheit ihn einholt, plant er seinen bisher raffiniertesten Plan und wird dabei zum schwer fassbaren Top-Ten-Flüchtling des FBI.",
+      "poster": "https://image.tmdb.org/t/p/w500/sfCmTkVVtwoW4yNu1Cs4ZDtCTa5.jpg",
+      "director": "Matthew Gentile",
+      "cast": [
+        "Tom Pelphrey",
+        "Ryan Phillippe",
+        "Idina Menzel"
+      ],
+      "tmdbId": 774301,
+      "genre": "Thrill",
+      "url": "https://www.amazon.de/gp/video/detail/B0HL24GLK2?&linkCode=ll2&tag=ajsretro-21&linkId=fdf1c77203b7ff780f2cedad622e1973&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Collide",
+      "originalTitle": "Collide",
+      "year": "2016",
+      "genres": [
+        "Thriller",
+        "Action"
+      ],
+      "runtime": "99",
+      "rating": "5.6",
+      "overview": "Der amerikanische Backpacker-Tourist Casey verbringt zusammen mit seiner Freundin Juliette Zeit in Deutschland. Doch durch die Verkettung unglücklicher Umstände braucht Juliette eine Nierentransplantation und um das nötige Geld zusammenzubekommen, besinnt Casey sich auf seine kriminelle Vergangenheit als Autodieb und lässt sich von Geran anheuern.  Der geplante Raubzug läuft allerdings nicht so wie geplant. Casey trifft unvermutet auf den Gangsterboss Hagen Kahl, der ihn nun seinerseits erpressen will, und so findet Casey sich bald mit Bleifuß auf der deutschen Autobahn bei München wieder, um seine Freundin zu retten. Eine Hetzjagd um sein und ihr Leben beginnt.",
+      "poster": "https://image.tmdb.org/t/p/w500/zR10C2hHXSr1WEzIw9i2x0CUtXV.jpg",
+      "director": "Eran Creevy",
+      "cast": [
+        "Nicholas Hoult",
+        "Felicity Jones",
+        "Anthony Hopkins"
+      ],
+      "tmdbId": 195590,
+      "genre": "Thrill",
+      "url": "https://www.amazon.de/gp/video/detail/B0GWW1G3T5?&linkCode=ll2&tag=ajsretro-21&linkId=bcbc93555cc14e958c6ac95b2eac7864&ref_=as_li_ss_tl"
+    },
+    {
       "title": "Nightmare Alley",
       "originalTitle": "Nightmare Alley",
       "year": "2021",
@@ -3050,6 +3114,30 @@
       "tmdbId": 526007,
       "genre": "Thrill",
       "url": "https://www.amazon.de/gp/video/detail/B0GXGP4945?&linkCode=ll2&tag=ajsretro-21&linkId=dcf35a36a9fc7ae1db9c494ebcad71ca&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Wander",
+      "originalTitle": "Wander",
+      "year": "2020",
+      "genres": [
+        "Thriller",
+        "Krimi",
+        "Mystery",
+        "TV-Film"
+      ],
+      "runtime": "94",
+      "rating": "5.3",
+      "overview": "Arthur Bretnik ist ein psychisch labiler Verschwörungstheoretiker und Privatdetektiv mit einer traumatischen Vergangenheit. Nachdem er beauftragt wurde, in der Kleinstadt Wander einen möglicherweise vertuschten Mord zu untersuchen, taucht Arthur in eine Welt der Lügen und des Betrugs ein. Er vermutet, dass der Mord Teil derselben Verschwörung sein könnte, die auch den Tod seiner Tochter verursacht hat. Arthur wird zunehmend paranoid und sein Verstand auf die Probe gestellt, als er versucht, die Fakten aus der Fiktion herauszufiltern und den Fall zu lösen, während er sich gleichzeitig fragt, ob er ein Spielball in einem viel größeren Spiel ist.",
+      "poster": "https://image.tmdb.org/t/p/w500/i7tfcZY7VFMxFXEmTGIvDyWXFlw.jpg",
+      "director": "April Mullen",
+      "cast": [
+        "Aaron Eckhart",
+        "Katheryn Winnick",
+        "Heather Graham"
+      ],
+      "tmdbId": 646593,
+      "genre": "Thrill",
+      "url": "https://www.amazon.de/gp/video/detail/B0HN7DXLJ1?&linkCode=ll2&tag=ajsretro-21&linkId=232915697c277144db3da1849e5d683b&ref_=as_li_ss_tl"
     },
     {
       "title": "Just Mercy",
@@ -3212,28 +3300,6 @@
       "url": "https://www.amazon.de/gp/video/detail/B0CKF4QB19?&linkCode=ll2&tag=ajsretro-21&linkId=40e7e37df8e006a64a7177ce118e9557&ref_=as_li_ss_tl"
     },
     {
-      "title": "The Drop - Bargeld",
-      "originalTitle": "The Drop",
-      "year": "2014",
-      "genres": [
-        "Drama",
-        "Krimi"
-      ],
-      "runtime": "106",
-      "rating": "6.8",
-      "overview": "Der Barkeeper und ehemalige Kriminelle Bob Saginowski versucht, seinen Kopf irgendwie über Wasser zu halten. Die Bar, die er zusammen mit seinem Cousin Marv in einem Brennpunkt Brooklyns betreibt, ist regelmäßiger Anlaufpunkt für Gangster des Viertels und wird auch als Möglichkeit zur Geldwäsche missbraucht. So richtig kompliziert wird der Alltag für Saginowski und seine Freundin Nadia aber erst, als sie einen verwundeten Pitbull-Welpen in einer Mülltonne finden und bei sich aufnehmen und wenig später die Bar von Gangstern ausgeraubt wird. Sofort verlangt die örtliche Unterwelt ihr Geld zurück, egal wie. Bob und Marv müssen sich auf ihre Qualitäten aus scheinbar längst geschlossenen Kapiteln ihres Lebens verlassen und mit harten Bandagen die Räuber aufspüren.",
-      "poster": "https://image.tmdb.org/t/p/w500/oPJSZrl68dzPQj9zGkqvOOkjE1U.jpg",
-      "director": "Michaël R. Roskam",
-      "cast": [
-        "Tom Hardy",
-        "Noomi Rapace",
-        "James Gandolfini"
-      ],
-      "tmdbId": 154400,
-      "genre": "Thrill",
-      "url": "https://www.amazon.de/gp/video/detail/B0CVQCT9F8?&linkCode=ll2&tag=ajsretro-21&linkId=2ea680060dcc20202f4653d1066cacc7&ref_=as_li_ss_tl"
-    },
-    {
       "title": "The Place Beyond the Pines",
       "originalTitle": "The Place Beyond the Pines",
       "year": "2013",
@@ -3302,50 +3368,25 @@
       "url": "https://www.amazon.de/gp/video/detail/B00FYTAX22?&linkCode=ll2&tag=ajsretro-21&linkId=95bd14496c5acf4e13f2c1d2a890ac39&ref_=as_li_ss_tl"
     },
     {
-      "title": "The Factory",
-      "originalTitle": "The Factory",
-      "year": "2012",
+      "title": "Evil Dead Burn",
+      "originalTitle": "Evil Dead Burn",
+      "year": "2026",
       "genres": [
-        "Krimi",
-        "Thriller",
-        "Mystery"
+        "Horror"
       ],
-      "runtime": "108",
-      "rating": "5.6",
-      "overview": "Die Statistik besagt, falls eine Entführung nicht innerhalb der ersten 48 Stunden aufgeklärt wird, bleibt das Opfer für immer verschwunden. Für den Polizisten Mike Fletcher wird diese Statistik zur bitteren Wahrheit: Seine eigene Tochter wird entführt! Damit beginnt die Jagd nach einem wahnsinnigen Serientäter, bei der Fletcher mit Hilfe seiner Kollegin Kelsey Walker alle Regeln und Gesetze bricht -- während seine Tochter sich einem grausamen Schicksal in einem Kellerverlies stellen muss.",
-      "poster": "https://image.tmdb.org/t/p/w500/rgUHYrbMycN8VTrLAFVqFladDFM.jpg",
-      "director": "Morgan O'Neill",
+      "runtime": "111",
+      "rating": "7.5",
+      "overview": "Nach dem Tod ihres Mannes sucht eine Frau Trost bei ihren Schwiegereltern auf deren abgelegenem Familienanwesen. Als sich jedoch einer nach dem anderen in Deadites verwandelt, wodurch das Beisammensein zu einem Familientreffen aus der Hölle wird, muss sie feststellen, dass die Versprechen, die sie zu Lebzeiten gegeben hat, selbst im Tod weiterleben.",
+      "poster": "https://image.tmdb.org/t/p/w500/b1qJz9006bEG0l6OL8iyerxb4Bp.jpg",
+      "director": "Sébastien Vaniček",
       "cast": [
-        "John Cusack",
-        "Jennifer Carpenter",
-        "Mae Whitman"
+        "Souheila Yacoub",
+        "Tandi Wright",
+        "Hunter Doohan"
       ],
-      "tmdbId": 136911,
-      "genre": "Thrill",
-      "url": "https://www.amazon.de/gp/video/detail/B0HNHLHBQM?&linkCode=ll2&tag=ajsretro-21&linkId=e4928d6f29e76642a4e010fd1e6f010e&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Headhunters",
-      "originalTitle": "Hodejegerne",
-      "year": "2011",
-      "genres": [
-        "Thriller",
-        "Krimi",
-        "Action"
-      ],
-      "runtime": "100",
-      "rating": "7.2",
-      "overview": "Roger Brown hat alles: Er ist einer der erfolgreichsten Headhunter, verheiratet mit der schönen und geheimnisvollen Galeristin Diana und im Besitz einer traumhaften Villa. Doch, was niemand weiß, er führt ein Doppelleben: Den luxuriösen Lebensstil finanziert er, indem er seine Klienten ausraubt. Seine Spezialität: kostbare Kunstwerke. Als er für ein namhaftes GPS-Unternehmen einen neuen Geschäftsführer finden soll, lernt er den Geschäftsmann Clas Greve kennen...",
-      "poster": "https://image.tmdb.org/t/p/w500/s0R2waXhoq5wEijsnpAXVfMPgDt.jpg",
-      "director": "Morten Tyldum",
-      "cast": [
-        "Aksel Hennie",
-        "Synnøve Macody Lund",
-        "Nikolaj Coster-Waldau"
-      ],
-      "tmdbId": 70670,
-      "genre": "Thrill",
-      "url": "https://www.amazon.de/gp/video/detail/B0HGFTC972?&linkCode=ll2&tag=ajsretro-21&linkId=b3563d7bb335b0f9977f80927d9e79ac&ref_=as_li_ss_tl"
+      "tmdbId": 1212763,
+      "genre": "Horror",
+      "url": "https://www.amazon.de/gp/video/detail/B0H6Y42T31?&linkCode=ll2&tag=ajsretro-21&linkId=25eaf695b7f8157ede14efc8f936b16b&ref_=as_li_ss_tl"
     },
     {
       "title": "Teenage Sex and Death at Camp Miasma",
@@ -3436,6 +3477,28 @@
       "url": "https://www.amazon.de/gp/video/detail/B0HC76SVYY?&linkCode=ll2&tag=ajsretro-21&linkId=cc512b9c91e7dcd01c8e38b044aa51b6&ref_=as_li_ss_tl"
     },
     {
+      "title": "The Strangers: Chapter 3",
+      "originalTitle": "The Strangers: Chapter 3",
+      "year": "2026",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "runtime": "92",
+      "rating": "6.0",
+      "overview": "Vor einer Weile wurden Maya und ihr Freund Ryan im abgelegenen amerikanischen Hinterland von maskierten Fremden brutal in ihren eigenen vier Wänden attackiert. Nur mit Glück kam die junge Frau mit dem Leben davon. Doch damit nicht genug. Denn schon bald darauf tauchten die Killer auch in der Klinik auf, in die sie eingeliefert worden war. Nach einer nervenaufreibenden und äußerst schmerzhaften Hetzjagd durch die engen Korridore des Krankenhauses konnte sie auch dieses Mal das Ganze gerade noch überstehen. Im Anschluss an diese Tortur ist Maya an einem Punkt angelangt, an dem sie sich den maskierten Psychopathen entschlossen entgegenstellen will – um die Sache zu beenden, aber auch, um Rache für all das Leid zu nehmen, das die Unbekannten ihr scheinbar ohne irgendein Motiv zugefügt haben.",
+      "poster": "https://image.tmdb.org/t/p/w500/dWi4D1rUX1Pg4MaafpwwssqJ9lv.jpg",
+      "director": "Renny Harlin",
+      "cast": [
+        "Madelaine Petsch",
+        "Richard Brake",
+        "Ema Horvath"
+      ],
+      "tmdbId": 1010755,
+      "genre": "Horror",
+      "url": "https://www.amazon.de/gp/video/detail/B0GQVDC6MG?&linkCode=ll2&tag=ajsretro-21&linkId=6e4db8d3b32a99f88004a3e2104a626d&ref_=as_li_ss_tl"
+    },
+    {
       "title": "Speed Demon",
       "originalTitle": "Speed Demon",
       "year": "2026",
@@ -3480,6 +3543,73 @@
       "url": "https://www.amazon.de/gp/video/detail/B0F1TH7FKS?&linkCode=ll2&tag=ajsretro-21&linkId=bc08f7a0363adb9c78550f3039a5ba3a&ref_=as_li_ss_tl"
     },
     {
+      "title": "Weapons - Die Stunde des Verschwindens",
+      "originalTitle": "Weapons",
+      "year": "2025",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "runtime": "128",
+      "rating": "7.2",
+      "overview": "Mit einer einzigen Ausnahme verschwinden eines Nachts alle Kinder einer Schulklasse zur exakt gleichen Zeit auf mysteriöse Weise. Die Bewohner der betroffenen Gemeinde stehen vor der Frage, wer oder was hinter dem rätselhaften Verschwinden steckt.",
+      "poster": "https://image.tmdb.org/t/p/w500/aOTZOU3aI5SDELJz5YpAkB0wFDH.jpg",
+      "director": "Zach Cregger",
+      "cast": [
+        "Julia Garner",
+        "Josh Brolin",
+        "Alden Ehrenreich"
+      ],
+      "tmdbId": 1078605,
+      "genre": "Horror",
+      "url": "https://www.amazon.de/gp/video/detail/B0FG6BKF2B?&linkCode=ll2&tag=ajsretro-21&linkId=10a9395e2b80274d73b1e8d8e657bd0a&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Ich weiß, was du letzten Sommer getan hast",
+      "originalTitle": "I Know What You Did Last Summer",
+      "year": "2025",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Mystery"
+      ],
+      "runtime": "116",
+      "rating": "5.6",
+      "overview": "Als fünf Freunde versehentlich einen tödlichen Autounfall verursachen, vertuschen sie ihre Beteiligung und schließen einen Pakt, den Unfall geheim zu halten, um die Konsequenzen nicht tragen zu müssen. Ein Jahr später werden sie von ihrer Vergangenheit eingeholt und müssen sich einer schrecklichen Wahrheit stellen: Jemand weiß, was sie im letzten Sommer getan haben ... und sinnt auf Rache. Als die Freunde einer nach dem anderen von einem Killer verfolgt werden, stellen sie fest, dass dies schon einmal passiert ist, und wenden sich an zwei Überlebende des legendären Southport-Massakers von 1997, um Hilfe zu erhalten.",
+      "poster": "https://image.tmdb.org/t/p/w500/AmI1E98zaHdEZkk8NGSyWAO5dCr.jpg",
+      "director": "Jennifer Kaytin Robinson",
+      "cast": [
+        "Chase Sui Wonders",
+        "Madelyn Cline",
+        "Jonah Hauer-King"
+      ],
+      "tmdbId": 1083433,
+      "genre": "Horror",
+      "url": "https://www.amazon.de/gp/video/detail/B0F32MRVKJ?tr=de&linkCode=ll2&tag=ajsretro-21&linkId=8ef01217000eb675653cfc59d1643caf&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Final Destination Bloodlines",
+      "originalTitle": "Final Destination Bloodlines",
+      "year": "2025",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "runtime": "110",
+      "rating": "7.0",
+      "overview": "Immer wieder wird die Studentin Stefanie von einem schrecklichen Albtraum heimgesucht. Sie beschließt, in ihre Heimatstadt zurückzukehren. Dort hofft sie, die einzige Person zu finden, die den Teufelskreis durchbrechen und ihre gesamte Familie vor dem grausamen Tod bewahren kann, der sie alle unweigerlich erwartet …",
+      "poster": "https://image.tmdb.org/t/p/w500/pIi5OLyatMvQBHg5ql2rzzuLIxG.jpg",
+      "director": "Zach Lipovsky",
+      "cast": [
+        "Kaitlyn Santa Juana",
+        "Teo Briones",
+        "Rya Kihlstedt"
+      ],
+      "tmdbId": 574475,
+      "genre": "Horror",
+      "url": "https://www.amazon.de/gp/video/detail/B0F3GC8BZY?&linkCode=ll2&tag=ajsretro-21&linkId=14a2017d58b034bd6d116542cdcf9476&ref_=as_li_ss_tl"
+    },
+    {
       "title": "Conjuring 4: Das letzte Kapitel",
       "originalTitle": "The Conjuring: Last Rites",
       "year": "2025",
@@ -3499,6 +3629,28 @@
       "tmdbId": 1038392,
       "genre": "Horror",
       "url": "https://www.amazon.de/gp/video/detail/B0FN4369Q9?&linkCode=ll2&tag=ajsretro-21&linkId=d4c4c5b2c1fc2d5f637f43f9c2ba52b4&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Saint Clare - Engel der Vergeltung",
+      "originalTitle": "Saint Clare",
+      "year": "2025",
+      "genres": [
+        "Thriller",
+        "Horror"
+      ],
+      "runtime": "92",
+      "rating": "5.2",
+      "overview": "Clare Bleecker ist eine katholische Gymnasiastin, die nach dem Tod ihrer Eltern bei ihren Großeltern lebt. Sie scheint eine typische 16-Jährige zu sein. Aber ihre Angehörigen wissen nicht, dass sie sich einer bösen Macht stellen muss, die sich in ihrer kleinen Stadt niedergelassen hat, und sie tut alles, um sie zu schützen.",
+      "poster": "https://image.tmdb.org/t/p/w500/pvFmAUlvseIve0t7jqYFJYtibM8.jpg",
+      "director": "Mitzi Peirone",
+      "cast": [
+        "Bella Thorne",
+        "Ryan Phillippe",
+        "Rebecca De Mornay"
+      ],
+      "tmdbId": 1026222,
+      "genre": "Horror",
+      "url": "https://www.amazon.de/gp/video/detail/B0GCKWNXX7?&linkCode=ll2&tag=ajsretro-21&linkId=fbd85ed08bc7a7aa8d95cc05e9c9b8c6&ref_=as_li_ss_tl"
     },
     {
       "title": "V/H/S/Halloween",
@@ -3521,6 +3673,28 @@
       "tmdbId": 1373445,
       "genre": "Horror",
       "url": "https://www.amazon.de/gp/video/detail/B0HF7Z7HBS?&linkCode=ll2&tag=ajsretro-21&linkId=91266d381635c963c0106be4818f01e1&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "A Quiet House",
+      "originalTitle": "Please Don't Feed the Children",
+      "year": "2025",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "runtime": "94",
+      "rating": "6.0",
+      "overview": "Nachdem ein tödliches Virus den Großteil der erwachsenen Bevölkerung ausgelöscht hat, macht sich eine Gruppe von Jugendlichen auf die Suche nach einem sicheren Ort. In einem abgelegenen Haus treffen sie auf die fürsorgliche Clara, die ihnen Unterschlupf gewährt. Schnell wird jedoch klar, dass Clara ganz und gar nicht so nett ist, wie sie scheint, und nach ganz eigenen Regeln spielt.",
+      "poster": "https://image.tmdb.org/t/p/w500/cC7wRNvCRrAg7fYsZxsvO6C3Chf.jpg",
+      "director": "Destry Allyn Spielberg",
+      "cast": [
+        "Michelle Dockery",
+        "Zoe Colletti",
+        "Andrew Liner"
+      ],
+      "tmdbId": 1103437,
+      "genre": "Horror",
+      "url": "https://www.amazon.de/gp/video/detail/B0HGDKRZKK?&linkCode=ll2&tag=ajsretro-21&linkId=fe9f85fad166729e30e026699c9aec72&ref_=as_li_ss_tl"
     },
     {
       "title": "Nosferatu - Der Untote",
@@ -3656,29 +3830,6 @@
       "url": "https://www.amazon.de/gp/video/detail/B0F1B3WKBP?&linkCode=ll2&tag=ajsretro-21&linkId=44068ca214e4e0a22e9b8404545d8bb0&ref_=as_li_ss_tl"
     },
     {
-      "title": "Malignant",
-      "originalTitle": "Malignant",
-      "year": "2021",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Action"
-      ],
-      "runtime": "111",
-      "rating": "6.7",
-      "overview": "Madison wurde einst als traumatisiertes Mädchen von einer liebevollen Pflegefamilie adoptiert. Als erwachsene Frau wird sie nun von ihrer tragischen Vergangenheit eingeholt, denn Gabriel, ihr vermeintlich imaginärer bester Freund aus Kindheitstagen, scheint sehr wohl zu existieren. Allerdings verfolgt ihr einstiger Wegbegleiter keineswegs gute Absichten, sondern reißt Madison vielmehr mit in einen dunklen Strudel hinab: Gabriel begeht nämlich eine Reihe brutaler Morde, die Madison aufgrund ihrer besonderen Verbindung zu ihm mit ansieht, als wäre sie live selbst mit dabei. Aber geschehen die Taten wirklich oder existieren die blutigen Vorfälle nur in ihren Gedanken? Die Grenze zwischen Wahrheit und Einbildung sind längst verschwommen.",
-      "poster": "https://image.tmdb.org/t/p/w500/7MtE8auHJwWIccRvSlXuCneegO0.jpg",
-      "director": "James Wan",
-      "cast": [
-        "Annabelle Wallis",
-        "Maddie Hasson",
-        "George Young"
-      ],
-      "tmdbId": 619778,
-      "genre": "Horror",
-      "url": "https://www.amazon.de/gp/video/detail/B0BX2WGS77?&linkCode=ll2&tag=ajsretro-21&linkId=fc89a24cf71ce734ba2bd8c302ff1a98&ref_=as_li_ss_tl"
-    },
-    {
       "title": "A Quiet Place 2",
       "originalTitle": "A Quiet Place Part II",
       "year": "2021",
@@ -3724,161 +3875,50 @@
       "url": "https://www.amazon.de/gp/video/detail/B0GN3KVVT1?&linkCode=ll2&tag=ajsretro-21&linkId=59e69e39f1ce668f9be1bd3b0fe15217&ref_=as_li_ss_tl"
     },
     {
-      "title": "Hereditary - Das Vermächtnis",
-      "originalTitle": "Hereditary",
-      "year": "2018",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "runtime": "127",
-      "rating": "7.3",
-      "overview": "Annie verliert ihre Mutter, die zugleich die Matriarchin der Familie war. Das Dahinscheiden der alten Dame hat für die Familie Graham, zu der auch Ehemann Steve, Sohn Peter und Tochter Charlie gehören, jedoch weitreichendere Konsequenzen als nur die Trauer um den Verlust der Großmutter. Eine dunkle Präsenz scheint als übernatürliche Kraft Einzug in ihren Haushalt zu halten und Annie muss nun tief in die Geheimnisse ihrer Vorfahren eintauchen, um einem ihr vererbten schrecklichen Schicksal zu entgehen.",
-      "poster": "https://image.tmdb.org/t/p/w500/rJa82jhAd0ipMVCtg43CNsfncX0.jpg",
-      "director": "Ari Aster",
-      "cast": [
-        "Toni Collette",
-        "Alex Wolff",
-        "Gabriel Byrne"
-      ],
-      "tmdbId": 493922,
-      "genre": "Horror",
-      "url": "https://www.amazon.de/gp/video/detail/B0FQ9KWMZB?&linkCode=ll2&tag=ajsretro-21&linkId=5e4ea47a9476b5768061e66d0da6a17b&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Don't Breathe",
-      "originalTitle": "Don't Breathe",
-      "year": "2016",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "runtime": "88",
-      "rating": "7.0",
-      "overview": "Der Vater von Alex arbeitet im Sicherheitsgeschäft – sehr praktisch, wenn man wie Alex ein Dieb ist. Das Insiderwissen hilft dem jungen Mann, die teuren Sicherheitssysteme reicher Leute zu überwinden und in Villen fette Beute zu machen. Alex ist auf diesen Diebestouren nicht allein: Rocky, als sein heimlicher Schwarm die Hauptmotivation für die Einbrüche, begleitet ihn, um sich und ihrer kleinen Tochter ein besseres Leben zu ermöglichen. Dritter im Bunde ist Money, Rockys Freund, der des Kicks wegen mitmacht. Ein Kick der besonderen Art steht dem Trio bevor, als es in das Haus eines Kriegsveteranen einsteigt, der nach dem Unfalltod seines einzigen Kindes ein großes Schmerzensgeld bekommen haben soll. Der Veteran ist blind, was kann also schiefgehen? Nun, eine Menge …",
-      "poster": "https://image.tmdb.org/t/p/w500/h4DnjlSSdIHehjdejnR1mCRsabR.jpg",
-      "director": "Fede Álvarez",
-      "cast": [
-        "Stephen Lang",
-        "Jane Levy",
-        "Dylan Minnette"
-      ],
-      "tmdbId": 300669,
-      "genre": "Horror",
-      "url": "https://www.amazon.de/gp/video/detail/B0CVQVM4BN?&linkCode=ll2&tag=ajsretro-21&linkId=dc7ccbd6c048bbc319e2389b684ae2d1&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "The Autopsy of Jane Doe",
-      "originalTitle": "The Autopsy of Jane Doe",
-      "year": "2016",
-      "genres": [
-        "Horror",
-        "Mystery"
-      ],
-      "runtime": "90",
-      "rating": "6.9",
-      "overview": "Ein Haus irgendwo in den USA ist Schauplatz eines grausamen Verbrechens. Während die Ermittler den Tatort untersuchen, entdecken sie im Keller eine nackte Frauenleiche begraben. Austin, der zusammen mit seinem Vater Tommy als Gerichtsmediziner arbeitet, wird mit der Inspektion des leblosen Körpers beauftragt. Die tote Frau gibt jede Menge Rätsel auf: Ihre Personalien können nicht herausgefunden werden und selbst ihre Fingerabdrücke sind nicht im Polizeisystem registriert. Sie ist eine vollkommen Unbekannte, weshalb sie einfach nur noch Jane Doe genannt wird. Während Austin und Tommy die Autopsie durchführen, wird das Geheimnis um Jane immer mysteriöser. Plötzlich geschehen Dinge, die sich nicht rational erklären lassen. Und schon bald müssen Vater und Sohn feststellen, dass die Tote viel lebendiger ist, als ihnen lieb ist...",
-      "poster": "https://image.tmdb.org/t/p/w500/oX9eA98xnDnueG23UQejxCL06Dj.jpg",
-      "director": "André Øvredal",
-      "cast": [
-        "Emile Hirsch",
-        "Brian Cox",
-        "Ophelia Lovibond"
-      ],
-      "tmdbId": 397243,
-      "genre": "Horror",
-      "url": "https://www.amazon.de/gp/video/detail/B0HJ25LFX5?&linkCode=ll2&tag=ajsretro-21&linkId=816c0896b00be9b1ec0602031b570891&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Paranormal Activity - Die Gezeichneten",
-      "originalTitle": "Paranormal Activity: The Marked Ones",
-      "year": "2014",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "runtime": "84",
-      "rating": "5.4",
-      "overview": "Oxnard, Kalifornien: Vor Kurzem wurde in Jesses erzkatholischer, lateinamerikanischer Nachbarschaft eine alte Frau brutal ermordet. Um seine Neugier zu befriedigen, bricht er in ihre Wohnung ein und findet dort etwas, was er nicht erwartet hatte: Neben okkulten Objekten und Videokassetten stößt er auch auf ein Foto seiner selbst. Kurz darauf erwacht Jesse aus einem Albtraum und hat Biss-Spuren am Unterarm. Doch damit noch nicht genug: Auf einmal hat er Fähigkeiten, die über die eines normalen Menschens weit hinausgehen. Weil seine Freunde das Schlimmste befürchten, bitten sie Ali um Rat. Kristi Featherstons Stieftochter hatte in der Vergangenheit Ähnliches erlebt, als ihre Familie ermordet und ihr Neffe von der Dämonen-besessenen Katie entführt wurde. Doch ist Jesse noch zu retten? Immerhin wurde er bereits “markiert” und gehört damit zum Kreis der Gezeichneten…",
-      "poster": "https://image.tmdb.org/t/p/w500/gfCeejHkbCR8E4NBStEEsl41ZbL.jpg",
-      "director": "Christopher Landon",
-      "cast": [
-        "Andrew Jacobs",
-        "Jorge Diaz",
-        "Gabrielle Walsh"
-      ],
-      "tmdbId": 227348,
-      "genre": "Horror",
-      "url": "https://www.amazon.de/gp/video/detail/B0HFH7HM9Y?&linkCode=ll2&tag=ajsretro-21&linkId=bdc3714cc398f7503203709a6633cc36&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "You're Next",
-      "originalTitle": "You're Next",
-      "year": "2013",
+      "title": "I See You - Das Böse ist näher als du denkst",
+      "originalTitle": "I See You",
+      "year": "2019",
       "genres": [
         "Horror",
         "Thriller",
         "Mystery"
       ],
-      "runtime": "95",
-      "rating": "6.6",
-      "overview": "Aubrey und Paul Davison laden ihre vier Kinder nebst Anhang in ihren etwas heruntergekommenen Landsitz ein, um die Familie beisammen zu haben und ihren Hochzeitstag zu feiern. Die gemütliche Runde wird allerdings jäh durch eine Bande maskierter Männer gestört, die die Familie terrorisieren. Sie wissen nicht, ob die Bande schon in ihr Haus eingedrungen ist oder ihr Unwesen außerhalb treibt. Aber eines wissen sie mit Sicherheit: Um zu überleben, müssen sie sich etwas einfallen lassen …",
-      "poster": "https://image.tmdb.org/t/p/w500/jUEdLDM9GJuzZcBPmnZEoYEzWfX.jpg",
-      "director": "Adam Wingard",
+      "runtime": "98",
+      "rating": "7.0",
+      "overview": "Als der zwölf Jährige Justin auf dem Nachhauseweg verschwindet, halten die Menschen in seinem idyllischen Heimatort den Atem an, ist er doch schon der zweite Junge, der in kurzer Zeit wie vom Erdboden verschluckt scheint. Und nicht nur das, die Detectives Greg Harper und Spitzky entdecken schon bald Parallelen zu einem Jahre zurückliegenden Fall. Wenn der damals verurteilte mutmaßliche Kidnapper aber bis heute in Haft sitzt, ist vielleicht doch jemand oder etwas anderes für das Verschwinden der Jungen verantwortlich?",
+      "poster": "https://image.tmdb.org/t/p/w500/fa9q8YcczxdkPKEo0meHkD4hTmB.jpg",
+      "director": "Adam Randall",
       "cast": [
-        "Sharni Vinson",
-        "Nicholas Tucci",
-        "Wendy Glenn"
+        "Helen Hunt",
+        "Jon Tenney",
+        "Owen Teague"
       ],
-      "tmdbId": 83899,
+      "tmdbId": 524251,
       "genre": "Horror",
-      "url": "https://www.amazon.de/gp/video/detail/B0FX4NV3KR?&linkCode=ll2&tag=ajsretro-21&linkId=9a71c04c3b04eabc22c4e1df7a5a43e2&ref_=as_li_ss_tl"
+      "url": "https://www.amazon.de/gp/video/detail/B0HCH4GPZL?&linkCode=ll2&tag=ajsretro-21&linkId=7567aa15542a93c68ab0a3c869e54a41&ref_=as_li_ss_tl"
     },
     {
-      "title": "Quarantäne",
-      "originalTitle": "Quarantine",
-      "year": "2008",
+      "title": "Die drei ??? – Toteninsel",
+      "originalTitle": "Die drei ??? – Toteninsel",
+      "year": "2026",
       "genres": [
-        "Horror",
-        "Science Fiction",
-        "Thriller"
+        "Abenteuer",
+        "Familie",
+        "Krimi"
       ],
-      "runtime": "86",
-      "rating": "5.8",
-      "overview": "Ein Einsatzteam der Feuerwehr wird in ein Mietshaus gerufen - für Reporterin Angela und ihren Kameramann die Gelegenheit, für das TV-Format \"The Night Shift\" Feuerwehrmann Jake und seine Kollegen im nächtlichen Routine-Einsatz zu filmen. Ein Polizist führt den Trupp zu einer alten und sehr verwirrten Dame, die ihn zum Dank niederbeißt. Als sie den Schwerverletzten notversorgen wollen, sind die Ausgänge verrammelt, denn die Polizei hat das mehrstöckige Gebäude abgeriegelt und unter Quarantäne gestellt.",
-      "poster": "https://image.tmdb.org/t/p/w500/mdbQi5Q1lTq9Ltg1SxGQofr2zfN.jpg",
-      "director": "John Erick Dowdle",
+      "runtime": "104",
+      "rating": "6.5",
+      "overview": "Die Sommerferien haben begonnen und Die drei ??? wollen einen Roadtrip unternehmen. Doch gerade als Justus Jonas, Peter Shaw und Bob Andrews aufbrechen wollen, klingelt in der Zentrale das Telefon und ein unbekannter Anrufer übergibt dem Detektiv-Trio ihren neuesten Fall. Da sind die Urlaubspläne natürlich schnell vergessen. Die drei Jungs verfolgen die Spuren und stoßen auf den Geheimbund Sphinx rund um den mysteriösen Professor Phoenix. Dessen Gruppe von Archäologen führt illegale Ausgrabungen durch und verkauft die so gestohlenen Kunstschätze. Sphinx startet bald eine Expedition zu der aktiven Vulkaninsel Makatao, die auch als die Toteninsel bekannt ist. Denn die dort gelegene Ruhestätte eines uralten Volkes soll mit einem Fluch belegt sein: Niemand, der Makatao betritt, kommt lebend zurück. Warum begibt sich Sphinx auf eine so waghalsige Reise? Und was hat der erfolgreiche Unternehmer Joseph Saito Hadden mit der Expedition zu tun?",
+      "poster": "https://image.tmdb.org/t/p/w500/cQy8PqmhwRKuSmyb9eFdUe55B9V.jpg",
+      "director": "Tim Dünschede",
       "cast": [
-        "Jennifer Carpenter",
-        "Steve Harris",
-        "Columbus Short"
+        "Julius Weckauf",
+        "Nevio Wendt",
+        "Levi Brandl"
       ],
-      "tmdbId": 13812,
-      "genre": "Horror",
-      "url": "https://www.amazon.de/gp/video/detail/B0CQFZ4XMW?&linkCode=ll2&tag=ajsretro-21&linkId=8316b851d5debd8cce255aa11a9dc25a&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Scream 3",
-      "originalTitle": "Scream 3",
-      "year": "2000",
-      "genres": [
-        "Horror",
-        "Mystery"
-      ],
-      "runtime": "116",
-      "rating": "6.0",
-      "overview": "Nach ihren diversen Abenteuern mit maskierten Serienkillern hat sich Sidney Prescott in die Abgeschiedenheit der Provinz zurückgezogen, wo sie als Telefon-Sorgentante mehr schlecht als recht ihr immer noch von Angst beherrschtes Dasein fristet. Ein mysteriöser Anruf mit dem Hinweis auf eine Mordserie in der kommenden Produktion des Horrorthrillers \"Stab 3\" bringt sie auf alte Gedanken, und sie fährt nach Hollywood, wo es zum Wiedersehen mit diversen Schulfreunden kommt. Und auch das Phantom in der Maske lässt sich nicht lange bitten.",
-      "poster": "https://image.tmdb.org/t/p/w500/uEEFNePbOOz7yK4frJndFbVO5OI.jpg",
-      "director": "Wes Craven",
-      "cast": [
-        "Neve Campbell",
-        "David Arquette",
-        "Courteney Cox"
-      ],
-      "tmdbId": 4234,
-      "genre": "Horror",
-      "url": "https://www.amazon.de/gp/video/detail/B0HMMWZ18Q?&linkCode=ll2&tag=ajsretro-21&linkId=ea7d7799ac473f671e6afc56c7075b5e&ref_=as_li_ss_tl"
+      "tmdbId": 1219542,
+      "genre": "Deutsches Kino",
+      "url": "https://www.amazon.de/gp/video/detail/B0FT82PCZJ?&linkCode=ll2&tag=ajsretro-21&linkId=82b030fa9e34e2ef93c7a967c3e5b984&ref_=as_li_ss_tl"
     },
     {
       "title": "Der verlorene Mann",
@@ -4228,6 +4268,28 @@
       "url": "https://www.amazon.de/gp/video/detail/B00OAF1BXG?&linkCode=ll2&tag=ajsretro-21&linkId=3fcc6b000ffc71283bbaec8dcaa85dd6&ref_=as_li_ss_tl"
     },
     {
+      "title": "König von Deutschland",
+      "originalTitle": "König von Deutschland",
+      "year": "2013",
+      "genres": [
+        "TV-Film",
+        "Komödie"
+      ],
+      "runtime": "97",
+      "rating": "5.7",
+      "overview": "Deutsch, deutscher, König von Deutschland. Statt Zepter und Nerz gibt es jedoch für Thomas Müller nur Schnitzel zum Fußball. Er ist der duchtschnittlichste aller Deutschen, das langweiligste Weißbrot im Lidl-Regal. Auch sonst geht es ihm eher mittelmäßig: Die Ehe mit Sabine ist genauso hin wie sein Job und sein Verhältnis zu seinem Sohn Alexander. Da trifft es sich recht, dass der clevere Unternehmer Stefan Schmidt einen genialen Plan entwickelt: Das, was der durchschnittlichste Deutsche will, dass spiegelt das ganze Volk wieder. Plötzlich sind die urdurchschnittlichen Wünsche und Sorgen von Thomas Müller der Mittelpunkt des Interesses.",
+      "poster": "https://image.tmdb.org/t/p/w500/y03OobXLWuBzNZKZTEIMAhZzxqm.jpg",
+      "director": "David Dietl",
+      "cast": [
+        "Olli Dittrich",
+        "Veronica Ferres",
+        "Katrin Bauerfeind"
+      ],
+      "tmdbId": 212503,
+      "genre": "Deutsches Kino",
+      "url": "https://www.amazon.de/gp/video/detail/B00IUKNLM6?&linkCode=ll2&tag=ajsretro-21&linkId=f44078dd653dde64b5e8ed9d428525e8&ref_=as_li_ss_tl"
+    },
+    {
       "title": "Kokowääh",
       "originalTitle": "Kokowääh",
       "year": "2011",
@@ -4269,6 +4331,27 @@
       "tmdbId": 104711,
       "genre": "Deutsches Kino",
       "url": "https://www.amazon.de/gp/video/detail/B0GYJ9XKYK?&linkCode=ll2&tag=ajsretro-21&linkId=d18c440b31ea05c470948c16375da472&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Kein Sex ist auch keine Lösung",
+      "originalTitle": "Kein Sex ist auch keine Lösung",
+      "year": "2011",
+      "genres": [
+        "Komödie"
+      ],
+      "runtime": "109",
+      "rating": "5.5",
+      "overview": "Tom ist Werbefachmann in zweifacher Hinsicht: Im Beruf in einer Agentur, in seiner Berufung ein Womanizer. Seine Beziehung zu Frauen reduziert sich auf Sex, einzige Ausnahme stellt die entsexualisierte Mitbewohnerin Paule dar. Seine Freundschaft zu Vince dankt Tom, indem er eine Affäre mit dessen Frau hat. Doch Toms Wertesystem gerät gehörig aus den Fugen, als Elena als neue Art-Directorin in der Firma von Chef Rolf anfängt. Denn Elena ist völlig unbeeindruckt von Toms Masche. Als Toms Mutter Luke, einem weiteren Freund von Tom, auch noch ihre Theorie namens Kein Sex ist auch keine Lösung nahebringt, ist es Zeit für Tom, sein Weltbild einer Erneuerung zu unterziehen.",
+      "poster": "https://image.tmdb.org/t/p/w500/6av66eP1tMHCmhMD7M2JarhAIw8.jpg",
+      "director": "Torsten Wacker",
+      "cast": [
+        "Stephan Luca",
+        "Marleen Lohse",
+        "Anna Thalbach"
+      ],
+      "tmdbId": 79360,
+      "genre": "Deutsches Kino",
+      "url": "https://www.amazon.de/gp/video/detail/B00FAHWN8K?&linkCode=ll2&tag=ajsretro-21&linkId=32d5787234374795fecbf942b327dc01&ref_=as_li_ss_tl"
     },
     {
       "title": "Das Herz ist ein dunkler Wald",
@@ -4315,30 +4398,6 @@
       "url": "https://www.amazon.de/gp/video/detail/B0HNFHGMY3?&linkCode=ll2&tag=ajsretro-21&linkId=3434252f54466698a35e6eed13402bbb&ref_=as_li_ss_tl"
     },
     {
-      "title": "Vom Suchen und Finden der Liebe",
-      "originalTitle": "Vom Suchen und Finden der Liebe",
-      "year": "2005",
-      "genres": [
-        "Komödie",
-        "Liebesfilm",
-        "Drama",
-        "Musik"
-      ],
-      "runtime": "105",
-      "rating": "4.7",
-      "overview": "Der Komponist Mimi Nachtigal und die Sängerin Venus Morgenstern verlieben sich unsterblich ineinander, streiten sich sieben Jahre lang und trennen sich schließlich.Nach der Trennung wird ihnen schmerzlich bewusst, dass sie die große Liebe ihres Lebens verloren haben. Zunächst versucht jeder von ihnen seinen Kummer auf pragmatische Weise zu bewältigen Venus nimmt sich einen neuen Freund, Mimi das Leben.Als sie dann schließlich feststellen mssen - er im Jenseits, sie im Diesseits - dass sie einfach nicht ohne einander sein können, scheint es zu spät.Verzweifelt, aber unerschütterlich im Glauben an eine Liebe, die über den Tod hinaus geht, steigt Venus, wie einst Orpheus, in die Unterwelt hinab, um ihren verlorenen Geliebten zurückzuholen...",
-      "poster": "https://image.tmdb.org/t/p/w500/eauZ3KLBcBejZDyXge5HoWJ6zwn.jpg",
-      "director": "Helmut Dietl",
-      "cast": [
-        "Moritz Bleibtreu",
-        "Alexandra Maria Lara",
-        "Uwe Ochsenknecht"
-      ],
-      "tmdbId": 419,
-      "genre": "Deutsches Kino",
-      "url": "https://www.amazon.de/gp/video/detail/B0F82KS3LS?&linkCode=ll2&tag=ajsretro-21&linkId=24d3f43ac5b863968152a21a19cd6e0c&ref_=as_li_ss_tl"
-    },
-    {
       "title": "Haps: Crime Doesn't Pay",
       "originalTitle": "Haps: Crime Doesn't Pay",
       "year": "2025",
@@ -4359,28 +4418,6 @@
       "tmdbId": 1300258,
       "genre": "Deutsches Kino",
       "url": "https://www.amazon.de/gp/video/detail/B0HKQMJ8Q6?&linkCode=ll2&tag=ajsretro-21&linkId=d9af20757a1b5651b85ac5dd56bf768a&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Hallo Betty",
-      "originalTitle": "Hallo Betty",
-      "year": "2025",
-      "genres": [
-        "Drama",
-        "Komödie"
-      ],
-      "runtime": "110",
-      "rating": "6.7",
-      "overview": "«Hallo Betty» spielt in der Schweiz der 50er-Jahre und erzählt aus dem Leben der Werbetexterin EMMI CREOLA, die Produkte einer Speiseölfirma vermarkten soll und dabei die Kunstfigur Betty Bossi erfindet. Die «Köchin und Hausfrau der Nation» wird rasch populär und erhält jede Menge Fanpost und Fragen rund ums Thema Familie und Kochen",
-      "poster": "https://image.tmdb.org/t/p/w500/82vMVYGP14R6YxQN3xQVme4qiwS.jpg",
-      "director": "Pierre Monnard",
-      "cast": [
-        "Sarah Spale",
-        "Martin Vischer",
-        "Rabea Egg"
-      ],
-      "tmdbId": 1547363,
-      "genre": "Deutsches Kino",
-      "url": "https://www.amazon.de/gp/video/detail/B0HLTRFMND?&linkCode=ll2&tag=ajsretro-21&linkId=61b938953615462ce6099b19f2b0c249&ref_=as_li_ss_tl"
     },
     {
       "title": "Charlie - Der Superhund",
@@ -4422,7 +4459,7 @@
       "rating": "7.6",
       "overview": "Bei unterirdischen Reparaturarbeiten werden die Klempner Mario und Luigi durch eine geheimnisvolle Röhre in eine magische neue Welt gesaugt. Als die Brüder dort getrennt werden, begibt Mario sich auf eine gigantische Reise, um Luigi zu finden. Mit der Unterstützung des Pilzkönigreichbewohners Toad und dank eines Trainings von Princess Peach, der willensstarken Herrscherin des Pilzkönigreiches, entdeckt Mario dabei ungeahnte Kräfte in sich.",
       "poster": "https://image.tmdb.org/t/p/w500/iH0DprDjxfLQZdiKeHlll0Drx9X.jpg",
-      "director": "Michael Jelenic",
+      "director": "Aaron Horvath",
       "cast": [
         "Chris Pratt",
         "Anya Taylor-Joy",
@@ -4553,6 +4590,28 @@
       "tmdbId": 313297,
       "genre": "Animation",
       "url": "https://www.amazon.de/gp/video/detail/B0G4FMLCZM?&linkCode=ll2&tag=ajsretro-21&linkId=d34277fc606cb36389e2788c0ecce4ce&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Pixies",
+      "originalTitle": "Pixies",
+      "year": "2015",
+      "genres": [
+        "Komödie",
+        "Animation"
+      ],
+      "runtime": "77",
+      "rating": "4.7",
+      "overview": "Der etwas tollpatschige Joe verpasst die Müllabfuhr und entsorgt seinen Müll daher rücksichtslos im Wald. Jedoch zerstört er dabei das Reich der Pixies und verletzt ihren Prinzen. Dieser spricht daraufhin einen Fluch aus, der sofort Wirkung zeigt: Joe wird eindeutig vom Pech verfolgt, und auch seine Beziehung zu Michelle gerät aus den Fugen.  Die Pixies zeigen jedoch Reue und schwören sich, Joe dabei zu helfen, sein Leben wieder in den Griff zu kriegen.",
+      "poster": "https://image.tmdb.org/t/p/w500/3HDVbuzO9AndBS1XDZKvHzNmre7.jpg",
+      "director": "Sean Patrick O'Reilly",
+      "cast": [
+        "Alexa PenaVega",
+        "Bill Paxton",
+        "Christopher Plummer"
+      ],
+      "tmdbId": 348746,
+      "genre": "Animation",
+      "url": "https://www.amazon.de/gp/video/detail/B0HFVHJPP1?&linkCode=ll2&tag=ajsretro-21&linkId=cb9e0a5224bc57505d9321cf2e65927f&ref_=as_li_ss_tl"
     },
     {
       "title": "Die Boxtrolls",
@@ -4912,6 +4971,29 @@
       "url": "https://www.amazon.de/gp/video/detail/B0FPVWB9K5?&linkCode=ll2&tag=ajsretro-21&linkId=6b9db5f196c7dfb0c73fbde2840dd7d6&ref_=as_li_ss_tl"
     },
     {
+      "title": "Lino - Ein voll verkatertes Abenteuer",
+      "originalTitle": "Lino: Uma Aventura de Sete Vidas",
+      "year": "2017",
+      "genres": [
+        "Animation",
+        "Familie",
+        "Abenteuer"
+      ],
+      "runtime": "93",
+      "rating": "6.5",
+      "overview": "Lino arbeitet als Entertainer auf Kinderfeiern, hält es aber einfach nicht mehr aus, wie mies, respektlos und abschätzig er von den Kindern behandelt wird. Alle machen sich über ihn lustig, weil er in einem Katzenkostüm steckt, ungeschickt und ein Tollpatsch ist. Doch schließlich fasst er den Entschluss, sein Leben zu ändern. Er will einfach kein Pechvogel mehr sein! Also besucht er kurzerhand einen Zauberer, der ihm dabei helfen soll. Die Zauberei geht allerdings gewaltig schief und plötzlich ist Lino eine waschechte Katze! Sein Leben sollte sich also tatsächlich gehörig ändern: Während die Polizei Jagd auf ihn macht, erobert er außerdem das Herz eines kleines Waisenmädchens, dem er auf einer Flucht begegnet. Und die weicht ihn von nun an nicht mehr von der Seite! Trotzdem hat Lino vor allem ein Ziel: Er will um jeden Preis wieder sein altes Leben als Mensch zurück!",
+      "poster": "https://image.tmdb.org/t/p/w500/7fKBs6gsw6UykiJYkHK3QK1xwXX.jpg",
+      "director": "Rafael Ribas",
+      "cast": [
+        "Selton Mello",
+        "Luiz Carlos de Moraes",
+        "Dira Paes"
+      ],
+      "tmdbId": 459788,
+      "genre": "Animation",
+      "url": "https://www.amazon.de/gp/video/detail/B0FXS3WHSH?&linkCode=ll2&tag=ajsretro-21&linkId=08fdf1f81d77eb6af231127a6cc467d5&ref_=as_li_ss_tl"
+    },
+    {
       "title": "Hui Buh und das Hexenschloss",
       "originalTitle": "Hui Buh und das Hexenschloss",
       "year": "2022",
@@ -5141,6 +5223,27 @@
       "tmdbId": 10196,
       "genre": "Familie",
       "url": "https://www.amazon.de/gp/video/detail/B0HJK6Y5K7?&linkCode=ll2&tag=ajsretro-21&linkId=f6dac1e7104ea2839e5eb7389dac3af0&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Max Minsky und ich",
+      "originalTitle": "Max Minsky und ich",
+      "year": "2007",
+      "genres": [
+        "Komödie"
+      ],
+      "runtime": "94",
+      "rating": "5.8",
+      "overview": "Die 13 Jahre alte Nelly ist das Mädchen, das nie sonderlich viel Aufmerksamkeit von ihrer Umwelt erfährt, denn sie ist die typische Einserschülerin, die auch lieber Bücher liest, als mit Freundinnen durch die Shopping-Malls zu ziehen. Dazu kommt ihre große Leidenschaft, die Astronomie. Zum Leid ihrer Mutter Lucy gibt sich Nelly lieber als Atheistin aus, besonders, weil für sie die Religion eben viel wichtiger als alles andere ist. So nimmt das Unheil langsam seinen Lauf. Sie verbringt so viel Zeit mit Max, um Basketball zu üben.",
+      "poster": "https://image.tmdb.org/t/p/w500/lsYPOofUjMNgnvbIJsyxtgN7HZU.jpg",
+      "director": "Anna Justice",
+      "cast": [
+        "Zoe Moore",
+        "Emil Reinke",
+        "Jan Josef Liefers"
+      ],
+      "tmdbId": 131407,
+      "genre": "Familie",
+      "url": "https://www.amazon.de/gp/video/detail/B0H9ZN2XMG?&linkCode=ll2&tag=ajsretro-21&linkId=342e3614f3c0eb703f1c82b16c28b994&ref_=as_li_ss_tl"
     },
     {
       "title": "Garfield 2 - Faulheit verpflichtet!",
@@ -5442,30 +5545,6 @@
       "url": "https://www.amazon.de/gp/video/detail/B0D869Z4BG?&linkCode=ll2&tag=ajsretro-21&linkId=7b7503265eabe1aa236f1d237c0bb536&ref_=as_li_ss_tl"
     },
     {
-      "title": "Der 16. Wunsch",
-      "originalTitle": "16 Wishes",
-      "year": "2010",
-      "genres": [
-        "Fantasy",
-        "Drama",
-        "Familie",
-        "TV-Film"
-      ],
-      "runtime": "86",
-      "rating": "6.3",
-      "overview": "Abby Jensen plant ihren 16. Geburtstag, seitdem sie ein kleines Mädchen ist. Als der große Tag dann endlich gekommen ist, fügt sie ihren 16. Wunsch auf ihre geheime Wunschliste ein, die Abby seit sie ein Kind ist, führt. Das Chaos schlägt zu und es scheint, als ob es der schlimmste Tag ihres Lebens werden sollte. Plötzlich erhält sie eine Box mit 16 Kerzen erhält, die jeden Wunsch von ihrer Liste erfüllen soll. Da sich all ihre Wünsche erfüllen, wird ihr Tag immer besser, bis sie ihren 16. Wunsch macht, der alles verändert.",
-      "poster": "https://image.tmdb.org/t/p/w500/jqwlQMI9X3sCesMelxV7r1yRaQ9.jpg",
-      "director": "Peter DeLuise",
-      "cast": [
-        "Debby Ryan",
-        "Jean-Luc Bilodeau",
-        "Keenan Tracey"
-      ],
-      "tmdbId": 40205,
-      "genre": "Familie",
-      "url": "https://www.amazon.de/gp/video/detail/B0GYZQ1YB5?&linkCode=ll2&tag=ajsretro-21&linkId=464e2e96c209e7fbd9e0da068feca3a9&ref_=as_li_ss_tl"
-    },
-    {
       "title": "Avatar: Fire and Ash",
       "originalTitle": "Avatar: Fire and Ash",
       "year": "2025",
@@ -5487,6 +5566,29 @@
       "tmdbId": 83533,
       "genre": "Sci-Fi",
       "url": "https://www.amazon.de/gp/video/detail/B0GS3JL6MY?&linkCode=ll2&tag=ajsretro-21&linkId=f24da7d86b0aab3f8fdba8f1db413bd9&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Tron: Ares",
+      "originalTitle": "Tron: Ares",
+      "year": "2025",
+      "genres": [
+        "Science Fiction",
+        "Abenteuer",
+        "Action"
+      ],
+      "runtime": "118",
+      "rating": "6.4",
+      "overview": "Vor Jahrzehnten hatte der Videospielentwickler Kevin Flynn eine Technologie entwickelt, die es ihm ermöglichte, in digitale Welten abzutauchen, in denen Daten mit Raumschiffen und anderen Gefährten transportiert werden sowie Programme in menschlicher Gestalt agieren. Nun verspricht sich der junge Konzernchef Julian Dillinger, Enkel von Flynns einstigem Rivalen Ed Dillinger, vom umgekehrten Weg aber noch viel mehr: Er möchte intelligente Computerprogramme in die echte Welt holen, um sie dort als entbehrliche Soldaten lukrativ in Umlauf zu bringen. Sein Vorzeigemodell ist der digitale Elitesoldat Ares, der zur Zeit aber nur 29 Minuten lang in der echten Welt existieren kann, bevor er zerfällt. Die notwendige Technologie für einen permanenten Transfer wurde einst von Flynn entwickelt und befindet sich nun in den Händen seiner Nachfolgerin Eve Kim, weshalb Dillinger Ares auf sie ansetzt.",
+      "poster": "https://image.tmdb.org/t/p/w500/pbl8YCYi2mrvq3GxqzUacyEWvsU.jpg",
+      "director": "Joachim Rønning",
+      "cast": [
+        "Jared Leto",
+        "Greta Lee",
+        "Evan Peters"
+      ],
+      "tmdbId": 533533,
+      "genre": "Sci-Fi",
+      "url": "https://www.amazon.de/gp/video/detail/B0G22NS6WM?&linkCode=ll2&tag=ajsretro-21&linkId=83006918e8b2bad9426c3d7b48a71f00&ref_=as_li_ss_tl"
     },
     {
       "title": "Infinite - Lebe unendlich",
@@ -5557,6 +5659,28 @@
       "tmdbId": 479455,
       "genre": "Sci-Fi",
       "url": "https://www.amazon.de/gp/video/detail/B0FSPMY4KW?&linkCode=ll2&tag=ajsretro-21&linkId=75390d36553012a65dbf9f7320c5cd32&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Auslöschung",
+      "originalTitle": "Annihilation",
+      "year": "2018",
+      "genres": [
+        "Science Fiction",
+        "Horror"
+      ],
+      "runtime": "110",
+      "rating": "6.5",
+      "overview": "Als zwölftes Expeditionsteam der geheimen Organisation Southern Reach werden vier Wissenschaftlerinnen in ein Gebiet geschickt, das als Area X bekannt ist. Seit vor 30 Jahren ein unbekanntes Ereignis den Landstrich erschütterte, überwuchert dort nun die Natur die letzten Überbleibsel menschlicher Zivilisation. Doch ihr Auftrag ist nicht einfach: Die Gruppe soll nicht nur das Areal und seine Tier- und Pflanzenwelt erforschen, sondern auch die Ursachen für das mysteriöse Unglück aufdecken. Die Mitglieder der vorherigen elf Forscherteams starben entweder an Krebs, begingen Suizid oder verschwanden spurlos.",
+      "poster": "https://image.tmdb.org/t/p/w500/ryfGULRp6SxOaF1IF3RUfgJfhG8.jpg",
+      "director": "Alex Garland",
+      "cast": [
+        "Natalie Portman",
+        "Jennifer Jason Leigh",
+        "Gina Rodriguez"
+      ],
+      "tmdbId": 300668,
+      "genre": "Sci-Fi",
+      "url": "https://www.amazon.de/gp/video/detail/B0HJBJY5ZP?&linkCode=ll2&tag=ajsretro-21&linkId=8a2ad4f5347976f4995afb1e2c1e57f5&ref_=as_li_ss_tl"
     },
     {
       "title": "Independence Day - Wiederkehr",
@@ -5651,6 +5775,29 @@
       "url": "https://www.amazon.de/gp/video/detail/B0GVB1P2SZ?&linkCode=ll2&tag=ajsretro-21&linkId=7f71332c0c75e1d70c4507bad78c6754&ref_=as_li_ss_tl"
     },
     {
+      "title": "Interstellar",
+      "originalTitle": "Interstellar",
+      "year": "2014",
+      "genres": [
+        "Abenteuer",
+        "Drama",
+        "Science Fiction"
+      ],
+      "runtime": "169",
+      "rating": "8.5",
+      "overview": "Was Wissenschaftler, Politiker und Aktivisten seit Jahrzehnten prophezeien, ist eingetreten: Die Menschheit steht kurz davor, an einer globalen Nahrungsknappheit zugrunde zu gehen. Die einzige Hoffnung der Weltbevölkerung besteht in einem geheimen Projekt der US-Regierung, das von dem findigen Wissenschaftler Professor Brand geleitet wird. Der Plan sieht vor, eine Expedition in ein anderes Sternensystem zu starten, wo bewohnbare Planeten, Rohstoffe und vor allem Leben vermutet werden. Der Ingenieur und ehemalige NASA-Pilot Cooper und Brands Tochter Amelia führen die Besatzung an, die sich auf eine Reise ins Ungewisse begibt: Wurmlöcher sind so gut wie unerforscht und niemand kann mit Sicherheit sagen, was die Crew auf der anderen Seite erwartet. Ebenso ist unsicher, ob und wann Cooper und Brand wieder auf die Erde zurückkehren. Coopers Kinder, Tochter Murph und Sohn Tom, müssen mit Schwiegervater Donald zurückbleiben und auf seine Wiederkehr hoffen...",
+      "poster": "https://image.tmdb.org/t/p/w500/hHdhfkkzt0Mwec33Ux177Z7CO8w.jpg",
+      "director": "Christopher Nolan",
+      "cast": [
+        "Matthew McConaughey",
+        "Anne Hathaway",
+        "Michael Caine"
+      ],
+      "tmdbId": 157336,
+      "genre": "Sci-Fi",
+      "url": "https://www.amazon.de/gp/video/detail/B0DSFV61P4?&linkCode=ll2&tag=ajsretro-21&linkId=ead31adb35f5dcd33ec6f5501ce005e1&ref_=as_li_ss_tl"
+    },
+    {
       "title": "Edge of Tomorrow",
       "originalTitle": "Edge of Tomorrow",
       "year": "2014",
@@ -5695,6 +5842,29 @@
       "url": "https://www.amazon.de/gp/video/detail/B0G49XWX2H?&linkCode=ll2&tag=ajsretro-21&linkId=9d0ad30d74b2d91cad49071540ed85b8&ref_=as_li_ss_tl"
     },
     {
+      "title": "Prometheus - Dunkle Zeichen",
+      "originalTitle": "Prometheus",
+      "year": "2012",
+      "genres": [
+        "Science Fiction",
+        "Mystery",
+        "Horror"
+      ],
+      "runtime": "124",
+      "rating": "6.6",
+      "overview": "Wir schreiben das späte 21. Jahrhundert. Überall auf der Welt wurden bei den unterschiedlichsten uralten Kulturen, wie den Azteken oder Mesopotamiern, Zeichnungen gefunden, die auf eine Art Sternenkarte hinweisen. Eine Gruppe von Wissenschaftlern unter Leitung von Dr. Elizabeth Shaw soll im Auftrag des Weyland-Konzerns, gegründet vom Visionär Peter Weyland, diesen Zeichen nachgehen, die Shaw als eine Art Einladung deutet. Die Mission, die von Meredith Vickers für den Weyland-Konzern organisiert und überwacht wird, führt das Team und die Crew von Captain Janek an den Rand des Universums und in eine Welt jenseits der Vorstellungskraft. Was sie schließlich finden, ist nicht nur die mögliche Wiege der Menschheit, sondern auch der wahrscheinliche Untergang der menschlichen Rasse.",
+      "poster": "https://image.tmdb.org/t/p/w500/2xNRe3DXBXEHIr51oc2FsWOyIlJ.jpg",
+      "director": "Ridley Scott",
+      "cast": [
+        "Noomi Rapace",
+        "Michael Fassbender",
+        "Charlize Theron"
+      ],
+      "tmdbId": 70981,
+      "genre": "Sci-Fi",
+      "url": "https://www.amazon.de/gp/video/detail/B0DH213LL2?&linkCode=ll2&tag=ajsretro-21&linkId=8aaae41b57e179bbc5482ad12a605385&ref_=as_li_ss_tl"
+    },
+    {
       "title": "Darkest Hour",
       "originalTitle": "The Darkest Hour",
       "year": "2011",
@@ -5731,7 +5901,7 @@
       "rating": "6.8",
       "overview": "Nach einer Katastrophe, die fast alles Leben auf Erden ausgelöscht hat, bahnt sich im Jahr 2044 ein einsamer Wanderer seinen Weg auf zerstörten Freeways und durch kalte Ruinen. Die Umgebung ist feindselig, überall könnten marodierende Banden zuschlagen und ein Schluck Wasser oder ein paar Schuhe entscheiden, wer unter Jägern und Gejagten den nächsten Tag erlebt. Der Name des Wanderers ist Eli. Obwohl er nicht weiß, ob es tatsächlich irgendwo noch Hoffnung für die Zivilisation gibt, ist er unterwegs nach Westen. Im Gepäck ein mysteriöses Buch, das auch von anderen manisch begehrt und von Eli mit seinem Leben geschützt wird. In einer zerfallenen Stadt, in der das Gesetz des Stärkeren herrscht, trifft Eli auf den despotischen Carnegie, der seinem Geheimnis bald auf die Schliche kommt. Zwar kann sich Eli zunächst der Waffengewalt von Carnegies Schergen erwehren und mit Hilfe der jungen Solara flüchten.",
       "poster": "https://image.tmdb.org/t/p/w500/3FS8kFTkXOiDc60FAf0NzHuJFPj.jpg",
-      "director": "Albert Hughes",
+      "director": "Allen Hughes",
       "cast": [
         "Denzel Washington",
         "Gary Oldman",
@@ -5831,6 +6001,29 @@
       "url": "https://www.amazon.de/gp/video/detail/B0HKGH1FJ1?&linkCode=ll2&tag=ajsretro-21&linkId=fad6415165a24b0f67ecf8ca2edd9f8a&ref_=as_li_ss_tl"
     },
     {
+      "title": "Das Mädchen aus dem Wasser",
+      "originalTitle": "Lady in the Water",
+      "year": "2006",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "runtime": "110",
+      "rating": "5.5",
+      "overview": "Cleveland Heep ist Hausmeister in einem Apartment-Komplexes in der Vorstadt von Philadelphia und führt ein unauffälliges Leben ohne Turbolenzen. Doch das soll sich schlagartig ändern, als eines Nachts die mysteriöse, nixenartige Story im Pool auftaucht und den tollpatschigen Heep nach einem unglücklichen Ausrutscher vor dem Ertrinken rettet. Die junge Frau stellt den verdutzten Hausmeister vor ein Rätsel. Zusammen mit Nachbarin Mrs. Choi und ihrer Tochter Young-Soon findet er heraus, dass Story eine Narf ist und aus der \"Blauen Welt\" stammt. Dorthin will sie auch wieder zurückkehren, aber bösartige Kreaturen versuchen ihre Rückkehr mit allen Mitteln zu verhindern. Nur gemeinsam mit Heep und den Bewohnern der Hausanlage kann sie sich den Weg zurück in die Freiheit bahnen...",
+      "poster": "https://image.tmdb.org/t/p/w500/qJoMhM7TlVnGiAzcCKXAP8wJTsy.jpg",
+      "director": "M. Night Shyamalan",
+      "cast": [
+        "Paul Giamatti",
+        "Bryce Dallas Howard",
+        "Jeffrey Wright"
+      ],
+      "tmdbId": 9697,
+      "genre": "Sci-Fi",
+      "url": "https://www.amazon.de/gp/video/detail/B0H481BN7K?&linkCode=ll2&tag=ajsretro-21&linkId=74960fd16f5a33372daaa8192d735972&ref_=as_li_ss_tl"
+    },
+    {
       "title": "Æon Flux",
       "originalTitle": "Æon Flux",
       "year": "2005",
@@ -5877,142 +6070,97 @@
       "url": "https://www.amazon.de/gp/video/detail/B0GYK55ZV9?&linkCode=ll2&tag=ajsretro-21&linkId=c2d5c1196bc2e9cc8af26bb57b87a301&ref_=as_li_ss_tl"
     },
     {
-      "title": "The Astronaut's Wife - Das Böse hat ein neues Gesicht",
-      "originalTitle": "The Astronaut's Wife",
-      "year": "1999",
+      "title": "Star Trek: Nemesis",
+      "originalTitle": "Star Trek: Nemesis",
+      "year": "2002",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Abenteuer",
+        "Thriller"
+      ],
+      "runtime": "116",
+      "rating": "6.3",
+      "overview": "Captain Jean-Luc Picard bekommt den diplomatischen Auftrag, mit den Romulanern Frieden zu schließen. Doch auf dem fremden Planeten angekommen sieht er sich mit seinem bösen, um 30 Jahre jüngeren Klon Shinzon konfrontiert, der sich vom Arbeitssklaven zum Anführer des Kriegervolks emporgeschwungen hat. Shinzon benötigt zum Überleben eine Gen-Transplantation von Picard, ehe er mit einer Waffe von gigantischer Zerstörungskraft daran gehen kann, alles Leben auf der Erde zu vernichten und die Föderation zu zerstören.",
+      "poster": "https://image.tmdb.org/t/p/w500/jpvySyrGdnQfnKgw1sY9cgPTJuf.jpg",
+      "director": "Stuart Baird",
+      "cast": [
+        "Patrick Stewart",
+        "Jonathan Frakes",
+        "Brent Spiner"
+      ],
+      "tmdbId": 201,
+      "genre": "Sci-Fi",
+      "url": "https://www.amazon.de/gp/video/detail/B0HLQPP5CJ?&linkCode=ll2&tag=ajsretro-21&linkId=08330b95f1fb2f2b3d441d812d1ca11e&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Der Soldat James Ryan",
+      "originalTitle": "Saving Private Ryan",
+      "year": "1998",
+      "genres": [
+        "Kriegsfilm",
+        "Drama",
+        "Historie"
+      ],
+      "runtime": "169",
+      "rating": "8.2",
+      "overview": "Aus der Sicht einer Einheit amerikanischer Soldaten beginnt der Film am Tag der historischen D-Day-Invasion des 2. Weltkrieges mit der Landung am Strand. Von hier aus startet die Einheit zu einem gefährlichen Sonderauftrag: Captian John Miller muss mit seinen Männern hinter die feindlichen Linien dringen, um den Gefreiten James Ryan zu finden, dessen drei Brüder auf dem Schlachtfeld gestorben sind. Angesichts dieser schier unlösbaren Aufgabe beginnen die Männer an ihren Befehlen zu zweifeln. Warum acht Leben riskieren, um eines zu retten ? Umgeben von der brutalen Realität des Krieges sucht jeder nach seiner eigenen Antwort. Und sie suchen nach der Stärke, über die unsichere Zukunft mit Ehre, Anstand und Mut zu triumphieren.",
+      "poster": "https://image.tmdb.org/t/p/w500/g0QGqHG2fjaIyWLtKWMqleGD27o.jpg",
+      "director": "Steven Spielberg",
+      "cast": [
+        "Tom Hanks",
+        "Tom Sizemore",
+        "Edward Burns"
+      ],
+      "tmdbId": 857,
+      "genre": "Klassiker",
+      "url": "https://www.amazon.de/gp/video/detail/B0GYS4JVPM?&linkCode=ll2&tag=ajsretro-21&linkId=56de651a40d5b009afa6184cfebff1a7&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Titanic",
+      "originalTitle": "Titanic",
+      "year": "1997",
       "genres": [
         "Drama",
-        "Science Fiction",
-        "Thriller"
+        "Liebesfilm"
       ],
-      "runtime": "109",
-      "rating": "5.6",
-      "overview": "Auf einer Mission im Weltraum verliert der Astronaut Spencer Armacost plötzlich den Kontakt zur Bodenstation. Als er wieder auf die Erde zurückkehrt, scheint er seinen Freunden gegenüber der Gleiche geblieben zu sein, doch seine Frau merkt, dass er sich verändert hat. Sie wird schwanger, und mit der Zeit bekommt sie den Verdacht, dass die Frucht, die sie in sich trägt, nicht von dieser Welt ist.",
-      "poster": "https://image.tmdb.org/t/p/w500/rHMTPJ1BOj4EAks61qi9aYCEE0F.jpg",
-      "director": "Rand Ravich",
+      "runtime": "194",
+      "rating": "7.9",
+      "overview": "Atlantischer Ozean, 1912: Auf der Jungfernfahrt der Titanic trifft der mittellose Maler Jack Dawson auf die schöne, aber unglückliche Erste-Klasse-Passagierin Rose DeWitt Bukater. Rose reist gemeinsam mit ihrer Mutter und ihrem versnobten Verlobten Cal, den sie aus finanziellen Gründen heiraten soll, aber nicht liebt. Als Jack beobachtet, wie Rose über die Reling klettert, um sich ins Meer zu stürzen, und ihren sicheren Tod abwenden kann, beginnt für beide eine Liebesgeschichte über Klassengrenzen hinweg. Gemeinsam mit Jack entdeckt Rose das ausgelassene Leben der einfachen Passagiere unter Deck der Titanic und das wahre Wesen der Liebe. Währenddessen steuert die als unsinkbar geltende Titanic geradewegs auf einen Eisberg zu.",
+      "poster": "https://image.tmdb.org/t/p/w500/MlnPG3oxhfmuiDwcoeElQWui9m.jpg",
+      "director": "James Cameron",
       "cast": [
-        "Johnny Depp",
-        "Charlize Theron",
-        "Joe Morton"
+        "Leonardo DiCaprio",
+        "Kate Winslet",
+        "Billy Zane"
       ],
-      "tmdbId": 2900,
-      "genre": "Sci-Fi",
-      "url": "https://www.amazon.de/gp/video/detail/B0GKY185YP?&linkCode=ll2&tag=ajsretro-21&linkId=53308ef5b71ecc3fd6fae42aa00ffa0a&ref_=as_li_ss_tl"
+      "tmdbId": 597,
+      "genre": "Klassiker",
+      "url": "https://www.amazon.de/gp/video/detail/B0DYFCPYTQ?&linkCode=ll2&tag=ajsretro-21&linkId=31393033ea9f1b2859190532bd7a68c1&ref_=as_li_ss_tl"
     },
     {
-      "title": "Sphere - Die Macht aus dem All",
-      "originalTitle": "Sphere",
-      "year": "1998",
+      "title": "Starship Troopers",
+      "originalTitle": "Starship Troopers",
+      "year": "1997",
       "genres": [
-        "Science Fiction",
-        "Mystery",
-        "Thriller"
-      ],
-      "runtime": "134",
-      "rating": "6.1",
-      "overview": "Als ein Untersee-Telefonkabel entlang des Pazifikgrundes verlegt werden soll, wird dort ein jahrhunderte altes Raumschiff entdeckt. Ein Expertenteam um den Psychologen Norman Goodman, die Meeresbiologin Beth Halperin, den Mathematiker Harry Adams und den Astrophysiker Ted Fielding zieht aus, um die Ursprünge des unbekannten Flugobjekts herauszufinden. Wenn auch die Zusammenarbeit der argwöhnischen Forscher eher zu wünschen übrig lässt, finden sie heraus, dass das Raumschiff amerikanischen Ursprungs ist und aus der Zukunft stammen muss. Als sie auf eine riesige Kugel nicht-irdischen Ursprungs stoßen und diese betreten wollen, wird ihre Neugier jedoch jäh bestraft. Und als unerwartet ein schwerer Sturm aufzieht, ist das Team am Meeresboden plötzlich völlig auf sich allein gestellt.",
-      "poster": "https://image.tmdb.org/t/p/w500/iTs8RVgyNxKIHT23PlLLecmYlbt.jpg",
-      "director": "Barry Levinson",
-      "cast": [
-        "Dustin Hoffman",
-        "Sharon Stone",
-        "Samuel L. Jackson"
-      ],
-      "tmdbId": 10153,
-      "genre": "Sci-Fi",
-      "url": "https://www.amazon.de/gp/video/detail/B0GPWX929V?&linkCode=ll2&tag=ajsretro-21&linkId=3c0ab144da127c109f65bed7c2d2973e&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Lost in Space",
-      "originalTitle": "Lost in Space",
-      "year": "1998",
-      "genres": [
-        "Science Fiction",
         "Abenteuer",
-        "Action"
-      ],
-      "runtime": "125",
-      "rating": "5.4",
-      "overview": "Im Jahr 2058 sind die lebensnotwendigen Ressourcen der Erde beinahe aufgebraucht. In einer verzweifelten Rettungsaktion wird die Familie Robinson an Bord des Raumschiffes Jupiter 2 auf die zehnjährige Reise zum Planeten Alpha Prime geschickt, um dort ein \"Hypergate\" zu installieren, das der Menschheit die problemlose Übersiedlung in eine rettende Galaxie garantieren soll. Doch kurz vor dem Start gelingt es John Robinsons ewigem Kontrahenten Dr. Smith, die Computer des Shuttles zu manipulieren. Er hat nämlich ganz andere Pläne...",
-      "poster": "https://image.tmdb.org/t/p/w500/9mXki2wNgNJe39vtB2CL8NEQdZ1.jpg",
-      "director": "Stephen Hopkins",
-      "cast": [
-        "William Hurt",
-        "Matt LeBlanc",
-        "Mimi Rogers"
-      ],
-      "tmdbId": 2157,
-      "genre": "Sci-Fi",
-      "url": "https://www.amazon.de/gp/video/detail/B0C5GBYVVB?&linkCode=ll2&tag=ajsretro-21&linkId=03f1b8ea0a0587a4cd95d1517555fe31&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Independence Day",
-      "originalTitle": "Independence Day",
-      "year": "1996",
-      "genres": [
         "Action",
-        "Abenteuer",
+        "Thriller",
         "Science Fiction"
       ],
-      "runtime": "145",
-      "rating": "6.9",
-      "overview": "Eine gewaltige außerirdische Armee bedroht die Existenz der Erde. Die Invasion beginnt mit dem Auftauchen gigantischer Raumschiffe, die sich über den wichtigsten Zentren der Welt positionieren. Die bedrohliche Faszination schlägt schnell in unvorstellbare Panik um, als die Raumschiffe angreifen und bedingungslos zerstören. Nun liegt das Schicksal der Menschheit in den Händen der wenigen Überlebenden, die sich für den alles entscheidenden Kampf gegen die Invasoren bereit machen…",
-      "poster": "https://image.tmdb.org/t/p/w500/xCTFGyQksFAvcmUMCc2hZG4hmdr.jpg",
-      "director": "Roland Emmerich",
+      "runtime": "129",
+      "rating": "7.1",
+      "overview": "In ferner Zukunft herrscht endlich Frieden auf der Erde. Einzig und allein die Einteilung in Soldaten und Zivilisten unterscheidet Menschen. Trotzdem lauert Gefahr: Killer-Insekten aus einer anderen Galaxie haben der Menschheit den Krieg erklärt. Ihr Ziel ist es, alles Leben auf der Erde zu zerstören, und ihre Angreifer scheinen unbesiegbar. Eine Armee junger Soldaten wird auf den feindlichen Planeten geschickt, um in einer letzten großen Schlacht die Menschheit vor ihrer Ausrottung zu bewahren. Unter ihnen befindet sich auch der junge Johnny Rico. Er, der einst zum Militär ging, um seiner Freundin zu imponieren, steht nun zusammen mit seinen Freunden vor einem Kampf, den keiner der Beteiligten jemals vergessen wird, denn die Starship Troopers haben ihren Gegner mehr als unterschätzt...",
+      "poster": "https://image.tmdb.org/t/p/w500/lI9vZTmr2Fenh8PwrvnoSLzqv5v.jpg",
+      "director": "Paul Verhoeven",
       "cast": [
-        "Will Smith",
-        "Bill Pullman",
-        "Jeff Goldblum"
+        "Casper Van Dien",
+        "Dina Meyer",
+        "Denise Richards"
       ],
-      "tmdbId": 602,
-      "genre": "Sci-Fi",
-      "url": "https://www.amazon.de/gp/video/detail/B0DFBV6TVD?&linkCode=ll2&tag=ajsretro-21&linkId=1b5052945b5cf8128e20f8e3ba450271&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Freejack - Geisel der Zukunft",
-      "originalTitle": "Freejack",
-      "year": "1992",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Krimi",
-        "Drama"
-      ],
-      "runtime": "110",
-      "rating": "5.5",
-      "overview": "In der nahen Zukunft ist der Traum von Unsterblichkeit wirklich geworden. Der Fortschritt macht es möglich, Unfallopfer aus der Vergangenheit per Zeitreise in die Gegenwart zu holen und verbrauchte Körper gegen gesunde einzutauschen. Der Rennfahrer Alex ist ein solches Unfallopfer. Er kann allerdings seinem Schicksal entkommen...",
-      "poster": "https://image.tmdb.org/t/p/w500/bzBJ1WrmXYOa5RBgYvSs4TW9664.jpg",
-      "director": "Geoff Murphy",
-      "cast": [
-        "Emilio Estevez",
-        "Mick Jagger",
-        "Rene Russo"
-      ],
-      "tmdbId": 9278,
-      "genre": "Sci-Fi",
-      "url": "https://www.amazon.de/gp/video/detail/B0H33GN7RT?&linkCode=ll2&tag=ajsretro-21&linkId=0dea0e869aec468b4b2d32afabfe88bd&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Alien Hunter",
-      "originalTitle": "Alien Hunter",
-      "year": "2016",
-      "genres": [
-        "Science Fiction",
-        "Drama"
-      ],
-      "runtime": "89",
-      "rating": "3.5",
-      "overview": "Courtney und ihre Freunde fahren zum Campen tief in die Wälder Nordkaliforniens. Mitten in das berüchtigte Smaragd-Dreieck. Hier lebt in einer abgelegenen Waldhütte Brock, ein seltsamer Einsiedler mit seiner Familie. Was die Clique nicht wissen kann...",
-      "poster": "https://image.tmdb.org/t/p/w500/d5sxvVSkCTvVmzUBGYowDl6s72d.jpg",
-      "director": "David Telles",
-      "cast": [
-        "Dan Horton",
-        "Isaac Linares",
-        "Farrah Mackenzie"
-      ],
-      "tmdbId": 467174,
-      "genre": "Sci-Fi",
-      "url": "https://www.amazon.de/gp/video/detail/B0H11FRGSQ?&linkCode=ll2&tag=ajsretro-21&linkId=3b97959c1e1663667551aa60fa0bd338&ref_=as_li_ss_tl"
+      "tmdbId": 563,
+      "genre": "Klassiker",
+      "url": "https://www.amazon.de/gp/video/detail/B0B5P5LKG3?&linkCode=ll2&tag=ajsretro-21&linkId=e9229dd394dfb262dadac77fd976fd05&ref_=as_li_ss_tl"
     },
     {
       "title": "Interview mit einem Vampir",
@@ -6036,51 +6184,6 @@
       "tmdbId": 628,
       "genre": "Klassiker",
       "url": "https://www.amazon.de/gp/video/detail/B0B777CLXW?&linkCode=ll2&tag=ajsretro-21&linkId=cb43df9913baf418f67d183edaa6a91e&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Perfect World",
-      "originalTitle": "A Perfect World",
-      "year": "1993",
-      "genres": [
-        "Drama",
-        "Krimi"
-      ],
-      "runtime": "138",
-      "rating": "7.5",
-      "overview": "Die beiden Kriminellen Butch Haynes und Terry Pugh entkommen aus dem Gefängnis in Huntsville. Bei ihrer Flucht durch Texas nehmen sie den kleinen Phillip als Geisel. Als sich Pugh an dem Jungen vergehen will, erschießt ihn Haynes und setzt seine Flucht mit Phillip allein fort. Der Texas Ranger Red Garnett setzt sich auf Haynes’ Fersen. Dabei wird ihm vom Gouverneur, gegen seinen Willen, die FBI-Mitarbeiterin Sally Gerber zur Seite gestellt. Zwischen Phillip und seinem Entführer entwickelt sich eine Freundschaft. Immer mehr sieht Phillip in Butch einen Vater, da der Vater des Jungen seine Mutter schon lange verlassen hat. Dies ist eine große Gemeinsamkeit zwischen Phillip und Butch, der auch ohne Vater aufwuchs.",
-      "poster": "https://image.tmdb.org/t/p/w500/xI35piSTR2Z0WKkPgX841RQqns8.jpg",
-      "director": "Clint Eastwood",
-      "cast": [
-        "Kevin Costner",
-        "Clint Eastwood",
-        "Laura Dern"
-      ],
-      "tmdbId": 9559,
-      "genre": "Klassiker",
-      "url": "https://www.amazon.de/gp/video/detail/B00FYWV2V0?&linkCode=ll2&tag=ajsretro-21&linkId=457dc258a078da049d249e23f5c2a368&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "New Jack City",
-      "originalTitle": "New Jack City",
-      "year": "1991",
-      "genres": [
-        "Thriller",
-        "Krimi",
-        "Drama"
-      ],
-      "runtime": "97",
-      "rating": "6.8",
-      "overview": "Bei den Junkies von New York ist Crack der neueste Trend. Nino und seine Gang haben das erkannt, und verdienen sich mit diesem Stoff eine goldene Nase. Die Polizei kann dem ganzen nur machtlos zusehen, lediglich Inspector Stone kämpft im Alleingang gegen die Drogenbande. Er schleust sogar einige seiner Bekannten in die Gang ein, aber damit ist der Kampf gegen die Dealer noch nicht gewonnen.",
-      "poster": "https://image.tmdb.org/t/p/w500/k9VjzXyGElRAxXyXgPvtRRSznyL.jpg",
-      "director": "Mario Van Peebles",
-      "cast": [
-        "Wesley Snipes",
-        "Ice-T",
-        "Allen Payne"
-      ],
-      "tmdbId": 10952,
-      "genre": "Klassiker",
-      "url": "https://www.amazon.de/gp/video/detail/B09QFVYNHW?&linkCode=ll2&tag=ajsretro-21&linkId=812f9bb179e2a2b5d875880d747ff28c&ref_=as_li_ss_tl"
     },
     {
       "title": "Havanna",
@@ -6126,29 +6229,6 @@
       "tmdbId": 639,
       "genre": "Klassiker",
       "url": "https://www.amazon.de/gp/video/detail/B0HG7DXPY5?&linkCode=ll2&tag=ajsretro-21&linkId=6e61b51e00499aebe4b3a3cb68a85e67&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Die Verdammten des Krieges",
-      "originalTitle": "Casualties of War",
-      "year": "1989",
-      "genres": [
-        "Drama",
-        "Historie",
-        "Kriegsfilm"
-      ],
-      "runtime": "113",
-      "rating": "7.2",
-      "overview": "Gerade drei Wochen ist Eriksson an der Front, als er von seinem kaltschnäuzigen Sergeant Meserve aus einer Falle des Vietcong gerettet wird. Pausenlose Feindeinsätze im vietnamesischen Dschungel strapazieren die GI’s bis zum Äussersten. Wenig später, auf einem langen Erkundungsmarsch, befiehlt Meserve schier Unglaubliches: “Zur besseren Unterhaltung” der Truppe soll eine junge Vietnamesin gekidnappt, mitgenommen und vergewaltigt werden. Meserves Männer sind von der Idee begeistert. Eriksson ist schockiert und weigert sich mitzumachen, doch bald muss er sich mehr vor seinen Kameraden fürchten als vor dem Gegner.",
-      "poster": "https://image.tmdb.org/t/p/w500/7MtaIc1tvOoJHvqjo5V9NIRncu5.jpg",
-      "director": "Brian De Palma",
-      "cast": [
-        "Michael J. Fox",
-        "Sean Penn",
-        "Don Harvey"
-      ],
-      "tmdbId": 10142,
-      "genre": "Klassiker",
-      "url": "https://www.amazon.de/gp/video/detail/B0G3L3BGS7?&linkCode=ll2&tag=ajsretro-21&linkId=a4d4c2d38f1b4fe6127c32b265f49ab0&ref_=as_li_ss_tl"
     },
     {
       "title": "Gorillas im Nebel",
@@ -6239,28 +6319,26 @@
       "url": "https://www.amazon.de/gp/video/detail/B076ZYFKR9?&linkCode=ll2&tag=ajsretro-21&linkId=1b37da3f88e7cb376eb6d38156c1c31f&ref_=as_li_ss_tl"
     },
     {
-      "title": "Atomic Hero",
-      "originalTitle": "The Toxic Avenger",
-      "year": "1984",
+      "title": "Jäger des verlorenen Schatzes",
+      "originalTitle": "Raiders of the Lost Ark",
+      "year": "1981",
       "genres": [
-        "Action",
-        "Komödie",
-        "Horror",
-        "Science Fiction"
+        "Abenteuer",
+        "Action"
       ],
-      "runtime": "87",
-      "rating": "6.3",
-      "overview": "Melvin Junko ist der größte Loser aus Tromaville. Wegen seiner tollpatschigen Art und seinem nicht gerade kinokompatiblen Aussehen ist Melvin ein ständiges Opfer für üble Scherze und Belästigungen aller Art. Ein besonders bösartiger Scherz endet schließlich damit, dass Melvin in einem rosa Tütü durch das ganze Fitnessstudio gejagt wird. Melvin kann sich vor der andauernden Demütigung nur durch einen Sprung aus dem Fenster retten. Anstatt jedoch seinen Peinigern zu entfliehen, landet er kopfüber in einem Fass mit radioaktiv verseuchtem Giftmüll auf der Ladefläche eines zufällig vor dem Fitnessstudio parkenden Lastwagens.",
-      "poster": "https://image.tmdb.org/t/p/w500/xoWEL38vyI6X4C49II2lqT9cSuo.jpg",
-      "director": "Lloyd Kaufman",
+      "runtime": "115",
+      "rating": "7.9",
+      "overview": "Der Archäologe Dr. Henry Jones wird von Regierungsagenten auf die Bundeslade angesetzt, das Behältnis, in dem Moses Gesetzestafeln aufbewahrt wurden. Laut Geheiminformationen suchen auch die Nazis nach der Lade, da sie den Besitzer unbesiegbar machen soll. Jones, genannt Indiana Jones, reist daraufhin nach Nepal, wo er einen alten Kollegen aufspüren will, jedoch nur dessen Tochter findet, die sich ihm anschließt. Ein altes Schmuckstück führt sie nach Ägypten, wo die Nazis mit Belloqs Hilfe bereits Ausgrabungen vornehmen. So kommt es zum Wettlauf um die Auffindung der Quelle der Seelen…",
+      "poster": "https://image.tmdb.org/t/p/w500/8cWx3s2Wfo15DzUyIE8scg3eNdb.jpg",
+      "director": "Steven Spielberg",
       "cast": [
-        "Andree Maranda",
-        "Mitch Cohen",
-        "Jennifer Prichard"
+        "Harrison Ford",
+        "Karen Allen",
+        "Paul Freeman"
       ],
-      "tmdbId": 15239,
+      "tmdbId": 85,
       "genre": "Klassiker",
-      "url": "https://www.amazon.de/gp/video/detail/B0HFNF3THG?&linkCode=ll2&tag=ajsretro-21&linkId=c42ea94cbfb07d42780b8b7beb0fa842&ref_=as_li_ss_tl"
+      "url": "https://www.amazon.de/gp/video/detail/B0HNM25JXZ?&linkCode=ll2&tag=ajsretro-21&linkId=63bf146f00feca65e5bb8ec60bcd42e2&ref_=as_li_ss_tl"
     },
     {
       "title": "Apocalypse Now",
@@ -6306,28 +6384,6 @@
       "tmdbId": 10654,
       "genre": "Klassiker",
       "url": "https://www.amazon.de/gp/video/detail/B0GZM8N4PB?&linkCode=ll2&tag=ajsretro-21&linkId=99e87766d8d0b42c88bb98565375f9fc&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Zombie",
-      "originalTitle": "Dawn of the Dead",
-      "year": "1978",
-      "genres": [
-        "Horror",
-        "Science Fiction"
-      ],
-      "runtime": "126",
-      "rating": "7.5",
-      "overview": "Es herrschen Panik und Chaos auf der Welt. Der nationale Notstand wird ausgerufen. Aus unbekannten Gründen verwandeln sich die Körper kürzlich Verstorbener in fleischhungrige Untote. Auf den Straßen wandeln die Zombies umher. Vier Menschen können sich mit einem Hubschrauber aus Fängen des Grauens retten. Sie verstecken sich in einem gigantischen Shopping-Center und verschanzen sich dort. Anfangs scheint dies ein sicherer Ort zu sein, doch schon bald müssen sie feststellen, dass die lebenden Toten viel gefährlicher sein können, als zuerst angenommen. Gemeinsam beginnen sie einen Kampf gegen die Zombie-Übermacht und müssen sich bald noch brutaleren Gegnern stellen.  George A. Romeo setzte mit „Zombies: Dawn of the Dead“ seinen Kultklassiker „Night of the Living Dead“ fort und schuf gleichzeitig einen neuen Meilenstein des Horrorkinos.",
-      "poster": "https://image.tmdb.org/t/p/w500/3TIVjqgJdkiH6iHUbZpQRcLIQHv.jpg",
-      "director": "George A. Romero",
-      "cast": [
-        "David Emge",
-        "Ken Foree",
-        "Scott H. Reiniger"
-      ],
-      "tmdbId": 923,
-      "genre": "Klassiker",
-      "url": "https://www.amazon.de/gp/video/detail/B0GV5CBKG2?&linkCode=ll2&tag=ajsretro-21&linkId=057930280d34bf373fe1531bcc5335cf&ref_=as_li_ss_tl"
     },
     {
       "title": "Unheimliche Begegnung der dritten Art",
@@ -6410,7 +6466,7 @@
       "rating": "7.2",
       "overview": "Im Ghetto zu Manhattan können sich zwei Jugendbanden, die von weißen Amerikanern dominierten \"Jets\" und die puertoricanischen \"Sharks\", ganz besonders wenig leiden. Als der Ex-Jet Tony auf einer öffentlichen Tanzveranstaltung sein Herz für die schöne Maria, ihres Zeichens Schwester des Shark-Anführers Bernardo, entdeckt, ist ein gewaltsamer Konflikt vorprogrammiert.",
       "poster": "https://image.tmdb.org/t/p/w500/nzCMu6D5q60i2bVrIQ0DxlRSgCZ.jpg",
-      "director": "Robert Wise",
+      "director": "Jerome Robbins",
       "cast": [
         "Natalie Wood",
         "Richard Beymer",
@@ -6440,6 +6496,28 @@
       "tmdbId": 261,
       "genre": "Klassiker",
       "url": "https://www.amazon.de/gp/video/detail/B017TI5YLA?&linkCode=ll2&tag=ajsretro-21&linkId=34f3cdad4ca9c430dec37462fec336be&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Die Zehn Gebote",
+      "originalTitle": "The Ten Commandments",
+      "year": "1956",
+      "genres": [
+        "Drama",
+        "Historie"
+      ],
+      "runtime": "220",
+      "rating": "7.8",
+      "overview": "Als Ägyptens Pharao droht, aus Angst vor einem kommenden Erlöser alle jüdischen Kinder zu töten, vertraut eine Mutter ihr Kind in einem Körbchen den Fluten des Nils an, die eben dieses in die Arme der Tochter des Pharaos befördern. 20 Jahre später hat sich das zu Moses gemauserte Baby den Hass des Pharao-Sohnes Ramses zugezogen, kehrt zu seinem jüdischen Volk zurück und führt dieses ins Gelobte Land. Dort nimmt Moses auf dem Berg Sinai die Gesetzestafeln mit den zehn Geboten entgegen.",
+      "poster": "https://image.tmdb.org/t/p/w500/q4s1AF7qJqRzddbSLPJHM4ysFhE.jpg",
+      "director": "Cecil B. DeMille",
+      "cast": [
+        "Charlton Heston",
+        "Yul Brynner",
+        "Anne Baxter"
+      ],
+      "tmdbId": 6844,
+      "genre": "Klassiker",
+      "url": "https://www.amazon.de/gp/video/detail/B0BX4GYNNY?&linkCode=ll2&tag=ajsretro-21&linkId=b77433b46f12a835b6b8b94524664b8e&ref_=as_li_ss_tl"
     },
     {
       "title": "Jenseits von Eden",
@@ -6553,6 +6631,27 @@
       "url": "https://www.amazon.de/gp/video/detail/B0HFZ41645?&linkCode=ll2&tag=ajsretro-21&linkId=39fb3a6e5537a599f7d536e5a61e3bea&ref_=as_li_ss_tl"
     },
     {
+      "title": "Jack Johnson: SURFILMUSIC",
+      "originalTitle": "Jack Johnson: SURFILMUSIC",
+      "year": "2026",
+      "genres": [
+        "Dokumentarfilm"
+      ],
+      "runtime": "75",
+      "rating": null,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/o0oiGzx04uMQNEQlpR0IgEYGuLT.jpg",
+      "director": "Emmett Malloy",
+      "cast": [
+        "Jack Johnson",
+        "Kim Johnson",
+        "Chris Malloy"
+      ],
+      "tmdbId": 1629350,
+      "genre": "Dokus",
+      "url": "https://www.amazon.de/gp/video/detail/B0HRK6N9BR?&linkCode=ll2&tag=ajsretro-21&linkId=ba32baf86244ed71da5d1e34b8f4b52c&ref_=as_li_ss_tl"
+    },
+    {
       "title": "They Shall Not Grow Old",
       "originalTitle": "They Shall Not Grow Old",
       "year": "2018",
@@ -6574,6 +6673,60 @@
       "tmdbId": 543580,
       "genre": "Dokus",
       "url": "https://www.amazon.de/gp/video/detail/B0C6FT7J97?&linkCode=ll2&tag=ajsretro-21&linkId=f1af7eb96a94ddc730b135491b3aa899&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Beyond the Brick: A LEGO® Brickumentary",
+      "originalTitle": "Beyond the Brick: A LEGO® Brickumentary",
+      "year": "2014",
+      "genres": [
+        "Dokumentarfilm",
+        "Familie"
+      ],
+      "runtime": "89",
+      "rating": "5.9",
+      "overview": "1958 legte das dänische Unternehmen The Lego Group den Grundstein für seinen bis heute andauernden Erfolg und brachte die Legosteine auf den Markt, die seither Jung und Alt erfreuen. Bei dem Spielzeugklassiker handelt es sich um ein Baukastensystem, bei dem sich aus bunten Kunststoff-Klötzchen durch Zusammenstecken alle möglichen Dinge bauen lassen. Auch heute noch gibt es AFOLs (Adult Fans of LEGO) rund um den Globus, die sich nicht davor scheuen, ihre Liebe zu den Klötzen zu zelebrieren. Lego-Künstler überraschen mit originellen und überraschenden Kreationen und veranschaulichen die Vielseitigkeit von Lego. So werden die Klötze auch für erzieherische Zwecke sowie für therapeutische Maßnahmen eingesetzt. \"Beyond the Brick\" wirft auf spielerische Weise einen Blick auf den außerordentlichen Einfluss, den LEGO nach wie vor hat, mit einer riesigen Fangemeinde und all den innovativen Möglichkeiten, LEGO zu nutzen - und das auf der ganzen Welt.",
+      "poster": "https://image.tmdb.org/t/p/w500/uYOkVzVIEyE8lH04pMewUKF14E9.jpg",
+      "director": "Daniel Junge",
+      "cast": [
+        "Jason Bateman",
+        "Jamie Berard",
+        "Bryan Bonahoom"
+      ],
+      "tmdbId": 251471,
+      "genre": "Dokus",
+      "url": "https://www.amazon.de/gp/video/detail/B0HRNN3FZZ?&linkCode=ll2&tag=ajsretro-21&linkId=0a063e4b78df245bd16c9694b5e2dd77&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Searching for Sugar Man - Die unglaubliche Geschichte des Sixto Rodriguez",
+      "originalTitle": "Searching for Sugar Man",
+      "year": "2012",
+      "genres": [
+        "Musik",
+        "Dokumentarfilm"
+      ],
+      "runtime": "86",
+      "rating": "7.9",
+      "overview": "Sixto Rodriguez ... noch nie gehört? Dabei war der mexikanischstämmige Singer-Songwriter einst gefeiert wie Bob Dylan und Elvis Presley zusammen – allerdings nur in Südafrika. Dort wurde sein Album Cold Fact in den 70er Jahren zum Soundtrack der Anti-Apartheid-Bewegung. In Rodriguez’ Heimat, den USA, wusste dagegen niemand von seinem Ruhm, nicht einmal er selbst. Eines Tages machen sich zwei südafrikanische Fans auf die Suche nach ihrem Idol, um das sich viele Gerüchte ranken, vor allem über seinen angeblichen Selbstmord. Was sie schließlich entdecken, ist weit mehr, als sie sich erhofft hatten.",
+      "poster": "https://image.tmdb.org/t/p/w500/l4j7FezUzBAi2YbaIzhbrVDUAqh.jpg",
+      "director": "Malik Bendjelloul",
+      "cast": [
+        "Stephen Segerman",
+        "Dennis Coffey",
+        "Mike Theodore"
+      ],
+      "tmdbId": 84334,
+      "genre": "Dokus",
+      "url": "https://www.amazon.de/gp/video/detail/B0HF4LL8M3?&linkCode=ll2&tag=ajsretro-21&linkId=81446670069211d2eed91d3304994603&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Where the Waves tool her",
+      "genre": "Dokus",
+      "url": "https://www.amazon.de/gp/video/detail/B0HN89T4B3?&linkCode=ll2&tag=ajsretro-21&linkId=67cd05085b319978eb4328130829ca21&ref_=as_li_ss_tl",
+      "poster": null,
+      "year": "2026",
+      "runtime": null,
+      "rating": null,
+      "overview": ""
     },
     {
       "title": "Your Attention Please",
@@ -6628,11 +6781,28 @@
       "rating": "6.0",
       "overview": "Robert Widmer-Demuth, liebevoll „Röbi” genannt, ist ein Mann, der Zeit seines Lebens für andere da war und nun mit derselben Hingabe seinen letzten Weg geht. Er weiß, dass er bald sterben wird. Statt sich gegen das Unvermeidliche zu wehren, nimmt Röbi den Tod an, ohne die Liebe am Leben zu verlieren. Der kleinen Filmcrew öffnet er sein Zuhause und sein Herz. Er nimmt uns mit auf die Reise durch Erinnerungen an sein bewegtes Leben, seine Begegnungen mit Freund*innen, Spaziergänge mit seinem Hund und die unermessliche Liebe zu seiner Familie – und widmet sich den großen Fragen, die sich am Ende eines Lebens stellen. Ein intimer und zugleich universeller Film, der den Tod nicht als Ende, sondern als Teil des Lebens begreift und ihm mit berührender Ehrlichkeit und großer Behutsamkeit begegnet.",
       "poster": "https://image.tmdb.org/t/p/w500/7uEtx0azD5W3MJhu5AFF46voiOd.jpg",
-      "director": "Heidi Schmid",
+      "director": "Christian Labhart",
       "cast": [],
       "tmdbId": 1110385,
       "genre": "Dokus",
       "url": "https://www.amazon.de/gp/video/detail/B0FQV4PY1V?&linkCode=ll2&tag=ajsretro-21&linkId=b42ee1ce04f980fc442d69fa12c7cc95&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Home is the Ocean",
+      "originalTitle": "Home Is the Ocean",
+      "year": "2025",
+      "genres": [
+        "Dokumentarfilm"
+      ],
+      "runtime": "94",
+      "rating": null,
+      "overview": "In den letzten 20 Jahren ist die Familie Schwörer um die Welt gesegelt und hat auf ihren Expeditionen die wahre Schönheit der Natur gezeigt und Menschen dazu inspiriert, im Einklang mit der Natur zu leben. Auf dem Weg dorthin ist ihre Familie gewachsen, und sechs Kinder sind auf ihrem Segelboot aufgewachsen.",
+      "poster": "https://image.tmdb.org/t/p/w500/uSeUJ29P6VUsKmIZFaMPTZCCWCL.jpg",
+      "director": "Livia Vonaesch",
+      "cast": [],
+      "tmdbId": 1357420,
+      "genre": "Dokus",
+      "url": "https://www.amazon.de/gp/video/detail/B0GMYD83YW?&linkCode=ll2&tag=ajsretro-21&linkId=f1db14e11ba36899f51f6ab16bdc5fa3&ref_=as_li_ss_tl"
     },
     {
       "title": "The Bad Guy",
@@ -6650,6 +6820,27 @@
       "tmdbId": 1371110,
       "genre": "Dokus",
       "url": "https://www.amazon.de/gp/video/detail/B0D51FYL8Z?&linkCode=ll2&tag=ajsretro-21&linkId=7ba6d5c015bfa41964f93a14664362a0&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "I Could Never Go Vegan",
+      "originalTitle": "I Could Never Go Vegan",
+      "year": "2024",
+      "genres": [
+        "Dokumentarfilm"
+      ],
+      "runtime": "97",
+      "rating": "8.7",
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/aFjggvvzA5BStdSzr1VorXbuZus.jpg",
+      "director": "Thomas Pickering",
+      "cast": [
+        "Thomas Pickering",
+        "Shireen Kassam",
+        "Rohini Bajekal"
+      ],
+      "tmdbId": 1252951,
+      "genre": "Dokus",
+      "url": "https://www.amazon.de/gp/video/detail/B0GHT7RQXP?&linkCode=ll2&tag=ajsretro-21&linkId=9ffcb0438edf42c831d6f311f55e61ba&ref_=as_li_ss_tl"
     },
     {
       "title": "Eno",
@@ -6777,6 +6968,27 @@
       "url": "https://www.amazon.de/gp/video/detail/B0CBQW38KY?&linkCode=ll2&tag=ajsretro-21&linkId=8443c9f57610210dc7e17549b794d5a7&ref_=as_li_ss_tl"
     },
     {
+      "title": "The Stand: How One Gesture Shook the World",
+      "originalTitle": "The Stand: How One Gesture Shook the World",
+      "year": "2020",
+      "genres": [
+        "Dokumentarfilm"
+      ],
+      "runtime": "69",
+      "rating": "4.0",
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/5tXWR7uUUM1vWaFfPLnPSn0tEe1.jpg",
+      "director": "Tom Ratcliffe",
+      "cast": [
+        "Tommie Smith",
+        "John Carlos",
+        "Harry Edwards"
+      ],
+      "tmdbId": 725797,
+      "genre": "Dokus",
+      "url": "https://www.amazon.de/gp/video/detail/B0BVJRL2YL?&linkCode=ll2&tag=ajsretro-21&linkId=e156e858ff27b69d33095176b702b121&ref_=as_li_ss_tl"
+    },
+    {
       "title": "Anders essen - Das Experiment",
       "originalTitle": "Anders essen - Das Experiment",
       "year": "2020",
@@ -6816,6 +7028,29 @@
       "tmdbId": 511548,
       "genre": "Dokus",
       "url": "https://www.amazon.de/gp/video/detail/B0HKY77H57?&linkCode=ll2&tag=ajsretro-21&linkId=126219769e3de5e8de014835c1f324ad&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "The Thicket - Jagd auf Cut Throat Bill",
+      "originalTitle": "The Thicket",
+      "year": "2024",
+      "genres": [
+        "Western",
+        "Krimi",
+        "Thriller"
+      ],
+      "runtime": "105",
+      "rating": "6.4",
+      "overview": "Ost-Texas, Anfang des 20. Jahrhunderts: Die Schwester des Heranwachsende Jack wird von dem brutalen Killer Cut Throat Bill entführt. Jack ist fest entschlossen, sie zu retten, doch dafür braucht er Hilfe. Doch die einzigen, die bereit sind, ihn bei seinem Selbstmordkommando zu unterstützen, sind Shorty (Peter Dinklage), ein kleinwüchsiger Kopfgeldjäger, Eustace, ein dem Alkohol verfallener Sohn eines Sklaven und Jimmie Sue, eine gewitzte Prostituierte. Gemeinsam nimmt das Quartett die Verfolgung auf, die sie in eine Gegend führt, in der eine schwarze Flüssigkeit aus dem Boden sprudelt, die viele als das neue Gold betrachten: Öl.",
+      "poster": "https://image.tmdb.org/t/p/w500/5kb7I4p9xyEv8OB65UMI0w636N3.jpg",
+      "director": "Elliott Lester",
+      "cast": [
+        "Peter Dinklage",
+        "Juliette Lewis",
+        "Levon Hawke"
+      ],
+      "tmdbId": 395817,
+      "genre": "Western",
+      "url": "https://www.amazon.de/gp/video/detail/B0DQGSS7G6?&linkCode=ll2&tag=ajsretro-21&linkId=a492c850a62f66016dbfb5eeac382b16&ref_=as_li_ss_tl"
     },
     {
       "title": "Running Wild - Der Preis der Freiheit",
@@ -6861,6 +7096,29 @@
       "tmdbId": 473165,
       "genre": "Western",
       "url": "https://www.amazon.de/gp/video/detail/B0FBHSVYPQ?&linkCode=ll2&tag=ajsretro-21&linkId=ef608c65186c6dce07c9842b666ff1aa&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Die glorreichen Sieben",
+      "originalTitle": "The Magnificent Seven",
+      "year": "2016",
+      "genres": [
+        "Abenteuer",
+        "Action",
+        "Western"
+      ],
+      "runtime": "132",
+      "rating": "6.5",
+      "overview": "Der fiese Geschäftsmann Bartholomew Bogue herrscht mit eiserner Kontrolle über die Stadt Rose Creek und verbreitet Angst, Schrecken und sogar Tod wie es im gefällt. Weil sie seine schreckliche Diktatur nicht länger ertragen können, wenden sich die Einwohner in ihrer Verzweiflung an sieben Outlaws, Spieler, Kopfgeldjäger und Revolverhelden und engagieren diese: Sam Chisolm, Josh Farraday, Goodnight Robicheaux, Jack Horne, Billy Rocks, Vasquez und Red Harvest. Noch während die illustre Truppe die Bewohner der Stadt auf eine gewalttätige Schlacht einschwören, finden die sieben Söldner heraus, dass für sie weit mehr als nur Geld auf dem Spiel steht.",
+      "poster": "https://image.tmdb.org/t/p/w500/rJVg9Aez1ITA0yZxRvNbOC473LI.jpg",
+      "director": "Antoine Fuqua",
+      "cast": [
+        "Denzel Washington",
+        "Chris Pratt",
+        "Ethan Hawke"
+      ],
+      "tmdbId": 333484,
+      "genre": "Western",
+      "url": "https://www.amazon.de/gp/video/detail/B0HLQ5P7LC?&linkCode=ll2&tag=ajsretro-21&linkId=935e948ebf1b82fced5b04c7c2dde889&ref_=as_li_ss_tl"
     },
     {
       "title": "Forsaken",
@@ -7124,7 +7382,7 @@
       ],
       "tmdbId": 85609,
       "genre": "Western",
-      "url": "https://www.amazon.de/Outrage-Martin-Ritt/dp/B0B5PQ71S7?crid=2X6N9M8GMPF7Y&dib=eyJ2IjoiMSJ9._qh48AujIfnmh9IpmpGH6MQjlgAzrD6xePk-IvOAev3ZwHO9aq1kMNteIQ-JfY5FpFSqyvD8t3GNXvlISYyCGj2gBwauz8m-l1_hMo4fIUOYsYYrCDvhSIU76247j1vOFIgz5jF1DPrlElFdm4cIM7h1a2mHdDJp3WTNK4dYFFM.7cJQsC7M2ktoWdJgd88Mtcwt8XNC6akPxCiFbGbcQ1Q&dib_tag=se&keywords=carrasco+der+sch%C3%A4nder&qid=1795086758&sprefix=carrasco+der%2Caps%2C109&sr=8-1&linkCode=ll2&tag=ajsretro-21&linkId=1d97d35069abeafb2a5964d488065782&ref_=as_li_ss_tl"
+      "url": "https://www.amazon.de/Outrage-Martin-Ritt/dp/B0B5PQ71S7?crid=2SQW39I57TUOB&dib=eyJ2IjoiMSJ9._qh48AujIfnmh9IpmpGH6MQjlgAzrD6xePk-IvOAev1qSzzhfC4iECyng69w7QvKdmhFi2SnhAxN6d7JmNPyEjgP1JT5kj3XDpaIG8Ow7-eRTxR9Vhf8xqFT72ud3KKDdcfi-g33aklBAXavY_UEuw.9NJgPJR90nh8fqaqb27OaauXpHvO37zakGtPhguhRoQ&dib_tag=se&keywords=carrasco+der+sch%C3%A4nder&qid=1798284282&sprefix=carrasco+d%2Caps%2C119&sr=8-1&tr=de&linkCode=ll2&tag=ajsretro-21&linkId=0d052b48742907cdcb189309ad06154f&ref_=as_li_ss_tl"
     },
     {
       "title": "Die Comancheros",
@@ -7213,25 +7471,26 @@
       "url": "https://www.amazon.de/gp/video/detail/B0DKNRDYKG?&linkCode=ll2&tag=ajsretro-21&linkId=5d5ae02c60a5503bbb384bd7b1dfa55b&ref_=as_li_ss_tl"
     },
     {
-      "title": "Der weiße Apache - Die Rache des Halbbluts",
-      "originalTitle": "Bianco Apache",
-      "year": "1987",
+      "title": "Happy Hunting",
+      "originalTitle": "Happy Hunting",
+      "year": "2017",
       "genres": [
-        "Western"
+        "Horror",
+        "Thriller"
       ],
-      "runtime": "96",
-      "rating": "4.8",
-      "overview": "Bei einem Massaker an weißen Siedlern wird jeder getötet, nur eine hochschwangere Frau wird von den friedlichen Apachen gerettet. Zwar stirbt sie, doch ihr Kind kann überleben und wächst unter den Namen \"Leuchtender Stern\" als Sohn des Häuptlings auf. Als er im Streit um eine Frau seinen Bruder \"Schwarzer Wolf\" unbeabsichtigt tötet, wird er in die Welt der Weißen entsendet, um dort seine Wurzeln zu ergründen.",
-      "poster": "https://image.tmdb.org/t/p/w500/rXqsKyipvdtFHBEZGi2bWhqb8E2.jpg",
-      "director": "Claudio Fragasso",
+      "runtime": "91",
+      "rating": "5.1",
+      "overview": "Warren (Martin Dingle Wall), ein unbedeutender Crack-Dealer in Mexiko, hat gerade erfahren, dass er der Vater eines kleinen Mädchens ist. Die Mutter der Kleinen ist tot. Warren möchte seine Tochter treffen und nimmt deswegen für die schnelle Kohle einen schmutzigen Auftrag an – der furchtbar schief geht. Ein Mord passiert und Warren brettert nach Amerika. Auf dem Weg dahin verreckt ihm dann die Karre, sodass er in der heruntergekommenen Grenzstadt Bedford Flats strandet. Er säuft, um nicht zu viel nachdenken zu müssen und findet in Steve (Ken Lally) einen Freund – wird wenig später aber gefangengenommen und zur Teilnahme an einem kranken Spiel gezwungen, das in Bedford Flats jedes Jahr begangen wird: Warren und andere werden mitten in der Wüste ausgesetzt und eine Gruppe Killer eröffnet die Jagd, während Schaulustige sich an dem Blutbad ergötzen…",
+      "poster": "https://image.tmdb.org/t/p/w500/cvFE9RlFHTobOEceRyf9iQLPHSk.jpg",
+      "director": "Joe Dietsch",
       "cast": [
-        "Sebastian Harrison",
-        "Lola Forner",
-        "Alberto Farnese"
+        "Martin Dingle Wall",
+        "Ken Lally",
+        "Kenny Wormald"
       ],
-      "tmdbId": 158050,
+      "tmdbId": 412762,
       "genre": "Western",
-      "url": "https://www.amazon.de/gp/video/detail/B0H46M3KMH?&linkCode=ll2&tag=ajsretro-21&linkId=1eac693f47080264fc2d6e524d350372&ref_=as_li_ss_tl"
+      "url": "https://www.amazon.de/gp/video/detail/B0H1DM2ZZR?&linkCode=ll2&tag=ajsretro-21&linkId=03a9eb0ca8c78bd71696d45ce8db21c8&ref_=as_li_ss_tl"
     },
     {
       "title": "Duell am Wind River",
@@ -7277,6 +7536,554 @@
       "tmdbId": 127143,
       "genre": "Western",
       "url": "https://www.amazon.de/gp/video/detail/B0DKB6K7LF?&linkCode=ll2&tag=ajsretro-21&linkId=0c2fe3a87de741b4edfe97ec8c0a64d2&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Die vier Geider der Sierra Nevada",
+      "genre": "Western",
+      "url": "https://www.amazon.de/gp/video/detail/B0GQNQRK8T?&linkCode=ll2&tag=ajsretro-21&linkId=0774b007cc94f93204f206e930ec5b37&ref_=as_li_ss_tl",
+      "poster": null,
+      "year": "1965",
+      "runtime": null,
+      "rating": null,
+      "overview": ""
+    },
+    {
+      "title": "Wunderschöner",
+      "originalTitle": "Wunderschöner",
+      "year": "2025",
+      "genres": [
+        "Komödie",
+        "Drama",
+        "Liebesfilm"
+      ],
+      "runtime": "138",
+      "rating": "7.5",
+      "overview": "Der Film begleitet viele der liebgewonnenen Figuren aus dem ersten Teil auf ihrem weiteren Weg zu sich selbst. Im Mittelpunkt stehen dabei fünf Frauen, die ihr Leben und ihren Selbstwert nicht länger danach ausrichten wollen, begehrenswert zu sein. Hauptsache sexy - egal, ob dünn, dick, welche Hautfarbe, jung, alt, wir können alle ganz divers sexy sein. Fast jede Frau wächst damit auf, an sich arbeiten zu müssen, um begehrenswert zu bleiben. Warum? Was wäre, wenn wir uns nicht mehr mit aller Kraft in eine sexy Pose pressen würden? Wenn wir nicht mehr für das Recht kämpfen, sexy sein zu dürfen, sondern wirklich frei? Was, wenn wir unsere ganze Zeit und Kraft nicht mehr investieren würden, um gehört zu werden, sondern die Welt anfängt, uns zu hören?",
+      "poster": "https://image.tmdb.org/t/p/w500/aPJVxNLNffSeiEgJPo1b3yAkZP2.jpg",
+      "director": "Karoline Herfurth",
+      "cast": [
+        "Karoline Herfurth",
+        "Nora Tschirner",
+        "Anneke Kim Sarnau"
+      ],
+      "tmdbId": 1219555,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0G1YCN2BB?&linkCode=ll2&tag=ajsretro-21&linkId=717e4b418ace0365d3b9a02aab493c4c&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Blood & Sinners",
+      "originalTitle": "Sinners",
+      "year": "2025",
+      "genres": [
+        "Horror",
+        "Action",
+        "Thriller"
+      ],
+      "runtime": "138",
+      "rating": "7.5",
+      "overview": "Beim Versuch, ihr von Problemen geplagtes Leben hinter sich zu lassen, kehren Zwillingsbrüder in ihre Heimatstadt zurück, um dort einen Neuanfang zu wagen. Doch schon bald müssen sie feststellen, dass bei ihrer Rückkehr ein noch größeres Übel auf sie wartet.",
+      "poster": "https://image.tmdb.org/t/p/w500/prlk4Qnuw2cGyc7Plsoqq1ldPsZ.jpg",
+      "director": "Ryan Coogler",
+      "cast": [
+        "Michael B. Jordan",
+        "Hailee Steinfeld",
+        "Miles Caton"
+      ],
+      "tmdbId": 1233413,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0F1TH7FKS?&linkCode=ll2&tag=ajsretro-21&linkId=d5f770d056bb6eaa3dd3bcfe0fb250f2&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "22 Bahnen",
+      "originalTitle": "22 Bahnen",
+      "year": "2025",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "102",
+      "rating": "6.8",
+      "overview": "Tildas Tage sind streng durchstrukturiert: Sie studiert, arbeitet an der Supermarktkasse und kümmert sich um ihre kleine Schwester Ida – an manchen Tagen muss sie sich auch um ihre alkoholkranke Mutter kümmern. Doch dieser Sommer bringt eine Veränderung: Tilda erhält ein vielversprechendes Jobangebot für eine Promotion in Berlin, das eine Zukunft voller Freiheit verspricht. Zudem taucht Viktor auf, der genau wie sie stets 22 Bahnen im Schwimmbad zurücklegt. Als Tilda beginnt zu glauben, dass alles besser werden könnte, gerät die Situation zu Hause jedoch vollends außer Kontrolle.",
+      "poster": "https://image.tmdb.org/t/p/w500/jZJ7KHymYEB7j455CieCirYW2Y5.jpg",
+      "director": "Mia Maariel Meyer",
+      "cast": [
+        "Luna Wedler",
+        "Jannis Niewöhner",
+        "Laura Tonke"
+      ],
+      "tmdbId": 1380070,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0G48L6PPQ?&linkCode=ll2&tag=ajsretro-21&linkId=2f26275170c4bdbbb801363f6d4f97d8&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Bark - Nichts bleibt verborgen",
+      "originalTitle": "Bark",
+      "year": "2024",
+      "genres": [
+        "Thriller"
+      ],
+      "runtime": "89",
+      "rating": "5.5",
+      "overview": "Mitten in einem einsamen Wald an einen Baum gefesselt - so wacht Nolan auf. Ohne Wasser und Nahrung und vor allem ohne sich daran zu erinnern, wie er dorthin gelangt ist. Die Zeit läuft ihm gnadenlos davon, bis ein mysteriöser Fremder auftaucht - der ihn aber nicht retten wird. Nolan muss sich seiner Vergangenheit stellen, um zu Überleben und einen Ausweg aus diesem Albtraum zu finden.",
+      "poster": "https://image.tmdb.org/t/p/w500/2B36jmKUsHBlACttZb8HQD9ct70.jpg",
+      "director": "Marc Schölermann",
+      "cast": [
+        "Michael Weston",
+        "A.J. Buckley",
+        "Ricky Watson"
+      ],
+      "tmdbId": 1146892,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0FHH9JT4W?&linkCode=ll2&tag=ajsretro-21&linkId=e01291c319c540c52e0c8fd6c815de9c&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Einfach mal was Schönes",
+      "originalTitle": "Einfach mal was Schönes",
+      "year": "2022",
+      "genres": [
+        "Komödie",
+        "Drama",
+        "Liebesfilm"
+      ],
+      "runtime": "116",
+      "rating": "6.3",
+      "overview": "Karla ist 39, Radiomoderatorin und mal wieder Single. Sie sehnt sich danach, ein Kind zu bekommen, doch unter Zeitdruck einen passenden Partner zu finden, ist gar nicht so leicht. Also beschließt sie, sich ihren Kinderwunsch selbst zu erfüllen. Und plötzlich haben alle eine Meinung, die Eltern, die Geschwister, die Freunde, und das, obwohl alle in ihren eigenen komplizierten Lebensentwürfen feststecken. Nur ihre beste Freundin Senay steht ihr mit Rat und Tat und den richtigen Fragen zur Seite. Dann mischt sich auch noch das Schicksal ein, als Karla ausgerechnet jetzt auf den viel zu jungen Ole trifft, der so gar nicht in ihre Zukunftspläne passt.",
+      "poster": "https://image.tmdb.org/t/p/w500/7ykSaUasOJkR0FUXLH3ksZijnnw.jpg",
+      "director": "Karoline Herfurth",
+      "cast": [
+        "Karoline Herfurth",
+        "Nora Tschirner",
+        "Milena Tscharntke"
+      ],
+      "tmdbId": 982804,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0BYWLW3XS?&linkCode=ll2&tag=ajsretro-21&linkId=e701f7b250697dc2c96ba1a335198a8e&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Smile - Siehst du es auch?",
+      "originalTitle": "Smile",
+      "year": "2022",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "runtime": "115",
+      "rating": "6.7",
+      "overview": "Nachdem Dr. Rose Cotter Zeugin eines bizarren, traumatischen Vorfalls mit einem ihrer Patienten war, wird sie zunehmend mit erschreckenden und unerklärlichen Ereignissen konfrontiert. Eine bösartige, übernatürliche Kraft scheint fortan ihr Leben zu bestimmen und sie zu terrorisieren. Um zu überleben und dieser schrecklichen neuen Realität zu entkommen, muss sich Rose den Dämonen ihrer eigenen Vergangenheit stellen.",
+      "poster": "https://image.tmdb.org/t/p/w500/gP8a3F36DTE2ytkxIo9gzSQvId1.jpg",
+      "director": "Parker Finn",
+      "cast": [
+        "Sosie Bacon",
+        "Kyle Gallner",
+        "Jessie T. Usher"
+      ],
+      "tmdbId": 882598,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0HG7STYCM?&linkCode=ll2&tag=ajsretro-21&linkId=cbaebf19c84bce7e418c92b992c0fbd2&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Willkommen in Marwen",
+      "originalTitle": "Welcome to Marwen",
+      "year": "2018",
+      "genres": [
+        "Drama",
+        "Animation"
+      ],
+      "runtime": "116",
+      "rating": "6.5",
+      "overview": "Nachdem der talentierte Maler Mark Hogancamp von fünf Hooligans verprügelt wurde, liegt er tagelang im Koma. Als er wiedererwacht, muss er nicht nur das Essen, Gehen oder Schreiben wieder lernen, darüber hinaus hat er auch keinerlei Erinnerung mehr an sein Leben vor dem folgenschweren Zwischenfall. Es ist nichts mehr so, wie es einmal war. Um mit seinem Trauma umzugehen, entwickelt er schließlich eine ganz eigene Form der Therapie: Er baut in seinem Garten ein Modell eines belgischen Dorfes aus der Zeit des Zweiten Weltkriegs nach, in dessen Welt er sich von nun an regelmäßig flüchtet. Darüber hinaus entwirft er auch zahlreiche Figuren, Puppen, die auf vertrauten Menschen aus Marks Leben basieren und das Dorf bewohnen. Gemeinsam mit ihnen erlebt er jede Menge wilde Abenteuer; doch je weiter er in die Welt seines Fantasiedorfs „Marwen“ eintaucht, desto mehr entfernt er sich von der Realität.",
+      "poster": "https://image.tmdb.org/t/p/w500/ymvq50jo4bXJIoG3u0kVA8GDA45.jpg",
+      "director": "Robert Zemeckis",
+      "cast": [
+        "Steve Carell",
+        "Leslie Mann",
+        "Merritt Wever"
+      ],
+      "tmdbId": 351044,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/Welcome-Marwen-Steve-Carell/dp/B0CLJZKYMS?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=36IPNLP4TIG82&dib=eyJ2IjoiMSJ9.WmPVb8Ir2xeP_ZzBF_abr4VE0pr2nkq5JefJHbAK4m-HNnC4MQE3fFGyvilQKPXCaKaLZwy3m7TwEHk7IvslcA7rIJs_brSG_dy1xXAwCvo_3RjgEbL47I1hu7ssAfUjcs6vhh58KdnEKN-5F7zXDksT8Sg29wp9S6crtVUBErIPyEWOtqCqFrTTysPqu4MBs6R9gxTx_0jNy-ivIWlWSl-tGT5Nvn112oUIvPFA1YQ.6SZJej-hFbm9Sa_ZbZx_E1pkTboXrh_6Qnsl-_psshM&dib_tag=se&keywords=willkommen+in+marwen&qid=1798285128&sprefix=willkommen+in+marwen%2Caps%2C130&sr=8-2&tr=de&linkCode=ll2&tag=ajsretro-21&linkId=f9bc467c44d4f47d9b3b29e8e185de86&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Slumdog Millionär",
+      "originalTitle": "Slumdog Millionaire",
+      "year": "2008",
+      "genres": [
+        "Drama",
+        "Liebesfilm"
+      ],
+      "runtime": "120",
+      "rating": "7.7",
+      "overview": "Glauben Sie an das Schicksal? Für Jamal Malik ist es der größte Tag seines bisherigen Lebens. Nur noch eine Frage trennt ihn vom 20-Millionen-Rupien-Hauptgewinn in Indiens TV-Show \"Wer wird Millionär?\". Doch was in aller Welt hat ein mittelloser Youngster aus den Slums von Mumbai in dieser Sendung verloren? Und wie kommt es, dass er auf alle Fragen eine Antwort weiß? Dabei geht es Jamal nicht um das Geld, sondern einzig und allein um die Liebe. Für ihn ist die Sendung nur ein Mittel zum Zweck, eine letzte Chance, seine verlorene, große Liebe Latika in der flirrenden Millionenmetropole Mumbai wiederzufinden.",
+      "poster": "https://image.tmdb.org/t/p/w500/o82qnDqvlnXwMPh22YO7rXZGVJv.jpg",
+      "director": "Danny Boyle",
+      "cast": [
+        "Dev Patel",
+        "Freida Pinto",
+        "Madhur Mittal"
+      ],
+      "tmdbId": 12405,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0DMTN1C72?&linkCode=ll2&tag=ajsretro-21&linkId=d3bd5ad2aa021553a9dda9b27e4f4765&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Cloverfield",
+      "originalTitle": "Cloverfield",
+      "year": "2008",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "runtime": "85",
+      "rating": "6.7",
+      "overview": "Eine ausgelassene Abschiedsparty mitten in Manhattan, doch plötzlich wackeln sprichwörtlich die Wände und Explosionen ziehen eine Schneise durch Manhattan, infernalisches Gebrüll tönt durch die Straßenschluchten und etwas, das dem Meer entstiegen ist, hat der Freiheitsstatue den Kopf abgerissen und schleudert diesen zur Begrüßung quer durch die halbe Stadt.  Das Monstrum wird „Cloverfield“ genannt und für die gerade eben noch Feiernden bedeutet das erst mal nur eins: Raus aus der Stadt, möglichst lebendig, und auch ohne in die Schusslinie der Army zu geraten, die „Cloverfield“ alles entgegen feuert, was verfügbar ist.",
+      "poster": "https://image.tmdb.org/t/p/w500/lmQPopu8A4W9HuskcaGTpqILRsj.jpg",
+      "director": "Matt Reeves",
+      "cast": [
+        "Lizzy Caplan",
+        "Jessica Lucas",
+        "T.J. Miller"
+      ],
+      "tmdbId": 7191,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0HKGH1FJ1?&linkCode=ll2&tag=ajsretro-21&linkId=baefd3554e52f38d51acaca86326cf8a&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Juno",
+      "originalTitle": "Juno",
+      "year": "2007",
+      "genres": [
+        "Komödie",
+        "Drama",
+        "Liebesfilm"
+      ],
+      "runtime": "96",
+      "rating": "7.1",
+      "overview": "Juno, eine unangepasste 16-jährige aus bescheidenen Verhältnissen, ist schwanger. Ungeplant und ungewollt, versteht sich, also muss das Kind weg. Nachdem sie anfängliche Abtreibungspläne schnell verwirft und ihre Eltern sowie den Erzeuger von dem Unfall informiert hat, beschließt sie, das Kind auszutragen. In dem Yuppiepärchen Vanessa und Mark Loring findet sie die scheinbar perfekten Ersatzeltern.",
+      "poster": "https://image.tmdb.org/t/p/w500/jNIn2tVhpvFD6P9IojldI3mNYcn.jpg",
+      "director": "Jason Reitman",
+      "cast": [
+        "Elliot Page",
+        "Michael Cera",
+        "Jennifer Garner"
+      ],
+      "tmdbId": 7326,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0B8QPYQYS?&linkCode=ll2&tag=ajsretro-21&linkId=41e2946fd12106984634b0d59e5565b4&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Gone Baby Gone - Kein Kinderspiel",
+      "originalTitle": "Gone Baby Gone",
+      "year": "2007",
+      "genres": [
+        "Krimi",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": "114",
+      "rating": "7.3",
+      "overview": "In einem der ärmeren Viertel Bostons kommt es zu einem tragischen Vorfall: die 4-jährige Amanda McCready verschwindet spurlos aus der eigenen Wohnung, in der sie mit ihrer drogenabhängigen Mutter Helene wohnt. Diese vernachlässigte sie schon seit geraumer Zeit und auch an diesem Abend vergnügte sie sich mit ihrem Liebhaber Ray in einer Bar, anstatt auf ihr Kind aufzupassen. Amandas Onkel Lionel und seine Frau Beatrice schalten zusätzlich die beiden Privatdetektive Patrick Kenzie und seine Freundin Angie Gennaro ein, die die Polizei, unter der Führung von Jack Doyle, bei der Suche unterstützen sollen. Erst einige Informationen, die Helene Patrick und Angie zukommen lässt, der Polizei aber verschwieg, bringen sie auf eine erste Spur. Gemeinsam mit den Detectives Bressant und Poole verfolgen sie den Drogendealer Cheese, dem Helene und Ray Geld klauten. Allerdings ist das erst der Anfang der Ermittlungen...",
+      "poster": "https://image.tmdb.org/t/p/w500/w98tAPUjNPxGAMCipNDWDt8PJo.jpg",
+      "director": "Ben Affleck",
+      "cast": [
+        "Casey Affleck",
+        "Michelle Monaghan",
+        "Morgan Freeman"
+      ],
+      "tmdbId": 4771,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0H8TJP1GT?&linkCode=ll2&tag=ajsretro-21&linkId=a0c3cae62f524309a0b3ac0bcebe46ba&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Das Mädchen aus dem Wasser",
+      "originalTitle": "Lady in the Water",
+      "year": "2006",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "runtime": "110",
+      "rating": "5.5",
+      "overview": "Cleveland Heep ist Hausmeister in einem Apartment-Komplexes in der Vorstadt von Philadelphia und führt ein unauffälliges Leben ohne Turbolenzen. Doch das soll sich schlagartig ändern, als eines Nachts die mysteriöse, nixenartige Story im Pool auftaucht und den tollpatschigen Heep nach einem unglücklichen Ausrutscher vor dem Ertrinken rettet. Die junge Frau stellt den verdutzten Hausmeister vor ein Rätsel. Zusammen mit Nachbarin Mrs. Choi und ihrer Tochter Young-Soon findet er heraus, dass Story eine Narf ist und aus der \"Blauen Welt\" stammt. Dorthin will sie auch wieder zurückkehren, aber bösartige Kreaturen versuchen ihre Rückkehr mit allen Mitteln zu verhindern. Nur gemeinsam mit Heep und den Bewohnern der Hausanlage kann sie sich den Weg zurück in die Freiheit bahnen...",
+      "poster": "https://image.tmdb.org/t/p/w500/qJoMhM7TlVnGiAzcCKXAP8wJTsy.jpg",
+      "director": "M. Night Shyamalan",
+      "cast": [
+        "Paul Giamatti",
+        "Bryce Dallas Howard",
+        "Jeffrey Wright"
+      ],
+      "tmdbId": 9697,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0H481BN7K?&linkCode=ll2&tag=ajsretro-21&linkId=0da3058c4a12456dfafab2773cc830a0&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Das Parfum - Die Geschichte eines Mörders",
+      "originalTitle": "Perfume: The Story of a Murderer",
+      "year": "2006",
+      "genres": [
+        "Krimi",
+        "Fantasy",
+        "Drama"
+      ],
+      "runtime": "147",
+      "rating": "7.4",
+      "overview": "Im 18. Jahrhundert wird in Paris Jean-Baptiste Grenouille mit einer sensorischen Anomalie geboren – er besitzt einen einmaligen Geruchssinn. Als Jugendlicher tötet Grenouille unwillentlich ein Mädchen und stellt fest, dass ihr Duft nach ihrem Tod verschwindet. Dies erweckt seinen Wunsch, Düfte dauerhaft konservieren zu können. Über Umwege gerät Grenouille an den Parfümeur Guiseppe Baldini, bei dem er sodann in die Lehre geht, um die Kunst des Konservierens von Düften zu erlernen. Im Gegenzug profitiert Baldini vom Talent des jungen Grenouille, jede Zutat eines Parfüms zu erriechen, sie blind mischen und verfeinern zu können. Grenouille verfolgt große Ziele – er will den wunderbarsten Duft der Welt herstellen und reist dafür nach Grasse, der Hauptstadt der Parfümeure. Auf seinem Weg dorthin findet er die passende Blume: Laure, die Tochter des wohlhabenden Antoine Richis. Plötzlich kommt es in der Gegend von Grasse zu einer Reihe von Todesfällen unter jungen, hübschen Mädchen …",
+      "poster": "https://image.tmdb.org/t/p/w500/kQFfnHq0Vex4ge3B1QdOuiNTbmh.jpg",
+      "director": "Tom Tykwer",
+      "cast": [
+        "Ben Whishaw",
+        "Alan Rickman",
+        "Rachel Hurd-Wood"
+      ],
+      "tmdbId": 1427,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0HNFHGMY3?&linkCode=ll2&tag=ajsretro-21&linkId=07952a96cc3ec099dfc89ed1443137f1&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Terminal",
+      "originalTitle": "The Terminal",
+      "year": "2004",
+      "genres": [
+        "Komödie",
+        "Drama"
+      ],
+      "runtime": "128",
+      "rating": "7.4",
+      "overview": "Nach seiner Ankunft am New Yorker John-F.-Kennedy-Flughafen gerät der Osteuropäer Viktor Navorski in die Mühlen der Bürokratie. Durch einen Staatsstreich in seinem Land plötzlich heimatlos geworden, darf Navorski nicht in die USA einreisen. Gefangen in der hektischen Welt des Flughafens versucht Viktor, sich ein Zuhause zu schaffen. Er findet Freunde und einen Job, verliebt sich und lernt schließlich Amerika kennen...",
+      "poster": "https://image.tmdb.org/t/p/w500/qxFx53QgdD2BXA1nOWNiqUDoYRO.jpg",
+      "director": "Steven Spielberg",
+      "cast": [
+        "Tom Hanks",
+        "Catherine Zeta-Jones",
+        "Stanley Tucci"
+      ],
+      "tmdbId": 594,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0HL9GZV8P?&linkCode=ll2&tag=ajsretro-21&linkId=7afed591292775f90abdda036a0c230b&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Das Haus am Meer",
+      "originalTitle": "Life as a House",
+      "year": "2001",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "125",
+      "rating": "7.1",
+      "overview": "George Monroe ist geschieden und arbeitet in einem Architekturbüro. Als er seinen Job verliert, bricht für ihn eine Welt zusammen. Kurz darauf erfährt er, dass er Krebs im Endstadium hat. Sein letzter Wunsch ist es nun, ein Haus am Meer zu bauen. Dafür benötigt er die Hilfe seines Sohnes mit dem er nicht mehr wirklich eng ist.",
+      "poster": "https://image.tmdb.org/t/p/w500/g74mWcujxZI76u3eOMmPRhG4Mwp.jpg",
+      "director": "Irwin Winkler",
+      "cast": [
+        "Kevin Kline",
+        "Hayden Christensen",
+        "Kristin Scott Thomas"
+      ],
+      "tmdbId": 11457,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0C6TG2R94?&linkCode=ll2&tag=ajsretro-21&linkId=f6165f5fd57c0263e0f295bb15716070&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Schnee, der auf Zedern fällt",
+      "originalTitle": "Snow Falling on Cedars",
+      "year": "1999",
+      "genres": [
+        "Drama",
+        "Liebesfilm"
+      ],
+      "runtime": "127",
+      "rating": "6.1",
+      "overview": "Ein Mordprozess versetzt die Gemeinde von San Piedro in Aufruhr. Der aus Japan stammende Fischer Kazuo Miyamoto wird vor dem örtlichen Gericht angeklagt, einen amerikanischen Fischer getötet zu haben. Den Prozess verfolgt ebenfalls der Reporter Ishmael Chambers, der dabei mit seiner eigenen Vergangenheit konfrontiert wird. Die Frau des Angeklagten, Hatsue, war seine große Jugendliebe. Ishmael fängt mit Nachforschungen an und stößt dabei auf Hinweise, die die Wahrheit ans Licht bringen würden.",
+      "poster": "https://image.tmdb.org/t/p/w500/e62RXW2F5nu87f9khp7uNHH9ooD.jpg",
+      "director": "Scott Hicks",
+      "cast": [
+        "Ethan Hawke",
+        "Youki Kudoh",
+        "Reeve Carney"
+      ],
+      "tmdbId": 10219,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0GYLGKMPN?&linkCode=ll2&tag=ajsretro-21&linkId=54aa6a6a13a6ee2d493cb459d7258cd3&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Dark City",
+      "originalTitle": "Dark City",
+      "year": "1998",
+      "genres": [
+        "Mystery",
+        "Science Fiction"
+      ],
+      "runtime": "100",
+      "rating": "7.3",
+      "overview": "John Murdoch wacht in einem Badezimmer eines ihm unbekannten Hotels auf: Im Schlafzimmer liegt eine Frauenleiche und er kann sich an nichts aus seinem Leben erinnern. Ein Doktor namens Daniel Schreber rät ihm per Telefonanruf zur Flucht. Gesagt, getan. Murdoch flieht und beginnt Nachforschungen anzustellen. Dabei findet er heraus, dass er offensichtlich ein gesuchter Serienkiller ist. Doch die Stadt, aus der es kein Entkommen zu geben schein, ist merkwürdig: Die Sonne scheint nie und alle Menschen fallen gegen Mitternacht in einen kurzen komatösen Schlaf. Und schon bald sind ihm nicht nur Polizisten auf den Fersen…",
+      "poster": "https://image.tmdb.org/t/p/w500/38NHGHTQVxaFvSrVMjXPwaB7eoQ.jpg",
+      "director": "Alex Proyas",
+      "cast": [
+        "Rufus Sewell",
+        "William Hurt",
+        "Kiefer Sutherland"
+      ],
+      "tmdbId": 2666,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0FHB1YCRC?&linkCode=ll2&tag=ajsretro-21&linkId=f7d15f68233c2a1717d516502f78963d&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Wag the Dog - Wenn der Schwanz mit dem Hund wedelt",
+      "originalTitle": "Wag the Dog",
+      "year": "1997",
+      "genres": [
+        "Komödie",
+        "Drama"
+      ],
+      "runtime": "97",
+      "rating": "6.9",
+      "overview": "Kurz vor der Präsidentenwahl belästigt der US Präsident eine Schülerin. Das ist tödlich für den Wahlkampf. Conrad Brean, der „Mr. Alleskleber”, hat die rettende Idee: Einen Krieg als Ablenkung. So engagiert man den Hollywoodproduzenten Motss, um einen Krieg in Albanien zu inszenieren. Natürlich findet dieser Krieg nicht in der Wirklichkeit ab. Schnell ist der Fehltritt des Präsidenten aus den Nachrichten verschwunden und der Krieg dominiert die Medien. Als man kurz vor der Wahl einen angeblichen amerikanischen Kriegsgefangenen aus dem Krisengebiet retten will, stößt man unvorbereitet auf Probleme...",
+      "poster": "https://image.tmdb.org/t/p/w500/pKl49ecMnCMX5XK5LUdxulxHLNi.jpg",
+      "director": "Barry Levinson",
+      "cast": [
+        "Dustin Hoffman",
+        "Robert De Niro",
+        "Anne Heche"
+      ],
+      "tmdbId": 586,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0DH2WXL1Z?&linkCode=ll2&tag=ajsretro-21&linkId=a4de67ff7d71360e7a2c47ae0ad7922a&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Scream - Schrei!",
+      "originalTitle": "Scream",
+      "year": "1996",
+      "genres": [
+        "Krimi",
+        "Horror",
+        "Mystery"
+      ],
+      "runtime": "103",
+      "rating": "7.4",
+      "overview": "Ein Killer geht um in einer kleinen amerikanischen Provinzgemeinde. Die Schülerin Casey, die einfach nur daheim vor dem Fernseher sitzt, wird sein erstes Opfer. Ihre Eltern finden sie aufgehängt im Garten, massakriert von einem Unbekannten. Die unheimliche Anschlagsserie setzt sich fort. Die junge Sidney, die auf dieselbe Schule wie Casey geht, wird ebenfalls bedroht. Aber kann das eine 17-jährige Amerikanerin davon abhalten, sich nachts in einer einsamen Villa mit Klassenkameraden bei Bier und Popcorn Horrorvideos reinzuziehen?",
+      "poster": "https://image.tmdb.org/t/p/w500/7dJ1yTLoNcGD7OWcakK5e2qMnT9.jpg",
+      "director": "Wes Craven",
+      "cast": [
+        "Neve Campbell",
+        "Skeet Ulrich",
+        "Rose McGowan"
+      ],
+      "tmdbId": 4232,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0HBZ2NRHW?&linkCode=ll2&tag=ajsretro-21&linkId=7c7f767e492c81a2c4fb35f581c1c948&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Fargo",
+      "originalTitle": "Fargo",
+      "year": "1996",
+      "genres": [
+        "Krimi",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": "98",
+      "rating": "7.8",
+      "overview": "Es könnte der Plan zum perfekten Verbrechen sein: Der abgebrannte Autoverkäufer Jerry Lundegaard engagiert zwei Galgenvögel, die seine Ehefrau entführen und vom ebenso reichen wie geizigen Schwiegervater ein Lösegeld erpressen sollen. Doch die beiden Schmalspur-Gangster, der eine ein hypernervöses Wrack, der andere ein schweigsamer Psychopath, gehen derart stümperhaft zu Werke, daß mit einemmal drei Menschen tot in der verschneiten Einöde Minnesotas liegen. Ein Fall für Marge Gunderson. Die hochschwangere Polizistin nimmt die Spur auf – Blutstropfen für Blutstropfen.",
+      "poster": "https://image.tmdb.org/t/p/w500/6QqEsIx9KuLqD8auHmXWe7vJhOy.jpg",
+      "director": "Joel Coen",
+      "cast": [
+        "Frances McDormand",
+        "William H. Macy",
+        "Steve Buscemi"
+      ],
+      "tmdbId": 275,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0HNFNKMDZ?&linkCode=ll2&tag=ajsretro-21&linkId=3080b9faf82f3496f623e798c1f23e60&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "From Dusk Till Dawn",
+      "originalTitle": "From Dusk Till Dawn",
+      "year": "1996",
+      "genres": [
+        "Action",
+        "Horror",
+        "Krimi"
+      ],
+      "runtime": "108",
+      "rating": "7.1",
+      "overview": "Richard Gecko ist ein Psychopath, sein Bruder Seth ein eiskalter Verbrecher. Richard befreit Seth aus dem Gefängnis, sie rauben eine Bank aus und hinterlassen eine Spur aus Blut und Verwüstung. Auf ihrer Flucht entführen sie schließlich einen ehemaligen Baptisten-Prediger, der sein Amt nach dem Tod seiner Frau aufgegeben hat und nun mit seinen beiden Kindern von Ort zu Ort zieht. Richard verspricht ihm, ihn und seine Kinder freizulassen, wenn dieser sie nach Mexiko schmuggelt. Und eigentlich möchte Richard dieses Versprechen sogar einhalten, gäbe es da nicht das Titty Twister, eine Bar auf der anderen Seite der Grenze, in der sich Richard eigentlich nur mit mexikanischen Gangstern treffen will, um mit ihnen ein Geschäft zu machen. Leider wird das Titty Twister von einer Horde blutrünstiger Vampire geleitet, die ihre Gäste, inklusive Gangster und Prediger, einschließen, um sich an ihnen zu laben",
+      "poster": "https://image.tmdb.org/t/p/w500/v7bJovAbU4LfwAEmlJGMhldE7va.jpg",
+      "director": "Robert Rodriguez",
+      "cast": [
+        "George Clooney",
+        "Quentin Tarantino",
+        "Harvey Keitel"
+      ],
+      "tmdbId": 755,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0H46TLJ69?&linkCode=ll2&tag=ajsretro-21&linkId=15740269d0ab92a0705aa0c23fa20201&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Interview mit einem Vampir",
+      "originalTitle": "Interview with the Vampire",
+      "year": "1994",
+      "genres": [
+        "Horror",
+        "Drama",
+        "Fantasy"
+      ],
+      "runtime": "123",
+      "rating": "7.4",
+      "overview": "Der Vampir Louis erzählt in der Jetztzeit dem Journalisten Malloy die Geschichte seiner Existenz: Als Plantagenbesitzer wird er, nachdem er im Anschluß an den Tod seiner Frau jeden Lebensmut verloren hat, im Jahre 1791 von dem Vampir Lestat auf eigenen Wunsch gebissen und selbst zu einem Vampir gemacht. Doch Louis fängt schon bald an, seine Existenz zu hassen und will schon bald keine Menschen mehr töten. Damit Louis wie in einer Familie leben kann, macht Lestat auch ein kleines Mädchen zu einem Vampir. Doch Konflikte sind vorprogrammiert, während die Zeit vergeht und Louis und Lestat werden zu Feinden.",
+      "poster": "https://image.tmdb.org/t/p/w500/6I0YePV2dowtoxZ2COHja17h6Uk.jpg",
+      "director": "Neil Jordan",
+      "cast": [
+        "Tom Cruise",
+        "Brad Pitt",
+        "Antonio Banderas"
+      ],
+      "tmdbId": 628,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0B777CLXW?&linkCode=ll2&tag=ajsretro-21&linkId=aef2006762eb6424a673f1a61abc0647&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Der Pate - Teil III",
+      "originalTitle": "The Godfather Part III",
+      "year": "1990",
+      "genres": [
+        "Krimi",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": "162",
+      "rating": "7.4",
+      "overview": "Der alternde Don Michael Corleone möchte den Familienbetrieb legalisieren und sich langsam aus dem Geschäft zurückziehen. Während er sich als Förderer der katholischen Kirche versucht, macht ihm vor allem ein Mensch zu schaffen: Vincent Mancini, Michaels zukünftiger Schwiegersohn und potentieller Nachfolger. Dieser schmiedet nämlich ganz andere Pläne.",
+      "poster": "https://image.tmdb.org/t/p/w500/iVjSuqHFFOqCFM4rdhUyysYWnnj.jpg",
+      "director": "Francis Ford Coppola",
+      "cast": [
+        "Al Pacino",
+        "Diane Keaton",
+        "Talia Shire"
+      ],
+      "tmdbId": 242,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0F53WQWZX?&linkCode=ll2&tag=ajsretro-21&linkId=ba325a8fd9e273a3ba46b9e4f792fe26&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Pretty in Pink",
+      "originalTitle": "Pretty in Pink",
+      "year": "1986",
+      "genres": [
+        "Liebesfilm",
+        "Drama"
+      ],
+      "runtime": "96",
+      "rating": "6.7",
+      "overview": "Andie stammt aus kleinen Verhältnissen und geht auf eine Schule, wo fast nur Richies, wohlhabende Mitschüler, sind. Ihre Klamotten kauft sie im Second-Hand-Shop, und ihr Geld verdient sie in einem Plattenladen. Dort lernt sie den jungen Blane kennen, der sich Hals über Kopf in sie verliebt. Sehr zum Ärger von Duckie, einem ausgeflippten Typ mit Elvistolle, und ebenso arm wie Andie. Andie findet den reichen Blane umwerfend, der durch die Beziehung zur ihr bei seinen Freunden zum Außenseiter wird. Die beiden passen nirgendwo richtig hin: Auf den Parties der \"Richies\" fühlt Andie sich nicht wohl, und Blane wird in ihrer schmuddeligen Punk - Disco nicht akzeptiert. Ihr einziger wirklicher Freund ist ihr Vater Jack, der für das bevorstehende Schulfest ein pinkfarbenes Kleid kauft. Wenige Tage vor dem Ball läßt Blane Andie eiskalt abblitzen. Da zeigt Andie, daß sie es auch ohne die reichen Angeber schafft ...",
+      "poster": "https://image.tmdb.org/t/p/w500/jeFJyzJBufJexpOuywuPp8q2tCJ.jpg",
+      "director": "Howard Deutch",
+      "cast": [
+        "Molly Ringwald",
+        "Andrew McCarthy",
+        "Jon Cryer"
+      ],
+      "tmdbId": 11522,
+      "genre": "Alex' Tips",
+      "url": "https://www.amazon.de/gp/video/detail/B0HL71DJNR?&linkCode=ll2&tag=ajsretro-21&linkId=8332d29ee9831fef2f4929e9e2e1e0d9&ref_=as_li_ss_tl"
     },
     {
       "title": "Happiest Season",
@@ -7345,6 +8152,39 @@
       "url": "https://www.amazon.de/gp/video/detail/B0HN2H24JX?&linkCode=ll2&tag=ajsretro-21&linkId=7458670731ad4de5819d6e01d2eb9437&ref_=as_li_ss_tl"
     },
     {
+      "title": "Weiße Weihnachten",
+      "originalTitle": "White Christmas",
+      "year": "1954",
+      "genres": [
+        "Komödie",
+        "Musik",
+        "Liebesfilm"
+      ],
+      "runtime": "115",
+      "rating": "7.2",
+      "overview": "Die zwei Freunde Bob Wallace und Phil Davis sind 1944 während des Zweiten Weltkrieges in Europa stationiert. Während einer Weihnachtsfeier für die Soldaten singt Bob das Lied „White Christmas“. Kurz nach der Feier wird das Lager angegriffen; Phil zieht Bob von einer umstürzenden Mauer weg und rettet ihm so das Leben.",
+      "poster": "https://image.tmdb.org/t/p/w500/1UbbRkXtZdvaPRx40Sem8DDeZhV.jpg",
+      "director": "Michael Curtiz",
+      "cast": [
+        "Bing Crosby",
+        "Danny Kaye",
+        "Rosemary Clooney"
+      ],
+      "tmdbId": 13368,
+      "genre": "X-Max",
+      "url": "https://www.amazon.de/gp/video/detail/B0DTKTTJ87?&linkCode=ll2&tag=ajsretro-21&linkId=c24b4f9a07409dc9fd936f9c32ab8942&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Melt my Heart this Christmas - Ein Funke zu Weihnachten",
+      "genre": "X-Mas",
+      "url": "https://www.amazon.de/gp/video/detail/B0HKGYVRPW?&linkCode=ll2&tag=ajsretro-21&linkId=b6d409f8b185ab8f7fd93de3062e9f6a&ref_=as_li_ss_tl",
+      "poster": null,
+      "year": "2025",
+      "runtime": null,
+      "rating": null,
+      "overview": ""
+    },
+    {
       "title": "A European Christmas - Weihnachten ohne Drehbuch",
       "originalTitle": "A European Christmas",
       "year": "2024",
@@ -7368,6 +8208,50 @@
       "url": "https://www.amazon.de/gp/video/detail/B0HJ17JMMM?&linkCode=ll2&tag=ajsretro-21&linkId=903783b703f26322da7a08b348868223&ref_=as_li_ss_tl"
     },
     {
+      "title": "Marry Christmas",
+      "originalTitle": "Marry Christmas",
+      "year": "2024",
+      "genres": [
+        "Komödie",
+        "Liebesfilm"
+      ],
+      "runtime": "85",
+      "rating": "4.8",
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/4pyAbw06e3kF51s130Hpe8by7nw.jpg",
+      "director": "Andrew Lawrence",
+      "cast": [
+        "Joey Lawrence",
+        "Matthew Lawrence",
+        "Andrew Lawrence"
+      ],
+      "tmdbId": 1388409,
+      "genre": "X-Mas",
+      "url": "https://www.amazon.de/gp/video/detail/B0HPMHSV4N?&linkCode=ll2&tag=ajsretro-21&linkId=a868998608a2350ed68e22b476065e00&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Ein Geschenk des Schicksals",
+      "originalTitle": "Jingle All the Way to Love",
+      "year": "2024",
+      "genres": [
+        "Liebesfilm",
+        "TV-Film"
+      ],
+      "runtime": "88",
+      "rating": "4.2",
+      "overview": "Jahre nachdem ihr ein Unbekannter zu Weihnachten ein Glück bringendes Schlittenglöckchen geschenkt hat, erzählt die Anwältin Andi ihre Geschichte in einer weihnachtlichen Radiosendung. Gemeinsam mit dem Moderator Jake und festlich gestimmten Anrufern begibt sie sich auf eine freudvolle Suche nach ihrer verlorenen Weihnachtsliebe.",
+      "poster": "https://image.tmdb.org/t/p/w500/fgEGul8dN5rLH4viCZqHrlj4JGT.jpg",
+      "director": "Graeme Campbell",
+      "cast": [
+        "Erin Agostino",
+        "Romaine Waite",
+        "Connie Manfredi"
+      ],
+      "tmdbId": 1386531,
+      "genre": "X-Mas",
+      "url": "https://www.amazon.de/gp/video/detail/B0HHW264W7?&linkCode=ll2&tag=ajsretro-21&linkId=ae9545ee530050e53c8278ddba4c8f87&ref_=as_li_ss_tl"
+    },
+    {
       "title": "The Perfect Christmas Date - Verliebt nach Plan",
       "originalTitle": "Merry Missed Connection",
       "year": "2026",
@@ -7376,7 +8260,7 @@
         "TV-Film"
       ],
       "runtime": "82",
-      "rating": "5.0",
+      "rating": "5.3",
       "overview": "Die 31-jährige Marie hat alles, einschließlich eines detaillierten Tagebuchs der letzten 24 Jahre! Beim weihnachtlichen Speed-Dating nimmt sie ihr Tagebuch mit ihrer Dos-and-Don’ts-Liste mit. Doch sie vertauscht ihr Tagebuch mit einem anderen! Werden die vertauschten Tagebücher und potenziellen Seelenverwandten bis Weihnachten ihren Weg zueinander finden?",
       "poster": "https://image.tmdb.org/t/p/w500/sL7EGyxhsPysqPT8VMwcy119T9J.jpg",
       "director": "Michael Kennedy",
@@ -7387,7 +8271,7 @@
       ],
       "tmdbId": 1386749,
       "genre": "X-Mas",
-      "url": "https://www.amazon.de/gp/video/detail/B0HNTP6V35?&linkCode=ll2&tag=ajsretro-21&linkId=a8796959350934f19cfaf9d136b2cd3b&ref_=as_li_ss_tl"
+      "url": "https://www.amazon.de/gp/video/detail/B0HNTP6V35?&linkCode=ll2&tag=ajsretro-21&linkId=4ddf82967ed34235846a9bac5e7199ce&ref_=as_li_ss_tl"
     },
     {
       "title": "Finding Christmas Love: Mitten ins Herz",
@@ -7411,6 +8295,16 @@
       "tmdbId": 1361232,
       "genre": "X-Mas",
       "url": "https://www.amazon.de/gp/video/detail/B0HF5YH1FC?&linkCode=ll2&tag=ajsretro-21&linkId=6ea6aa1d753cdab82d6a716c373fe808&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Der Festclub",
+      "genre": "X-Mas",
+      "url": "https://www.amazon.de/gp/video/detail/B0DN6XX1DD?&linkCode=ll2&tag=ajsretro-21&linkId=3a03ce7fba0a3ac5971c3d8399810d87&ref_=as_li_ss_tl",
+      "poster": null,
+      "year": "2024",
+      "runtime": null,
+      "rating": null,
+      "overview": ""
     },
     {
       "title": "Ein sehr englisches Weihnachtsfest",
@@ -7501,6 +8395,16 @@
       "tmdbId": 737762,
       "genre": "X-Mas",
       "url": "https://www.amazon.de/gp/video/detail/B0HHYBVQ94?&linkCode=ll2&tag=ajsretro-21&linkId=c4daae7f30a45d0b689245ba4de4854e&ref_=as_li_ss_tl"
+    },
+    {
+      "title": "Christmas Time is Here",
+      "genre": "X-Mas",
+      "url": "https://www.amazon.de/gp/video/detail/B0HNR4F79M?&linkCode=ll2&tag=ajsretro-21&linkId=24f501fa897b69c022c0e773399d756c&ref_=as_li_ss_tl",
+      "poster": null,
+      "year": "2020",
+      "runtime": null,
+      "rating": null,
+      "overview": ""
     },
     {
       "title": "Weihnachten in Montana",
@@ -7615,6 +8519,29 @@
       "url": "https://www.amazon.de/gp/video/detail/B0FX4KTHBV?&linkCode=ll2&tag=ajsretro-21&linkId=baf61e6bd9bb7f452139bf661098a88c&ref_=as_li_ss_tl"
     },
     {
+      "title": "Unsere Lehrerin, die Weihnachtshexe",
+      "originalTitle": "La befana vien di notte",
+      "year": "2018",
+      "genres": [
+        "Familie",
+        "Komödie",
+        "Fantasy"
+      ],
+      "runtime": "93",
+      "rating": "5.3",
+      "overview": "Eine Lehrerin ist nebenher als Weihnachtshexe unterwegs, wird aber von einem bösen Spielzeugfabrikanten entführt. Ihre Schulklasse will sie retten. Paola hütet ein großes Geheimnis: Während sie tagsüber in einer Grundschule unterrichtet, verwandelt sie sich nachts in „Befana\", die Weihnachtshexe, welche den Kindern zum größten aller Feste die Geschenke bringt.",
+      "poster": "https://image.tmdb.org/t/p/w500/6QoXWOi6ywSlxZE3yC8LzkAlOAU.jpg",
+      "director": "Michele Soavi",
+      "cast": [
+        "Paola Cortellesi",
+        "Stefano Fresi",
+        "Fausto Maria Sciarappa"
+      ],
+      "tmdbId": 554133,
+      "genre": "X-Mas",
+      "url": "https://www.amazon.de/gp/video/detail/B0FY6SH8YB?&linkCode=ll2&tag=ajsretro-21&linkId=6bf91ae1a07ac970459b0d37a10d008c&ref_=as_li_ss_tl"
+    },
+    {
       "title": "Weihnachtszauber in Evergreen",
       "originalTitle": "Christmas in Evergreen",
       "year": "2017",
@@ -7636,72 +8563,6 @@
       "tmdbId": 474977,
       "genre": "X-Mas",
       "url": "https://www.amazon.de/gp/video/detail/B0HF1D9T5V?&linkCode=ll2&tag=ajsretro-21&linkId=fd05cfda5dc13a74e86e1726a58530c7&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Zwei Herzen zu Weihnachten -Switched for Christmas",
-      "originalTitle": "Switched for Christmas",
-      "year": "2017",
-      "genres": [
-        "TV-Film",
-        "Drama"
-      ],
-      "runtime": "90",
-      "rating": "6.4",
-      "overview": "Kate & Chris sind identische Zwillinge. Doch abgesehen von ihrem Aussehen, ihrer Heimat in Colorado. Kate ist Single, erfolgreiche Vizepräsidentin eines Unternehmens und führt ein durchorganisiertes Leben. Chris hingegen ist alleinerziehende Mutter von Gabe und Piper, unterrichtet Kunst und ist mit Leib und Seele Weihnachtsfan. Ihr Vater Ed überlistet die zwei dazu, sich zu einem schwesterlichen Weihnachtsbrunch zu treffen. Kate soll eine wichtige Party für ihre Firma auf die Beine stellen. Chris wiederum muss ein großes Weihnachtsevent für die Stadt planen. Kate glaubt, Chris habe die leichtere Aufgabe, während diese meint, ihre Schwester sei im Vorteil. Spontan beschließen die zwei daraufhin, einfach die Rollen zu tauschen. So kann Chris die Party ihrer Träume organisieren, ohne von ihren Kids gestört zu werden, während Kate eine entspannte Feier in bequemer Kleidung ausrichten darf. Das klingt doch ganz einfach, oder?",
-      "poster": "https://image.tmdb.org/t/p/w500/tu6fM4b9izPZU3EQc1bOvx3rmZc.jpg",
-      "director": "Lee Friedlander",
-      "cast": [
-        "Candace Cameron Bure",
-        "Eion Bailey",
-        "Natasha Bure"
-      ],
-      "tmdbId": 475830,
-      "genre": "X-Mas",
-      "url": "https://www.amazon.de/gp/video/detail/B0HCXR1HMC?&linkCode=ll2&tag=ajsretro-21&linkId=579569771326684f15d31ae8db59a30d&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "With Love, Christmas - Nachricht vom Weihnachtsmann",
-      "originalTitle": "With Love, Christmas",
-      "year": "2017",
-      "genres": [
-        "TV-Film",
-        "Liebesfilm"
-      ],
-      "runtime": "83",
-      "rating": "6.9",
-      "overview": "In einer Werbeagentur werden Melanie, die Weihnachten liebt, und Donovan, der das nicht tut, zusammengebracht, um eine Weihnachtswerbung für ein Handy zu machen. Außerdem dürfen sie im Büro der jeweils andere heimliche Weihnachtsmann sein und mehr über den anderen erfahren. Wird es darüber hinaus gehen?",
-      "poster": "https://image.tmdb.org/t/p/w500/oosNnMHFgFXvRMmqUZaEHkz98SF.jpg",
-      "director": "Marita Grabiak",
-      "cast": [
-        "Emilie Ullerup",
-        "Aaron O'Connell",
-        "Rebecca Davis"
-      ],
-      "tmdbId": 474976,
-      "genre": "X-Mas",
-      "url": "https://www.amazon.de/gp/video/detail/B0HM1D3SM6?&linkCode=ll2&tag=ajsretro-21&linkId=4d782167f04f7653493c8f497e5a89f7&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Ein Nachbar zu Weihnachten",
-      "originalTitle": "Christmas Next Door",
-      "year": "2017",
-      "genres": [
-        "Liebesfilm",
-        "TV-Film"
-      ],
-      "runtime": "86",
-      "rating": "6.0",
-      "overview": "Eric (Jesse Metcalfe) ist ein erfolgreicher Autor und überzeugter Junggeselle. In der Adventszeit ist die komplette Nachbarschaft bestürzt, dass es in und vor Erics Haus keinerlei Dekorationen zu geben scheint. Besonders April (Fiona Gubelmann) von gegenüber entgeht das nicht. Die Musiklehrerin liebt Weihnachten, was man ihrem Heim natürlich ansieht. Ihre Schwester Elaine (Brittany Bristow) wünscht sich für April nur zwei Dinge: ein Vorspielen als Geigerin bei einem richtigen Orchester und einen guten Mann an ihrer Seite. Erics Mutter Sarah (Mary Long) wiederum möchte, dass ihr Sohn endlich erwachsen wird. Deshalb täuscht sie kurzerhand eine Krankheit vor und verdonnert ihn dazu, seine Nichte Chelsea (Jenna Weir) und seinen Neffen Liam (Liam MacDonald) zu sich zu nehmen, da deren Mutter im Ausland weilt. Dank der Kinder beginnt Eric, seine miesepetrige Einstellung zu Feiertagstraditionen langsam zu überdenken. Und April ist die erste, die diesen Wandel bemerkt …",
-      "poster": "https://image.tmdb.org/t/p/w500/vY8GqUw4qXds2HblGYhRu1XcAu1.jpg",
-      "director": "Jonathan Wright",
-      "cast": [
-        "Jesse Metcalfe",
-        "Fiona Gubelmann",
-        "Brittany Bristow"
-      ],
-      "tmdbId": 490146,
-      "genre": "X-Mas",
-      "url": "https://www.amazon.de/gp/video/detail/B0HFT71PMQ?&linkCode=ll2&tag=ajsretro-21&linkId=41768cb97a6bfc893a7310fab239dada&ref_=as_li_ss_tl"
     },
     {
       "title": "Der kleine Lord",
