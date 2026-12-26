@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:50:43.747Z",
+  "generatedAt": "2026-12-26T11:58:21.434Z",
   "shelves": [
     {
       "genre": "Alex' Tips",
@@ -23,7 +23,7 @@
       "genre": "X-Mas",
       "room": 1,
       "wall": "back",
-      "count": 23
+      "count": 21
     },
     {
       "genre": "RomCom",
@@ -6719,14 +6719,21 @@
       "url": "https://www.amazon.de/gp/video/detail/B0HF4LL8M3?&linkCode=ll2&tag=ajsretro-21&linkId=81446670069211d2eed91d3304994603&ref_=as_li_ss_tl"
     },
     {
-      "title": "Where the Waves tool her",
-      "genre": "Dokus",
-      "url": "https://www.amazon.de/gp/video/detail/B0HN89T4B3?&linkCode=ll2&tag=ajsretro-21&linkId=67cd05085b319978eb4328130829ca21&ref_=as_li_ss_tl",
-      "poster": null,
+      "title": "Where the Waves Took Her",
+      "originalTitle": "Where the Waves Took Her",
       "year": "2026",
-      "runtime": null,
+      "genres": [
+        "Dokumentarfilm"
+      ],
+      "runtime": "82",
       "rating": null,
-      "overview": ""
+      "overview": "Der Seeweg über das Mittelmeer nach Europa ist eine der gefährlichsten Fluchtrouten der Welt und für viele Menschen oft die letzte Chance, Krieg, Verfolgung und Hunger zu entkommen. Da immer mehr Frauen und ihre Kinder diese Reise antreten müssen, gehören zur Besatzung eines Seenotrettungsschiffes zunehmend auch Hebammen",
+      "poster": "https://image.tmdb.org/t/p/w500/d5ap3Lfx6LcM6jH65kgAZH8VMdr.jpg",
+      "director": "Jana Stallein",
+      "cast": [],
+      "tmdbId": 1559089,
+      "genre": "Dokus",
+      "url": "https://www.amazon.de/gp/video/detail/B0HN89T4B3?&linkCode=ll2&tag=ajsretro-21&linkId=67cd05085b319978eb4328130829ca21&ref_=as_li_ss_tl"
     },
     {
       "title": "Your Attention Please",
@@ -7538,14 +7545,25 @@
       "url": "https://www.amazon.de/gp/video/detail/B0DKB6K7LF?&linkCode=ll2&tag=ajsretro-21&linkId=0c2fe3a87de741b4edfe97ec8c0a64d2&ref_=as_li_ss_tl"
     },
     {
-      "title": "Die vier Geider der Sierra Nevada",
-      "genre": "Western",
-      "url": "https://www.amazon.de/gp/video/detail/B0GQNQRK8T?&linkCode=ll2&tag=ajsretro-21&linkId=0774b007cc94f93204f206e930ec5b37&ref_=as_li_ss_tl",
-      "poster": null,
+      "title": "Die vier Geier der Sierra Nevada",
+      "originalTitle": "I quattro inesorabili",
       "year": "1965",
-      "runtime": null,
-      "rating": null,
-      "overview": ""
+      "genres": [
+        "Western"
+      ],
+      "runtime": "95",
+      "rating": "6.2",
+      "overview": "Texas Ranger Sam Garrett versucht, die Unschuld des für 500$ gesuchten Rex nachzuweisen. Vier eher übel beleumundete Cowboys sind im Gefolge des Deputies hinter dem Gesuchten her. Sie erschießen Rex und lassen Garrett ohne Pferd in der Wüste zurück. Später töten sie einen reichen Farmer und sorgen dafür, dass Garrett als Schuldiger angesehen wird. Er wird ins Gefängnis gebracht, kann aber fliehen und muss sich nun selbst der vier Galgenvögel erwehren, da die Witwe des Ermordeten ein Kopfgeld von 2000$ auf seine Ergreifung ausgesetzt hat...",
+      "poster": "https://image.tmdb.org/t/p/w500/AwCnRCPBcSIqdxOvYsWR6KXUkCX.jpg",
+      "director": "Primo Zeglio",
+      "cast": [
+        "Adam West",
+        "Claudio Undari",
+        "Howard Ross"
+      ],
+      "tmdbId": 145732,
+      "genre": "Western",
+      "url": "https://www.amazon.de/gp/video/detail/B0GQNQRK8T?&linkCode=ll2&tag=ajsretro-21&linkId=0774b007cc94f93204f206e930ec5b37&ref_=as_li_ss_tl"
     },
     {
       "title": "Wunderschöner",
@@ -8171,18 +8189,8 @@
         "Rosemary Clooney"
       ],
       "tmdbId": 13368,
-      "genre": "X-Max",
-      "url": "https://www.amazon.de/gp/video/detail/B0DTKTTJ87?&linkCode=ll2&tag=ajsretro-21&linkId=c24b4f9a07409dc9fd936f9c32ab8942&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Melt my Heart this Christmas - Ein Funke zu Weihnachten",
       "genre": "X-Mas",
-      "url": "https://www.amazon.de/gp/video/detail/B0HKGYVRPW?&linkCode=ll2&tag=ajsretro-21&linkId=b6d409f8b185ab8f7fd93de3062e9f6a&ref_=as_li_ss_tl",
-      "poster": null,
-      "year": "2025",
-      "runtime": null,
-      "rating": null,
-      "overview": ""
+      "url": "https://www.amazon.de/gp/video/detail/B0DTKTTJ87?&linkCode=ll2&tag=ajsretro-21&linkId=c24b4f9a07409dc9fd936f9c32ab8942&ref_=as_li_ss_tl"
     },
     {
       "title": "A European Christmas - Weihnachten ohne Drehbuch",
@@ -8297,16 +8305,6 @@
       "url": "https://www.amazon.de/gp/video/detail/B0HF5YH1FC?&linkCode=ll2&tag=ajsretro-21&linkId=6ea6aa1d753cdab82d6a716c373fe808&ref_=as_li_ss_tl"
     },
     {
-      "title": "Der Festclub",
-      "genre": "X-Mas",
-      "url": "https://www.amazon.de/gp/video/detail/B0DN6XX1DD?&linkCode=ll2&tag=ajsretro-21&linkId=3a03ce7fba0a3ac5971c3d8399810d87&ref_=as_li_ss_tl",
-      "poster": null,
-      "year": "2024",
-      "runtime": null,
-      "rating": null,
-      "overview": ""
-    },
-    {
       "title": "Ein sehr englisches Weihnachtsfest",
       "originalTitle": "A Very English Christmas",
       "year": "2023",
@@ -8395,16 +8393,6 @@
       "tmdbId": 737762,
       "genre": "X-Mas",
       "url": "https://www.amazon.de/gp/video/detail/B0HHYBVQ94?&linkCode=ll2&tag=ajsretro-21&linkId=c4daae7f30a45d0b689245ba4de4854e&ref_=as_li_ss_tl"
-    },
-    {
-      "title": "Christmas Time is Here",
-      "genre": "X-Mas",
-      "url": "https://www.amazon.de/gp/video/detail/B0HNR4F79M?&linkCode=ll2&tag=ajsretro-21&linkId=24f501fa897b69c022c0e773399d756c&ref_=as_li_ss_tl",
-      "poster": null,
-      "year": "2020",
-      "runtime": null,
-      "rating": null,
-      "overview": ""
     },
     {
       "title": "Weihnachten in Montana",
