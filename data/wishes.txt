@@ -339,7 +339,7 @@ Jack Johnson - Surfilmusic | 2026 | Dokus | https://www.amazon.de/gp/video/de
 They Shall Not Grow Old | 2018 | Dokus | https://www.amazon.de/gp/video/detail/B0C6FT7J97?&linkCode=ll2&tag=ajsretro-21&linkId=f1af7eb96a94ddc730b135491b3aa899&ref_=as_li_ss_tl
 A Lego Brickumentary | 2014 | Dokus | https://www.amazon.de/gp/video/detail/B0HRNN3FZZ?&linkCode=ll2&tag=ajsretro-21&linkId=0a063e4b78df245bd16c9694b5e2dd77&ref_=as_li_ss_tl
 Searching for Sugarman | 2012 | Dokus | https://www.amazon.de/gp/video/detail/B0HF4LL8M3?&linkCode=ll2&tag=ajsretro-21&linkId=81446670069211d2eed91d3304994603&ref_=as_li_ss_tl
-Where the Waves tool her | 2026 | Dokus | https://www.amazon.de/gp/video/detail/B0HN89T4B3?&linkCode=ll2&tag=ajsretro-21&linkId=67cd05085b319978eb4328130829ca21&ref_=as_li_ss_tl
+Where the Waves took her | 2026 | Dokus | https://www.amazon.de/gp/video/detail/B0HN89T4B3?&linkCode=ll2&tag=ajsretro-21&linkId=67cd05085b319978eb4328130829ca21&ref_=as_li_ss_tl
 Your Attention Please | 2026 | Dokus | https://www.amazon.de/gp/video/detail/B0H6GL4THT?&linkCode=ll2&tag=ajsretro-21&linkId=2b895e15e1637f63d8d8d1860e93c4ee&ref_=as_li_ss_tl
 The Experiencers: Full Disclosure | 2026 | Dokus | https://www.amazon.de/gp/video/detail/B0H16V3Y9F?&linkCode=ll2&tag=ajsretro-21&linkId=9b1ce718e09fb5e806bc33af79020359&ref_=as_li_ss_tl
 Röbi geht | 2025 | Dokus | https://www.amazon.de/gp/video/detail/B0FQV4PY1V?&linkCode=ll2&tag=ajsretro-21&linkId=b42ee1ce04f980fc442d69fa12c7cc95&ref_=as_li_ss_tl
@@ -381,7 +381,7 @@ Rio Grande | 1950 | Western | https://www.amazon.de/gp/video/detail/B0DKNRDYKG
 Happy Hunting | 2017 | Western | https://www.amazon.de/gp/video/detail/B0H1DM2ZZR?&linkCode=ll2&tag=ajsretro-21&linkId=03a9eb0ca8c78bd71696d45ce8db21c8&ref_=as_li_ss_tl
 Duell am Wind River | 1980 | Western | https://www.amazon.de/gp/video/detail/B00G0MIT8C?&linkCode=ll2&tag=ajsretro-21&linkId=33c34282c2762deaa020e22fbca49f7e&ref_=as_li_ss_tl
 Die Spur des Wolfes | 1975 | Western | https://www.amazon.de/gp/video/detail/B0DKB6K7LF?&linkCode=ll2&tag=ajsretro-21&linkId=0c2fe3a87de741b4edfe97ec8c0a64d2&ref_=as_li_ss_tl
-Die vier Geider der Sierra Nevada | 1965 | Western | https://www.amazon.de/gp/video/detail/B0GQNQRK8T?&linkCode=ll2&tag=ajsretro-21&linkId=0774b007cc94f93204f206e930ec5b37&ref_=as_li_ss_tl
+Die vier Geier der Sierra Nevada | 1965 | Western | https://www.amazon.de/gp/video/detail/B0GQNQRK8T?&linkCode=ll2&tag=ajsretro-21&linkId=0774b007cc94f93204f206e930ec5b37&ref_=as_li_ss_tl
 
 # Alex' Tips
 
@@ -415,19 +415,16 @@ Pretty in Pink | 1986 | Alex' Tips | https://www.amazon.de/gp/video/detail/B0H
 Happiest Season | 2020 | X-Mas | https://www.amazon.de/gp/video/detail/B0HBMFZPWN?&linkCode=ll2&tag=ajsretro-21&linkId=6d567e3746ba7424d417bd0c0b635282&ref_=as_li_ss_tl
 Christmas Planner - Was für eine Bescherung! | 2013 | X-Mas | https://www.amazon.de/gp/video/detail/B0GWFFFQNL?&linkCode=ll2&tag=ajsretro-21&linkId=96cc949f54f9bb9206f029233c88766b&ref_=as_li_ss_tl
 Wie überleben wir Weihnachten? (| 004 | X-Mas | https://www.amazon.de/gp/video/detail/B0HN2H24JX?&linkCode=ll2&tag=ajsretro-21&linkId=7458670731ad4de5819d6e01d2eb9437&ref_=as_li_ss_tl
-Weisse Weihnachten | 1954 | X-Max | https://www.amazon.de/gp/video/detail/B0DTKTTJ87?&linkCode=ll2&tag=ajsretro-21&linkId=c24b4f9a07409dc9fd936f9c32ab8942&ref_=as_li_ss_tl
-Melt my Heart this Christmas - Ein Funke zu Weihnachten | 2025 | X-Mas | https://www.amazon.de/gp/video/detail/B0HKGYVRPW?&linkCode=ll2&tag=ajsretro-21&linkId=b6d409f8b185ab8f7fd93de3062e9f6a&ref_=as_li_ss_tl
+Weisse Weihnachten | 1954 | X-Mas | https://www.amazon.de/gp/video/detail/B0DTKTTJ87?&linkCode=ll2&tag=ajsretro-21&linkId=c24b4f9a07409dc9fd936f9c32ab8942&ref_=as_li_ss_tl
 A European Christmas | 2025 | X-Mas | https://www.amazon.de/gp/video/detail/B0HJ17JMMM?&linkCode=ll2&tag=ajsretro-21&linkId=903783b703f26322da7a08b348868223&ref_=as_li_ss_tl
 Marry Christmas | 2024 | X-Mas | https://www.amazon.de/gp/video/detail/B0HPMHSV4N?&linkCode=ll2&tag=ajsretro-21&linkId=a868998608a2350ed68e22b476065e00&ref_=as_li_ss_tl
 Ein Geschenk des Schicksals | 2024 | X-Mas | https://www.amazon.de/gp/video/detail/B0HHW264W7?&linkCode=ll2&tag=ajsretro-21&linkId=ae9545ee530050e53c8278ddba4c8f87&ref_=as_li_ss_tl
 Verliebt nach Plan | 2024 | X-Mas | https://www.amazon.de/gp/video/detail/B0HNTP6V35?&linkCode=ll2&tag=ajsretro-21&linkId=4ddf82967ed34235846a9bac5e7199ce&ref_=as_li_ss_tl
 Happy Howlidays | 2024 | X-Mas | https://www.amazon.de/gp/video/detail/B0HF5YH1FC?&linkCode=ll2&tag=ajsretro-21&linkId=6ea6aa1d753cdab82d6a716c373fe808&ref_=as_li_ss_tl
-Der Festclub | 2024 | X-Mas | https://www.amazon.de/gp/video/detail/B0DN6XX1DD?&linkCode=ll2&tag=ajsretro-21&linkId=3a03ce7fba0a3ac5971c3d8399810d87&ref_=as_li_ss_tl
 Ein sehr englisches Weihnachtsfest | 2023 | X-Mas | https://www.amazon.de/gp/video/detail/B0HGQ2HDSF?&linkCode=ll2&tag=ajsretro-21&linkId=78f482c49cf23549b2d8f7e13609d6f7&ref_=as_li_ss_tl
 Weihnachten im Inselparadies | 2022 | X-Mas | https://www.amazon.de/gp/video/detail/B0HGW2QH94?&linkCode=ll2&tag=ajsretro-21&linkId=6ab8a2f987f4c959878efc8b990fccc5&ref_=as_li_ss_tl
 Winter Castle 2 - Eine winterliche Liebe | 2021 | X-Mas | https://www.amazon.de/gp/video/detail/B0DVQPWRDR?&linkCode=ll2&tag=ajsretro-21&linkId=5972142595149c7aeabd021e14a02420&ref_=as_li_ss_tl
 Verliebt im Weihnachtspalast | 2020 | X-Mas | https://www.amazon.de/gp/video/detail/B0HHYBVQ94?&linkCode=ll2&tag=ajsretro-21&linkId=c4daae7f30a45d0b689245ba4de4854e&ref_=as_li_ss_tl
-Christmas Time is Here | 2020 | X-Mas | https://www.amazon.de/gp/video/detail/B0HNR4F79M?&linkCode=ll2&tag=ajsretro-21&linkId=24f501fa897b69c022c0e773399d756c&ref_=as_li_ss_tl
 Weihnachten in Montana | 2019 | X-Mas | https://www.amazon.de/gp/video/detail/B0G46CDNJP?&linkCode=ll2&tag=ajsretro-21&linkId=c4c23b631d48c964620e6c4b504f59c3&ref_=as_li_ss_tl
 Winter Castle - Romanze im Eishotel | 2019 | X-Mas | https://www.amazon.de/gp/video/detail/B0DPBBTHHC?&linkCode=ll2&tag=ajsretro-21&linkId=8862177981a4d21445e1d378fc370d84&ref_=as_li_ss_tl
 Nur noch Weihnachten im Kopf | 2019 | X-Mas | https://www.amazon.de/gp/video/detail/B0HK6WXDHW?&linkCode=ll2&tag=ajsretro-21&linkId=80838df7e4ba01c2d08edb8a9b7f47c1&ref_=as_li_ss_tl
