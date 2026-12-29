@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:03:51.510Z",
+  "generatedAt": "2026-12-29T06:15:09.442Z",
   "shelves": [
     {
       "genre": "Alex' Tips",
@@ -2126,7 +2126,7 @@
         "Drama"
       ],
       "runtime": "111",
-      "rating": "7.3",
+      "rating": "7.4",
       "overview": "Der neunjährige, „Little“ genannte Chiron spricht nicht viel. Er frisst den Kummer in sich hinein, den seine alleinerziehende Mutter Paula mit ihrer Cracksucht verursacht. Es braucht eine Ersatzfamilie, den Drogenhändler Juan und dessen Freundin Teresa, damit sich der Junge langsam öffnet. Als Teenager hat Chiron dann starke Probleme an der Highschool. Schließlich, mit Ende 20, hat Chiron die Opferrolle abgelegt. Er nennt sich Black und macht sein Geld als Drogendealer. Ein überraschender Anruf von Kevin aber löst etwas in ihm aus: Der Freund von früher, inzwischen ein Koch, bittet Black, ihn in Miami zu besuchen...",
       "poster": "https://image.tmdb.org/t/p/w500/qsBqDYSg7bBlxVGQNyK5V9aFVha.jpg",
       "director": "Barry Jenkins",
@@ -3599,7 +3599,7 @@
       "rating": "7.0",
       "overview": "Immer wieder wird die Studentin Stefanie von einem schrecklichen Albtraum heimgesucht. Sie beschließt, in ihre Heimatstadt zurückzukehren. Dort hofft sie, die einzige Person zu finden, die den Teufelskreis durchbrechen und ihre gesamte Familie vor dem grausamen Tod bewahren kann, der sie alle unweigerlich erwartet …",
       "poster": "https://image.tmdb.org/t/p/w500/pIi5OLyatMvQBHg5ql2rzzuLIxG.jpg",
-      "director": "Zach Lipovsky",
+      "director": "Adam Stein",
       "cast": [
         "Kaitlyn Santa Juana",
         "Teo Briones",
@@ -4770,7 +4770,7 @@
       "rating": "6.7",
       "overview": "Nachdem seine neueste Kreation versehentlich das Stadtzentrum zerstört undanschließend Richtung Himmel schießt, fürchtet Flint Lockwood zunächst, dass seine Erfinderkarriere hiermit beendet sei. Doch dann geschieht das Unglaubliche: Es regnet köstliche Cheeseburger - seine Maschine funktioniert! Aber die Menschen können von den Leckereien einfach nicht genug bekommen, bis der Apparat durchdreht und gigantische Spaghetti-Tornados mit riesigen Fleischbällchen auf die Erde loslässt. Mit Hilfe der Wetterreporterin Sam Sparks und seinem Assistenten Steve, einem sprechenden Affen, muss Flint eine Möglichkeit finden, die wildgewordene Maschine abzuschalten, bevor die Welt unter den megagroßen Fleischklößen begraben wird.",
       "poster": "https://image.tmdb.org/t/p/w500/spgRKedpT0vcBtc7kB7ZXA4dDrF.jpg",
-      "director": "Phil Lord",
+      "director": "Christopher Miller",
       "cast": [
         "Bill Hader",
         "Anna Faris",
@@ -6305,7 +6305,7 @@
         "Thriller"
       ],
       "runtime": "95",
-      "rating": "7.2",
+      "rating": "7.3",
       "overview": "Tief im Herzen von Texas. Eine attraktive, junge Ehefrau flieht in die Arme eines Angestellten ihres unwissenden Ehemannes. Erst einem schwerfälligen Privatdetektiv gelingt es, ihn von der Untreue seiner Frau zu überzeugen. Fortan lässt der Ehemann nichts unversucht, mit blinder Besessenheit den Mord an dem Paar zu arrangieren. Doch die vermeintlich simple Bluttat ist leichter gedacht als getan! Was als perfekter Mord geplant war, geht entsetzlich schief: Der Anstifter wird selbst zum Opfer – und die Liebenden zu ahnungslosen Zielscheiben eines berechnenden Killers. Ein Alptraum aus Betrug, Missverständnissen und tödlichen Geheimnissen nimmt seinen Lauf...",
       "poster": "https://image.tmdb.org/t/p/w500/xObj4lxzHuYXm5NuYyFa4gisbBW.jpg",
       "director": "Joel Coen",
@@ -6466,7 +6466,7 @@
       "rating": "7.2",
       "overview": "Im Ghetto zu Manhattan können sich zwei Jugendbanden, die von weißen Amerikanern dominierten \"Jets\" und die puertoricanischen \"Sharks\", ganz besonders wenig leiden. Als der Ex-Jet Tony auf einer öffentlichen Tanzveranstaltung sein Herz für die schöne Maria, ihres Zeichens Schwester des Shark-Anführers Bernardo, entdeckt, ist ein gewaltsamer Konflikt vorprogrammiert.",
       "poster": "https://image.tmdb.org/t/p/w500/nzCMu6D5q60i2bVrIQ0DxlRSgCZ.jpg",
-      "director": "Jerome Robbins",
+      "director": "Robert Wise",
       "cast": [
         "Natalie Wood",
         "Richard Beymer",
@@ -6943,7 +6943,7 @@
       "rating": "7.6",
       "overview": "Ein Blick auf das Leben und Werk von Charlie Chaplin in seinen eigenen Worten mit einem ausführlichen Interview, das er 1966 dem Magazin Life gab.",
       "poster": "https://image.tmdb.org/t/p/w500/zajwv6MwIweYlyhu1ibMojr65wB.jpg",
-      "director": "Pete Middleton",
+      "director": "James Spinney",
       "cast": [
         "Pearl Mackie",
         "Charlie Chaplin",
@@ -6985,7 +6985,7 @@
       "rating": "4.0",
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w500/5tXWR7uUUM1vWaFfPLnPSn0tEe1.jpg",
-      "director": "Becky Paige",
+      "director": "Tom Ratcliffe",
       "cast": [
         "Tommie Smith",
         "John Carlos",
@@ -8554,15 +8554,22 @@
     },
     {
       "title": "Der kleine Lord",
-      "originalTitle": "Der kleine Lord",
+      "originalTitle": "Little Lord Fauntleroy",
       "year": "1980",
-      "genres": [],
+      "genres": [
+        "Drama",
+        "Familie"
+      ],
       "runtime": "98",
       "rating": null,
       "overview": "Um die Jahrhundertwende wächst der achtjährige Cedric „Ceddie“ Errol nach dem Tod seines Vaters in bescheidenen Verhältnissen in New York bei seiner Mutter auf. Als sein vermögender, aber verbitterter Großvater – der Earl of Dorincourt – ihn als Erben nach England holt, begegnet Ceddie den strengen Standesgrenzen mit entwaffnender Herzlichkeit und erweicht nach und nach das Herz des alten Aristokraten.  Für Deutschland gilt der Film als einer der bekanntesten TV-Weihnachtsklassiker. Gedreht wurde unter anderem an historischen Schauplätzen in England wie Belvoir Castle",
-      "poster": null,
+      "poster": "https://image.tmdb.org/t/p/w500/AeAH3dXWm8BbVZNfkYSSPehwsLc.jpg",
       "director": null,
-      "cast": [],
+      "cast": [
+        "Ricky Schroder",
+        "Alec Guinness",
+        "Connie Booth"
+      ],
       "tmdbId": 1892220,
       "genre": "X-Mas",
       "url": "https://www.amazon.de/gp/video/detail/B0HG8453YG?&linkCode=ll2&tag=ajsretro-21&linkId=9d59bd6568a5d81deb08fca8c2c256e7&ref_=as_li_ss_tl"
